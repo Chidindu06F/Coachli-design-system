@@ -24,7 +24,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - **Toasts** appear at the top centre, title only.
 - **Overlays blur.** Modals and drawers dim and blur the page behind them.
 - **Dropdowns and popovers** have no arrow and a soft shadow.
-- **Tabs that hold a list show a count badge.** Counts are totals and don't change while searching. Pill tabs filter; Line tabs switch sub-pages.
+- **Tabs that hold a list show a count badge.** Counts are totals and don't change while searching. All tabs use the Line style, never Pill.
 - **Period filters** list Today, Yesterday, Last 7 days, Last 30 days and All time. No custom range or calendar.
 - **Choices behind a switch** (redirect after purchase): the switch turns it on, and the dropdown has no "None" option.
 - **Don't disable options when a limit is reached.** Let the person choose, then explain the limit.

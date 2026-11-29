@@ -81,8 +81,8 @@ Find the job in the left column and use the component on the right. Names are th
 | A next step from inside a drawer | The same `Drawer`, new title and body, footer Back + action | A Modal on top |
 | A small panel tied to a button (notifications, account) | `Popover` | A Modal |
 | A list of actions from a button | `Menu` | A Popover with buttons |
-| Switch between sub-pages | `Tabs` Line | |
-| Filter the content below (All / Unread) | `Tabs` Pill, Medium, with a count when it holds a list | SegmentedControl |
+| Switch between sub-pages | `Tabs` Line | Pill tabs |
+| Filter the content below (All / Unread) | `Tabs` Line, Medium, with a count when it holds a list | SegmentedControl, Pill tabs |
 | Where am I | `Breadcrumbs`, under the page title | A back arrow |
 | Main app navigation | `Sidebar` + `NavItem` | |
 | Many pages of rows | `Pagination` | Infinite scroll |
