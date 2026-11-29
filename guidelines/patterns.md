@@ -37,6 +37,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - Step titles name the exact kind: "Create a one-off session", not "Create a 1:1 session".
 - On mobile, ✕ closes the flow, with 12px between ✕ and the title.
 - **Mobile create top bar:** ✕, the title, then one icon-only ⋮ `Button` (Secondary, Small, `aria-label="More options"`). It opens a `Menu` under it with **Preview** (Eye) and **Watch demo video** (PlayCircle). Watch demo video opens the same video `Modal` (Size Small). Edit pages have no demo video.
+- **Mobile edit top bar:** ✕, the offering name (fills the bar, one line with an ellipsis), then the ⋮. Sales and insights is the first item in its `Menu`, followed by the desktop ⋮ items (Preview, Copy link, View … page, Duplicate, Delete). No labelled buttons in the bar.
 
 ## Tables and lists
 
