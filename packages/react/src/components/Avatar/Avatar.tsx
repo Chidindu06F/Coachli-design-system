@@ -9,7 +9,7 @@ import { parts } from '../../internal/parts';
 import type { PartsProps } from '../../internal/parts';
 import styles from './Avatar.module.css';
 
-export type AvatarColor = 'neutral' | 'purple' | 'blue' | 'green' | 'orange';
+export type AvatarColor = 'neutral' | 'purple' | 'blue' | 'green' | 'orange' | 'pink' | 'yellow' | 'red' | 'teal';
 type StatusSlot = AvatarStatusType | ReactElement<AvatarStatusProps>;
 
 /** Parts you can style with `classNames` and `styles`. */

@@ -18,7 +18,7 @@ const photo = (n: number) => `avatars/photo-${String(n).padStart(2, '0')}.jpg`;
 const illustration = (n: number) => `avatars/notionists-${String(n).padStart(2, '0')}.png`;
 
 const sizes: AvatarSize[] = ['xs', 'sm', 'md', 'lg', 'xl'];
-const colors: AvatarColor[] = ['neutral', 'purple', 'blue', 'green', 'orange'];
+const colors: AvatarColor[] = ['neutral', 'purple', 'blue', 'green', 'orange', 'pink', 'yellow', 'red', 'teal'];
 const statusTypes: AvatarStatusType[] = ['online', 'offline', 'busy', 'away', 'verified', 'add', 'remove', 'icon', 'notification', 'logo'];
 const sizeLabel: Record<AvatarSize, string> = { xs: 'XS', sm: 'S', md: 'M', lg: 'L', xl: 'XL' };
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);

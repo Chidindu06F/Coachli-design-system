@@ -37,6 +37,10 @@
 .blue { --bg: var(--halo-state-information-secondary); --fg: var(--halo-state-information-contrast); }
 .green { --bg: var(--halo-state-success-secondary); --fg: var(--halo-state-success-contrast); }
 .orange { --bg: var(--halo-state-warning-secondary); --fg: var(--halo-state-warning-contrast); }
+.pink { --bg: var(--halo-tag-pink-surface); --fg: var(--halo-tag-pink-text); }
+.yellow { --bg: var(--halo-tag-yellow-surface); --fg: var(--halo-tag-yellow-text); }
+.red { --bg: var(--halo-tag-red-surface); --fg: var(--halo-tag-red-text); }
+.teal { --bg: var(--halo-surface-brand-secondary); --fg: var(--halo-text-brand); }
 
 .image {
   display: block;
