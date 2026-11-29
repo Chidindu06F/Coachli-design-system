@@ -29,7 +29,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'One component for any paragraph or line of body text, built on the Body text styles and text colour tokens. Pick a size, weight and colour. For headings, use the heading styles instead.',
+          'One component for any paragraph or line of body text, built on the Body text styles and text colour tokens. Pick a size, weight and colour. For page titles and section titles, use Heading.',
       },
     },
   },

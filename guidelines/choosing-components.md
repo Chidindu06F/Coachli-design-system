@@ -35,7 +35,8 @@ Find the job in the left column and use the component on the right. Names are th
 | A range or a level | `Slider` | |
 | A date / a time | `DatePicker` / `TimePicker` | Three Selects |
 | A colour | `ColorPicker` | |
-| Upload files / a single image or cover | `FileUpload` / `ImageUpload` | |
+| Upload files | `FileUpload` | |
+| Upload a profile photo or logo / a cover image | `ImageUpload` / `ImageUpload` kind cover | A loose frame with a thumbnail and buttons |
 | A rating | `Rating` | |
 
 ## Showing information
@@ -45,6 +46,8 @@ Find the job in the left column and use the component on the right. Names are th
 | Rows of records with columns (sales, invoices, contacts) | `Table`; on mobile one bordered card of `List` items with `Divider`s | A grid of Cards |
 | A simple list (notifications, settings, help articles) | `List` | |
 | A group of related content on a page | `Card` | |
+| A page title or the Home greeting | `Heading` size md (24) | Loose text with a heading style |
+| A section title | `Heading` size sm (18) | Loose text |
 | A number with a label (metrics) | `Statistic` inside a `Card` | |
 | Trends and breakdowns | `Chart` | |
 | A status (Paid, Pending, Draft, Starts in) | `Badge` | Coloured text |

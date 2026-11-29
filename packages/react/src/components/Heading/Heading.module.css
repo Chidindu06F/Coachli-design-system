@@ -1,0 +1,15 @@
+/* Values mirror the Heading component set in Figma (Text page): Heading/H5 sb, H6 sb and H8 sb. */
+
+.heading {
+  margin: 0;
+  font-family: var(--halo-font-family-heading);
+  font-weight: var(--halo-font-weight-semibold);
+}
+
+.lg { font-size: var(--halo-font-size-4xl); line-height: var(--halo-line-height-4xl); }
+.md { font-size: var(--halo-font-size-3xl); line-height: var(--halo-line-height-3xl); }
+.sm { font-size: var(--halo-font-size-xl); line-height: var(--halo-line-height-xl); }
+
+.primary { color: var(--halo-text-primary); }
+.contrast { color: var(--halo-text-contrast); }
+.secondary { color: var(--halo-text-secondary); }

@@ -119,6 +119,8 @@ export { Illustration, illustrationGroups, illustrationNames } from './component
 export type { IllustrationName, IllustrationProps } from './components/Illustration';
 export { ImagePlaceholder } from './components/ImagePlaceholder';
 export type { ImagePlaceholderProps, ImagePlaceholderRatio } from './components/ImagePlaceholder';
+export { Heading } from './components/Heading';
+export type { HeadingColor, HeadingProps, HeadingSize } from './components/Heading';
 export { Text } from './components/Text';
 export type { TextColor, TextProps, TextSize, TextWeight } from './components/Text';
 export { formatTime, TimePicker, TimePickerField } from './components/TimePicker';

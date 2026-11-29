@@ -79,6 +79,8 @@ Text uses the `Text` component. Icons are Phosphor, Regular weight.
 - Create flows: Cancel/Back left; Save as draft then Next or Publish right. Edit pages: Next and Update.
 - Missing images use `ImagePlaceholder`; missing profile photos use `Avatar` initials.
 - Form fields 20px apart (`--halo-spacing-8`).
+- Page titles and greetings are `<Heading>` (24); section titles `<Heading size="sm">` (18). Body text is `<Text>`. Never style a raw `<h1>` yourself.
+- Cover image uploads are `<ImageUpload kind="cover">`, with an Unsplash Button in `extraActions` where the design shows one.
 
 The full list is in `patterns.md`.
 
