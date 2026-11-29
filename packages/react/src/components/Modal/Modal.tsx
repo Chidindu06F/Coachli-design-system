@@ -26,6 +26,8 @@ export interface ModalProps extends PartsProps<ModalPart> {
   icon?: ReactNode | false;
   /** horizontal puts the buttons in a row on the right; stacked makes them full width. Figma: Layout. */
   layout?: 'horizontal' | 'stacked';
+  /** default is 560px wide (desktop); small fills the screen with 16px each side (phones). Figma: Size. */
+  size?: 'default' | 'small';
   /** Figma: Show close. */
   showClose?: boolean;
   /** Buttons in the Footer. Put the main action last in a row, first when stacked. Figma: Footer slot. */
@@ -52,6 +54,7 @@ export function Modal({
   type = 'default',
   icon,
   layout = 'horizontal',
+  size = 'default',
   showClose = true,
   actions,
   closeOnOverlayClick = true,
@@ -84,7 +87,7 @@ export function Modal({
           aria-labelledby={`${id}-title`}
           aria-describedby={description ? `${id}-desc` : undefined}
           tabIndex={-1}
-          {...part('root', [styles.modal, styles[type], styles[layout], className])}
+          {...part('root', [styles.modal, styles[type], styles[layout], size === 'small' && styles.small, className])}
         >
           <div {...part('header', styles.header)}>
             {shownIcon && <span {...part('icon', styles.icon)} aria-hidden="true">{shownIcon}</span>}

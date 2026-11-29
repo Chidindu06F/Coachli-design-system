@@ -6,8 +6,9 @@
   flex-direction: column;
   /* 12px between header, body and footer. */
   gap: var(--halo-spacing-6);
-  width: 440px;
-  max-width: 100%;
+  /* Size Default: 560px; never wider than the window less 16px each side. */
+  width: 560px;
+  max-width: min(100%, calc(100vw - 32px));
   /* Never taller than 720px or the window. Only .body scrolls, so the header and footer stay visible. */
   max-height: min(100%, 720px);
   overflow: hidden;
@@ -19,7 +20,9 @@
   outline: none;
   animation: in 160ms ease-out;
 }
-/* Stacked keeps the same 440px width; only the buttons stack. */
+/* Stacked keeps the same width; only the buttons stack. */
+/* Size Small (phones): fills the screen with 16px each side. */
+.small { width: calc(100vw - 32px); max-width: calc(100vw - 32px); flex-shrink: 0; }
 
 .default { --icon-bg: var(--halo-surface-brand-secondary); --icon-color: var(--halo-text-brand); }
 .destructive { --icon-bg: var(--halo-state-error-secondary); --icon-color: var(--halo-state-error-contrast); }
