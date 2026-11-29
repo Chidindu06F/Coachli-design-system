@@ -19,7 +19,7 @@
   outline: none;
   animation: in 160ms ease-out;
 }
-.stacked { width: 340px; }
+/* Stacked keeps the same 440px width; only the buttons stack. */
 
 .default { --icon-bg: var(--halo-surface-brand-secondary); --icon-color: var(--halo-text-brand); }
 .destructive { --icon-bg: var(--halo-state-error-secondary); --icon-color: var(--halo-state-error-contrast); }
