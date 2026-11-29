@@ -13,7 +13,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - **Breadcrumbs go under the page title.** No back arrow.
 - **Don't clip focus rings.** Only containers that scroll or truncate clip their content.
 - **Side drawers are 560px** on desktop and full screen on mobile.
-- **Modals are at most 720px tall.** The header and buttons stay put; only the body scrolls. Modal padding is 20px on every side.
+- **Modals are 440px wide** (340px for the stacked layout), the Modal default. Don't resize a modal to fit its content. They are at most 720px tall; the header and buttons stay put and only the body scrolls. Modal padding is 20px on every side.
 
 ## Behaviour
 
