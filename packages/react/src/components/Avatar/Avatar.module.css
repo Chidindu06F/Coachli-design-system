@@ -33,7 +33,7 @@
 }
 
 .neutral { --bg: var(--halo-surface-secondary); --fg: var(--halo-text-contrast); }
-.purple { --bg: var(--halo-surface-brand-secondary); --fg: var(--halo-text-brand); }
+.purple { --bg: var(--halo-tag-purple-surface); --fg: var(--halo-tag-purple-text); }
 .blue { --bg: var(--halo-state-information-secondary); --fg: var(--halo-state-information-contrast); }
 .green { --bg: var(--halo-state-success-secondary); --fg: var(--halo-state-success-contrast); }
 .orange { --bg: var(--halo-state-warning-secondary); --fg: var(--halo-state-warning-contrast); }
