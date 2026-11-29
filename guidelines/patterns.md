@@ -36,7 +36,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - **Edit pages** use the same steps. Right side: Next (not on the last step) and a primary **Update** on every step. No demo video card.
 - Step titles name the exact kind: "Create a one-off session", not "Create a 1:1 session".
 - On mobile, ✕ closes the flow, with 12px between ✕ and the title.
-- **Mobile create top bar:** ✕, the title, then two icon-only `Button`s (Secondary, Small, 8px apart): **Watch demo video** (PlayCircle) and **Preview** (Eye). There is no room for the labelled desktop button, so give the icon button `aria-label="Watch demo video"`. It opens the same video `Modal` (Size Small). Edit pages have no demo video.
+- **Mobile create top bar:** ✕, the title, then one icon-only ⋮ `Button` (Secondary, Small, `aria-label="More options"`). It opens a `Menu` under it with **Preview** (Eye) and **Watch demo video** (PlayCircle). Watch demo video opens the same video `Modal` (Size Small). Edit pages have no demo video.
 
 ## Tables and lists
 

@@ -77,7 +77,7 @@ Text uses the `Text` component. Icons are Phosphor, Regular weight.
 - Tabs holding a list show a count badge.
 - Badges are never the brand colour.
 - Create flows: Cancel/Back left; Save as draft then Next or Publish right. Edit pages: Next and Update.
-- Mobile create top bar: ✕, title, then icon-only Secondary Small Buttons "Watch demo video" (PlayCircle, with `aria-label`) and "Preview" (Eye).
+- Mobile create top bar: ✕, title, then one icon-only Secondary Small ⋮ Button that opens a `Menu` with Preview and Watch demo video.
 - Missing images use `ImagePlaceholder`; missing profile photos use `Avatar` initials.
 - Form fields 20px apart (`--halo-spacing-8`).
 - Page titles and greetings are `<Heading>` (24); section titles `<Heading size="sm">` (18). Body text is `<Text>`. Never style a raw `<h1>` yourself.
