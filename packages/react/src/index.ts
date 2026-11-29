@@ -119,6 +119,8 @@ export { Illustration, illustrationGroups, illustrationNames } from './component
 export type { IllustrationName, IllustrationProps } from './components/Illustration';
 export { ImagePlaceholder } from './components/ImagePlaceholder';
 export type { ImagePlaceholderProps, ImagePlaceholderRatio } from './components/ImagePlaceholder';
+export { Chip, ChipGroup } from './components/Chip';
+export type { ChipGroupProps, ChipPart, ChipProps } from './components/Chip';
 export { Heading } from './components/Heading';
 export type { HeadingColor, HeadingProps, HeadingSize } from './components/Heading';
 export { Text } from './components/Text';

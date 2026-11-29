@@ -28,7 +28,7 @@ Find the job in the left column and use the component on the right. Names are th
 | Pick one from many with search, or add a new one (customers) | `Combobox` | |
 | Pick one from 2–4 options that switch a view | `SegmentedControl` | Tabs |
 | Pick one from 2–5 options in a form, all visible | `Radio` group | Select |
-| Pick one or several options shown as choices (topics, days) | Coachli Chip (Coachli file, Components) | Buttons |
+| Pick one or several options shown as choices (topics, days) | `Chip` in a `ChipGroup` | Buttons, Badges or Tags |
 | Turn a setting on or off, effect is immediate | `Switch` | Checkbox |
 | Agree, or tick several items in a list | `Checkbox` | Switch |
 | A number with plus and minus | Number input (`Input` type number) | |

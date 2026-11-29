@@ -80,6 +80,7 @@ Text uses the `Text` component. Icons are Phosphor, Regular weight.
 - Missing images use `ImagePlaceholder`; missing profile photos use `Avatar` initials.
 - Form fields 20px apart (`--halo-spacing-8`).
 - Page titles and greetings are `<Heading>` (24); section titles `<Heading size="sm">` (18). Body text is `<Text>`. Never style a raw `<h1>` yourself.
+- Choices shown as pills (interests, topics, days) are `<Chip>` inside `<ChipGroup>`, never Buttons, Badges or Tags.
 - Cover image uploads are `<ImageUpload kind="cover">`, with an Unsplash Button in `extraActions` where the design shows one.
 
 The full list is in `patterns.md`.
