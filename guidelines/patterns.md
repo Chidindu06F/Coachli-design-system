@@ -34,7 +34,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - Create flows are steps with a live preview. They start from the list page.
 - **Bottom bar (desktop):** Cancel (and Back from step 2) on the left. On the right: Save as draft, then Next, or Publish on the last step. The last button is always **Publish**.
 - **Edit pages** use the same steps. Right side: Next (not on the last step) and a primary **Update** on every step. No demo video card.
-- **Button text:** the Settings step of every offering (not invoices) starts with a "Button text" `Input`, filled with the default: **Book now** for one-off sessions and session bundles, **Reserve a spot** for live events, **Buy now** for digital products, services and subscriptions. The coach can change it; the preview and the public page show what is in the field.
+- **Button text:** the Settings step of every offering (not invoices) starts with a "Button text" `Input`, filled with the default: **Book now** for one-off sessions and session bundles, **Reserve a spot** for live events, **Buy now** for digital products and services, **Subscribe now** for subscriptions. The coach can change it; the preview and the public page show what is in the field.
 - Step titles name the exact kind: "Create a one-off session", not "Create a 1:1 session".
 - On mobile, ✕ closes the flow, with 12px between ✕ and the title.
 - **Mobile create top bar:** ✕, the title, then one icon-only ⋮ `Button` (Secondary, Small, `aria-label="More options"`). It opens a `Menu` under it with **Preview** (Eye) and **Watch demo video** (PlayCircle). Watch demo video opens the same video `Modal` (Size Small). Edit pages have no demo video.
