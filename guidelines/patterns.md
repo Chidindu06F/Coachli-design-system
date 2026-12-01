@@ -49,7 +49,7 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - **Tables on mobile** become one bordered card of list items with dividers, 4px apart, pagination below.
 - **Every ⋮ has its menu designed**, in tables and in lists, on desktop and mobile.
 - **Message the customer:** a Secondary Small icon-only Button (chat icon) next to the customer's name, everywhere a customer is shown.
-- **Sales and insights / Attendees and insights:** a filter bar above the metrics, currency `Select` on the left and the period `Select` on the right (same as Home). On desktop the table has no purchase or registration date column; that column is a message Button for each customer. Mobile lists stay simple (tap a row for details and the message button).
+- **Sales and insights / Attendees and insights:** a filter bar above the metrics, currency `Select` on the left and the period `Select` on the right (same as Home). The tables have no purchase or registration date column (Booked, Bought, Registered, Ordered or Subscribed on) and no message button; tapping a row opens the customer's details, which has the message button.
 - **Event details drawer:** lists attendees one per row (name, email, message Button), the first five, then a "View all N attendees" `LinkButton`. No single "message everyone" icon.
 
 ## Badges and colour
