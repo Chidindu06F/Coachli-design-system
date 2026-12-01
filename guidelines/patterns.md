@@ -65,3 +65,4 @@ Layout and behaviour we have already decided. Follow them on new screens too. Pa
 - **Awards:** earned awards use `<Award name="…" />`; not earned yet, `<Award name="…" inactive />`. Never fade with opacity.
 - **Price fields:** currency code only in the prefix, no flag. Price and currency are one field.
 - **Watch demo video** opens the video in a `Modal` on Coachli, never YouTube in a new tab.
+- **Help and resources:** video cards open the video in a `Modal`. Article cards go straight to the article on the Coachli blog in a new tab; no article modal.
