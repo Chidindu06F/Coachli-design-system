@@ -7,7 +7,7 @@
   --fill: var(--halo-surface-brand-contrast);
   display: flex;
   flex-direction: column;
-  gap: var(--halo-spacing-3);
+  gap: 0;
   width: 100%;
 }
 .field:has(.range:disabled) { --fill: var(--halo-text-disabled); }
