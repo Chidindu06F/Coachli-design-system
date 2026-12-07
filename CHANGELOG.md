@@ -5,6 +5,7 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 ## Unreleased
 
 ### Changes
+- Figma only: **failed payment copy.** Payment failed now ends "Try again or use another payment method." (was "another card"), for purchases and invoices.
 - Figma only: **review bars fit on mobile.** Some mobile booking pages kept the desktop bar fill sizes, so the bars ran past the card and pushed the percentages out. Every rating bar (244 rows) is now sized from its own width, so 60% fills 60% on desktop and mobile alike; the 0% rows have no fill.
 - Figma only: **cart drawer is Large, Start selling is linked.** The desktop cart uses the DS Drawer Size=Large (560); mobile stays full width. Start selling for free on the purchase and invoice success pages opens the Create account screen (desktop or mobile) through a prototype link, since that screen is on another page.
 - Figma only: **old invoice payment pages deleted.** The "Public invoice and payment" sections (desktop and mobile) on Customer / Invoices are gone; the invoice payment page now lives in the Purchase flow. The links to them ("Pay this invoice" on the customer dashboard invoice details and the payment confirmation email button) were cleared, since Figma prototypes cannot link across pages.
