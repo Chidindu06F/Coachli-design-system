@@ -5,6 +5,7 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 ## Unreleased
 
 ### Changes
+- Figma: **Combobox (Multiple) centres a single line.** The box stays top-aligned so the caret keeps to the first line when tags wrap, but the value row was only as tall as its content: with Small tags (24px) beside the 28px caret box, the tags sat 2px high. The value row now has a minimum height equal to the caret box (24 Small, 28 Medium and Large) and centres its content, so one line of tags or the placeholder lines up with the caret. Field heights are unchanged. React already behaved this way (the search input sets the row height), so no code change. Publish the library to update the Coachli file.
 - Figma only: **failed payment copy.** Payment failed now ends "Try again or use another payment method." (was "another card"), for purchases and invoices.
 - Figma only: **review bars fit on mobile.** Some mobile booking pages kept the desktop bar fill sizes, so the bars ran past the card and pushed the percentages out. Every rating bar (244 rows) is now sized from its own width, so 60% fills 60% on desktop and mobile alike; the 0% rows have no fill.
 - Figma only: **cart drawer is Large, Start selling is linked.** The desktop cart uses the DS Drawer Size=Large (560); mobile stays full width. Start selling for free on the purchase and invoice success pages opens the Create account screen (desktop or mobile) through a prototype link, since that screen is on another page.
