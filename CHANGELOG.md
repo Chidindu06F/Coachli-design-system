@@ -5,6 +5,7 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 ## Unreleased
 
 ### Changes
+- Figma: **Google app logos scale.** The redrawn Meet and Calendar shapes were pinned to the top left, so in a 36px card they stayed 24px-sized (Meet looked small, Calendar showed a cut-off "3"). Every layer in Logos/Google apps (Meet, Calendar, Drive, Gmail) now scales with the logo, so any size works with a plain resize (Drive no longer needs rescale).
 - Figma: **new Google Meet and Calendar logos.** Logos/Google apps/Google Meet was still the 2020 four-colour camera; it is now the 2026 yellow camera with an orange lens, matching the gradient Drive and Gmail. Google Calendar had misplaced mask layers (a gradient sat outside the logo and a tint covered only the top-left), so it is redrawn cleanly: a light back page, the blue page and the white 31. Publish the library to update the Coachli integration cards.
 - Figma only: **Combobox carets line up.** One Automation combobox (mobile, two rows of tags) had its alignment overridden to centre, so its caret sat in the middle while every other combobox keeps it on the first line. The override is reset; no other Combobox in the file had one.
 - Figma: **empty hint rows hidden.** Rich text editor field and Textarea field have a new Hint row boolean. In the Coachli file, 82 hint rows with no text under rich text editors were hidden, so the empty gap under the editor is gone.
