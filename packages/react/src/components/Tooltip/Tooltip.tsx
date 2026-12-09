@@ -1,4 +1,4 @@
-import { cloneElement, isValidElement, useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
+import { cloneElement, forwardRef, isValidElement, useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import type { CSSProperties, FocusEvent, KeyboardEvent, MouseEvent, ReactElement, ReactNode, Ref } from 'react';
 import { createPortal } from 'react-dom';
 import { parts } from '../../internal/parts';
@@ -34,6 +34,7 @@ type Handlers = {
   onFocus?: (e: FocusEvent) => void;
   onBlur?: (e: FocusEvent) => void;
   onKeyDown?: (e: KeyboardEvent) => void;
+  onClick?: (e: MouseEvent<HTMLElement>) => void;
   'aria-describedby'?: string;
   ref?: Ref<HTMLElement>;
 };
@@ -55,7 +56,17 @@ function Arrow({ side }: { side: TooltipSide }) {
   );
 }
 
-export function Tooltip({ content, side = 'top', delay = 500, children, classNames, styles: partStyles }: TooltipProps) {
+// Props a Popover or Menu adds when a Tooltip wraps their trigger; passed on to the child.
+type TriggerPassThrough = {
+  onClick?: (e: MouseEvent<HTMLElement>) => void;
+  'aria-expanded'?: boolean;
+  'aria-controls'?: string;
+  'aria-haspopup'?: string | boolean;
+};
+
+export const Tooltip = forwardRef<HTMLElement, TooltipProps>(function Tooltip(props, forwardedRef) {
+  const { content, side = 'top', delay = 500, children, classNames, styles: partStyles } = props;
+  const { onClick: outerClick, ...outerAria } = props as TooltipProps & TriggerPassThrough;
   const part = parts<TooltipPart>('tooltip', { classNames, styles: partStyles });
   const id = useId();
   const triggerRef = useRef<HTMLElement | null>(null);
@@ -137,12 +148,21 @@ export function Tooltip({ content, side = 'top', delay = 500, children, classNam
 
   const setTriggerRef = (node: HTMLElement | null) => {
     triggerRef.current = node;
+    if (typeof forwardedRef === 'function') forwardedRef(node);
+    else if (forwardedRef) forwardedRef.current = node;
     if (typeof childRef === 'function') childRef(node);
     else if (childRef && typeof childRef === 'object') (childRef as { current: HTMLElement | null }).current = node;
   };
 
+  const passed = Object.fromEntries(Object.entries(outerAria).filter(([k]) => k.startsWith('aria-')));
   const trigger = cloneElement(child, {
+    ...passed,
     ref: setTriggerRef,
+    onClick: (e: MouseEvent<HTMLElement>) => {
+      p.onClick?.(e);
+      outerClick?.(e);
+      hide();
+    },
     'aria-describedby': [p['aria-describedby'], open ? id : undefined].filter(Boolean).join(' ') || undefined,
     onMouseEnter: (e: MouseEvent) => {
       p.onMouseEnter?.(e);
@@ -186,4 +206,4 @@ export function Tooltip({ content, side = 'top', delay = 500, children, classNam
         )}
     </>
   );
-}
+});

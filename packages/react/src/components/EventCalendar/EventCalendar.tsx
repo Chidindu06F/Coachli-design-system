@@ -13,6 +13,7 @@ import { addDays, addMonths, before, formatDate, monthGrid, sameDay, sameMonth, 
 import { Popover } from '../Popover';
 import { SegmentedControl } from '../SegmentedControl';
 import { TAG_COLORS } from '../Tag';
+import { Tooltip } from '../Tooltip';
 import type { TagColor } from '../Tag';
 import styles from './EventCalendar.module.css';
 
@@ -302,9 +303,11 @@ export function EventCalendar({
         <div className={styles.lead}>
           {/* The arrows sit either side of the period they move, so it is clear what they change. */}
           <span {...part('nav', styles.nav)}>
-            <CompactButton variant="ghost" aria-label={`Previous ${navLabel}`} title={`Previous ${navLabel}`} onClick={() => step(-1)}>
-              <Icon name="CaretLeft" />
-            </CompactButton>
+            <Tooltip content={`Previous ${navLabel}`}>
+              <CompactButton variant="ghost" aria-label={`Previous ${navLabel}`} onClick={() => step(-1)}>
+                <Icon name="CaretLeft" />
+              </CompactButton>
+            </Tooltip>
             {header === 'full' ? (
               <h2 {...part('title', [styles.title, styles[`title-${mode}`]])}>
                 <button
@@ -322,9 +325,11 @@ export function EventCalendar({
             ) : (
               <h2 {...part('title', [styles.title, styles[`title-${mode}`]])} aria-live="polite">{title}</h2>
             )}
-            <CompactButton variant="ghost" aria-label={`Next ${navLabel}`} title={`Next ${navLabel}`} onClick={() => step(1)}>
-              <Icon name="CaretRight" />
-            </CompactButton>
+            <Tooltip content={`Next ${navLabel}`}>
+              <CompactButton variant="ghost" aria-label={`Next ${navLabel}`} onClick={() => step(1)}>
+                <Icon name="CaretRight" />
+              </CompactButton>
+            </Tooltip>
           </span>
         </div>
         {header === 'full' && views.length > 1 && (
@@ -440,8 +445,8 @@ export function EventCalendar({
           <div ref={grid} {...part('month', styles.month)} role="grid" aria-label={title} onKeyDown={onKey}>
             <div className={styles.weekdays} role="row">
               {weekdays.map((w) => (
-                <span key={w.long} role="columnheader" {...part('weekday', styles.weekday)}>
-                  <abbr title={w.long}>{w.short}</abbr>
+                <span key={w.long} role="columnheader" aria-label={w.long} {...part('weekday', styles.weekday)}>
+                  <span aria-hidden="true">{w.short}</span>
                 </span>
               ))}
             </div>

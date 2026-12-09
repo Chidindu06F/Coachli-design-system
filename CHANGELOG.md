@@ -5,6 +5,7 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 ## Unreleased
 
 ### Changes
+- **Icon buttons show the design system Tooltip, not the browser's.** The Rich text editor toolbar (bold, italic, lists, quote, code, undo, redo, link, image) and the Event calendar's previous and next arrows used the browser's own `title` text on hover. They now use `Tooltip`, which also shows on keyboard focus. `Tooltip` can now wrap the trigger of a `Popover` or `Menu`: it passes the trigger's click and ARIA wiring to the button inside, and hides when the button is clicked. Event calendar weekday headers say the full day name to screen readers without a hover tooltip.
 - **On-colour tokens are linked in dark mode.** `text/on-status`, `icon/on-status` and `icon/on-contrast` had a typed `#1A1A1A` in dark mode instead of a primitive. They now point to `colours/black/500` (#1C1C1C), in Figma and in code, so they follow the black ramp like every other semantic colour. The change can't be seen.
 
 ## 0.4.0

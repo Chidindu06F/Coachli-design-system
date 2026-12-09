@@ -15,6 +15,7 @@ import { LinkButton } from '../LinkButton';
 import { Menu } from '../Menu';
 import { Popover } from '../Popover';
 import { Tab, TabList, TabPanel, Tabs } from '../Tabs';
+import { Tooltip } from '../Tooltip';
 import { escapeHTML, normalizeImageLink, normalizeLink, sanitizePastedHTML } from './sanitize';
 import styles from './RichTextEditor.module.css';
 
@@ -319,21 +320,21 @@ export const RichTextEditor = forwardRef<RichTextEditorHandle, RichTextEditorPro
   };
 
   const tool = (c: Command, on: boolean, onClick: () => void) => (
-    <CompactButton
-      key={c.label}
-      variant="ghost"
-      round
-      aria-label={c.label}
-      title={c.shortcut ? `${c.label} (${c.shortcut})` : c.label}
-      aria-pressed={on}
-      selected={on}
-      disabled={disabled}
-      // Keep the text selection when clicking a toolbar button.
-      onMouseDown={(e) => e.preventDefault()}
-      onClick={onClick}
-    >
-      <Icon name={c.icon} />
-    </CompactButton>
+    <Tooltip key={c.label} content={c.shortcut ? `${c.label} (${c.shortcut})` : c.label}>
+      <CompactButton
+        variant="ghost"
+        round
+        aria-label={c.label}
+        aria-pressed={on}
+        selected={on}
+        disabled={disabled}
+        // Keep the text selection when clicking a toolbar button.
+        onMouseDown={(e) => e.preventDefault()}
+        onClick={onClick}
+      >
+        <Icon name={c.icon} />
+      </CompactButton>
+    </Tooltip>
   );
 
   const part = parts<RichTextEditorPart>('rich-text-editor', { classNames, styles: partStyles });
@@ -462,9 +463,11 @@ function LinkPopover({ disabled, active, getInitial, onApply, onRemove }: {
       align="start"
       title={editing ? 'Edit link' : 'Add link'}
       trigger={
-        <CompactButton variant="ghost" round aria-label={active ? 'Edit link' : 'Add link'} aria-pressed={active} selected={active} disabled={disabled} onMouseDown={keepSelection}>
-          <Icon name="Link" />
-        </CompactButton>
+        <Tooltip content={active ? 'Edit link' : 'Add link'}>
+          <CompactButton variant="ghost" round aria-label={active ? 'Edit link' : 'Add link'} aria-pressed={active} selected={active} disabled={disabled} onMouseDown={keepSelection}>
+            <Icon name="Link" />
+          </CompactButton>
+        </Tooltip>
       }
       actions={
         <>
@@ -566,9 +569,11 @@ function ImagePopover({ disabled, canUpload, maxSize, check, onUpload, onApply }
       align="start"
       title="Add image"
       trigger={
-        <CompactButton variant="ghost" round aria-label="Add image" disabled={disabled} onMouseDown={keepSelection}>
-          <Icon name="Image" />
-        </CompactButton>
+        <Tooltip content="Add image">
+          <CompactButton variant="ghost" round aria-label="Add image" disabled={disabled} onMouseDown={keepSelection}>
+            <Icon name="Image" />
+          </CompactButton>
+        </Tooltip>
       }
       actions={
         showActions ? (
