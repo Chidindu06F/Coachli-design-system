@@ -12,7 +12,7 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  padding: var(--coachli-spacing-1);
+  padding: var(--coachli-spacing-2);
   border: 0;
   border-radius: var(--coachli-radius-3);
   background: var(--bg);

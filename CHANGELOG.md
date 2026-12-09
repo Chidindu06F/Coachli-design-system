@@ -4,6 +4,11 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+## 0.5.3
+
+### Changes
+- **CompactButton has more room around its icon.** Padding goes from 2px (`spacing-1`) to 4px (`spacing-2`), so Large is 28px and Medium is 24px; icons stay 20px and 16px. Fields keep their height. A field label with an info button is 4px taller. Updated in the Figma library (all 72 variants) and in code.
+
 ## 0.5.2
 
 ### Changes
