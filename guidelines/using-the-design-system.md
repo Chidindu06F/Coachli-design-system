@@ -39,4 +39,3 @@ The designer adds every new component to the Figma library first, then to the Re
 | React components and tokens | GitHub: Chidindu06F/Coachli-design-system, published as `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens` |
 | Live component docs | Storybook: https://chidindu06f.github.io/Coachli-design-system/ |
 | What changed and when | `CHANGELOG.md` in the repository |
-| Page-by-page product rules | `DEVELOPERS.md` in the repository |

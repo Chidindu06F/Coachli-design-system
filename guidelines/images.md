@@ -19,15 +19,8 @@ Until someone uploads their own image, Coachli shows a default:
 - Don't put text, badges or buttons on the pattern, and don't use it as a background for real content.
 - Replace it as soon as a real image is uploaded.
 
-## Covers
-
-- Every offering except sessions needs a cover, so lists and cards show the real cover. Only sessions can have no cover; they show the placeholder.
-- In tables and lists, offerings show the cover as a rounded thumbnail before the name: 36px in tables, 40px in lists, 8px radius.
-- Covers can come from an upload, Unsplash or a Canva template.
-
 ## Profile photos
 
-- Coaches have a photo. People who are only customers show their initials. Customers who also have a coach account show their photo.
 - Give the same person the same avatar colour every time.
 
 ## Sample images in designs

@@ -47,19 +47,6 @@ All Coachli text is written in **sentence case**, never title case or all caps.
 | Confirm modal | Title asks the question; body says what happens; button repeats the verb | Delete this discount? / Customers can no longer use this code. / Delete |
 | Alert | One line about this page | Your bank account needs verifying before your next payout. |
 | Announcement bar | Event name and date only, 60 characters at most | Coachli Creators Summit · Thu 26 Nov |
-| Greeting | Good morning / afternoon / evening, first name | Good morning, John |
-
-## Product words
-
-| Use | Don't use |
-| --- | --- |
-| One-off session, Session bundle | 1:1 session (for the single kind) |
-| Live event | Webinar, class |
-| Digital product, Service, Subscription | Item, listing |
-| Customer | Client, buyer, user |
-| Coach | Creator, host, seller |
-| Payout | Withdrawal (as a page name) |
-| Plural in menus that list kinds: One-off sessions, Live events | Singular |
 
 ## Names and sample data
 

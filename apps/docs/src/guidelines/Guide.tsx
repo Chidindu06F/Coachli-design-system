@@ -10,7 +10,6 @@ const pages: Record<string, string> = {
   'copy': 'guidelines-writing-copy',
   'formats': 'guidelines-formats',
   'images': 'guidelines-images',
-  'designing-screens': 'guidelines-designing-screens',
   'design-gaps': 'guidelines-design-gaps',
   'ai-setup': 'guidelines-ai-setup',
 };

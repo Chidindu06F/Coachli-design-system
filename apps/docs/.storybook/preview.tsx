@@ -20,7 +20,7 @@ const preview: Preview = {
     backgrounds: { disable: true },
     a11y: { test: 'todo' },
     options: {
-      storySort: { order: ['Introduction', 'Developer setup', 'Guidelines', ['Overview', 'Using the design system', 'Choosing components', 'Patterns', 'Writing copy', 'Formats', 'Images', 'Designing screens', 'Design gaps', 'AI setup'], 'Customising', 'Foundations', ['Colors', 'Palette', 'Typography', 'Spacing & Radius', 'Grid & Layout', 'Illustrations', 'Awards'], 'Components'] },
+      storySort: { order: ['Introduction', 'Developer setup', 'Guidelines', ['Overview', 'Using the design system', 'Choosing components', 'Patterns', 'Writing copy', 'Formats', 'Images', 'Design gaps', 'AI setup'], 'Customising', 'Foundations', ['Colors', 'Palette', 'Typography', 'Spacing & Radius', 'Grid & Layout', 'Illustrations', 'Awards'], 'Components'] },
     },
   },
 };

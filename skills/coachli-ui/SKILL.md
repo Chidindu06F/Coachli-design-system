@@ -15,13 +15,12 @@ The full rules are in the `guidelines/` folder of the design system. Read the fi
 | --- | --- |
 | Any UI work | `${CLAUDE_PLUGIN_ROOT}/guidelines/using-the-design-system.md` |
 | Picking a component | `${CLAUDE_PLUGIN_ROOT}/guidelines/choosing-components.md` |
-| Layout, menus, drawers, tables, create flows | `${CLAUDE_PLUGIN_ROOT}/guidelines/patterns.md` |
+| Layout, menus, drawers, tables | `${CLAUDE_PLUGIN_ROOT}/guidelines/patterns.md` |
 | Images, avatars, covers, icons | `${CLAUDE_PLUGIN_ROOT}/guidelines/images.md` |
-| Designing in Figma (states, page layout) | `${CLAUDE_PLUGIN_ROOT}/guidelines/designing-screens.md` |
 | Any text on screen | the `coachli-copy` skill |
 | A screen or state that isn't designed | the `coachli-gaps` skill |
 
-If that path doesn't exist (the skill was copied by hand), read the same files on GitHub: `https://github.com/Chidindu06F/Coachli-design-system/tree/main/guidelines`. Page-by-page product rules are in `DEVELOPERS.md` in the same repository.
+If that path doesn't exist (the skill was copied by hand), read the same files on GitHub: `https://github.com/Chidindu06F/Coachli-design-system/tree/main/guidelines`.
 
 ## The rules
 
@@ -76,8 +75,6 @@ Text uses the `Text` component. Icons are Phosphor, Regular weight.
 - Tables: first column semibold, every other cell regular `text/primary`; on mobile one bordered card of `ListItem`s with dividers.
 - Tabs holding a list show a count badge.
 - Badges are never the brand colour.
-- Create flows: Cancel/Back left; Save as draft then Next or Publish right. Edit pages: Next and Update.
-- Mobile create top bar: ✕, title, then one icon-only Secondary Small ⋮ Button that opens a `Menu` with Preview and Watch demo video. Mobile edit top bar: ✕, name, ⋮ whose menu starts with Sales and insights.
 - Missing images use `ImagePlaceholder`; missing profile photos use `Avatar` initials.
 - Form fields 20px apart (`--halo-spacing-8`).
 - Page titles and greetings are `<Heading>` (24); section titles `<Heading size="sm">` (18). Body text is `<Text>`. Never style a raw `<h1>` yourself.

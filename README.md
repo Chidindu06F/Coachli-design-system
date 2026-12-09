@@ -11,8 +11,6 @@ The components and design tokens for the Coachli dashboard. It's themed with the
 - **Dashboard designs:** [Coachli](https://www.figma.com/design/toCoFh482t5Ho9OU7it9lA/Coachli).
 - **Storybook (live docs and playground):** https://chidindu06f.github.io/Coachli-design-system/
 
-> Building the dashboard? Start with **[DEVELOPERS.md](DEVELOPERS.md)**.
-
 ## Packages
 
 Published to GitHub Packages:
@@ -64,6 +62,31 @@ Every token is a CSS variable. They keep Halo's `--halo-` prefix so improvements
   border-radius: var(--halo-radius-md);
 }
 ```
+
+## Animations
+
+Confetti is the only animation that is not built into a component's own behaviour. Use the `Confetti` component; do not write your own:
+
+```tsx
+import { Confetti, Modal } from '@chidindu06f/coachli-react';
+
+<Modal open={open} onClose={close} title="Session published">
+  <div style={{ position: 'relative' }}>
+    <Confetti />
+    {/* modal content */}
+  </div>
+</Modal>
+```
+
+It plays once when the modal opens, is clipped at the edge of its parent and removes itself when it ends. Try it in Storybook under Components / Confetti.
+
+## Updating
+
+```bash
+npm install @chidindu06f/coachli-react@latest @chidindu06f/coachli-tokens@latest
+```
+
+Token changes need no code changes. Component changes are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Working on the design system
 

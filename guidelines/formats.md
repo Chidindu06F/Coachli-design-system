@@ -5,8 +5,6 @@
 - **Currency code first, then a space, then the amount:** NGN 10,000, USD 50, GBP 1,250. Codes, not symbols, because coaches sell in many currencies.
 - **No `.00`.** Whole amounts have no decimals: NGN 10,000, NGN 0. Show two decimals only when they aren't zero: NGN 10,000.50, USD 0.92.
 - **Thousands use commas:** 1,000 and 1,250,000.
-- **Pay what you want** shows the minimum with a plus: USD 20+.
-- **Free** offerings say Free, not USD 0. Metric cards with no data show the zero: USD 0.
 - **Price fields** show the currency code in the prefix, no flag. Currency selects elsewhere show the flag before the code.
 - Applies everywhere: tables, cards, totals, fees, buttons, inputs, toasts and emails.
 
@@ -39,7 +37,6 @@ new Intl.NumberFormat('en', {
 | Countdown badge | Starts in … | Starts in 2 hrs |
 
 - Times show in the coach's (or customer's) time zone. Show the zone when it can be unclear: 9:30 AM WAT.
-- Due dates in tables show only the date.
 
 ## Durations
 
@@ -49,7 +46,6 @@ new Intl.NumberFormat('en', {
 
 - Full name in tables and details; first name in greetings.
 - Initials in avatars: two letters, first and last name (JD).
-- Locations: the platform name (Google Meet, Zoom, Coachli video) or the city for physical events.
 
 ## Separators
 

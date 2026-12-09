@@ -14,10 +14,9 @@ These files are the full written source. When a rule changes, change it here, an
 | --- | --- |
 | [Using the design system](using-the-design-system.md) | The rules: components only, no detaching, slots, when a new component is allowed, who adds what |
 | [Choosing components](choosing-components.md) | The best component for each job |
-| [Patterns](patterns.md) | Layout and behaviour we have already decided |
+| [Patterns](patterns.md) | How the components are laid out and behave together |
 | [Writing copy](copy.md) | How Coachli writes: short, plain, one line |
 | [Formats](formats.md) | Money, numbers, dates, times, durations, names |
 | [Images](images.md) | Default images, covers, profile photos, logos |
-| [Designing screens](designing-screens.md) | States, how Figma pages are laid out, prototypes, dev notes |
 | [Design gaps](design-gaps.md) | What to do when a screen or state is missing |
 | [AI setup](ai-setup.md) | Connecting Figma, Claude Code and other AI tools, for designers and developers |
