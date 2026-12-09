@@ -1,6 +1,7 @@
 import { forwardRef } from 'react';
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { parts } from '../../internal/parts';
+import { pressHandlers } from '../../internal/press';
 import type { PartsProps } from '../../internal/parts';
 import styles from './CompactButton.module.css';
 
@@ -26,13 +27,13 @@ export interface CompactButtonProps extends ButtonHTMLAttributes<HTMLButtonEleme
 }
 
 export const CompactButton = forwardRef<HTMLButtonElement, CompactButtonProps>(function CompactButton(
-  { variant = 'stroke', size = 'lg', round = false, selected, children, className, classNames, styles: partStyles, style, type = 'button', ...rest },
+  { variant = 'stroke', size = 'lg', round = false, selected, children, className, classNames, styles: partStyles, style, type = 'button', onPointerDown, onPointerUp, onPointerLeave, onPointerCancel, ...rest },
   ref,
 ) {
   const part = parts<CompactButtonPart>('compact-button', { classNames, styles: partStyles });
 
   return (
-    <button ref={ref} type={type} {...part('root', [styles.button, styles[variant], styles[size], round && styles.round, selected && styles.selected, className], style)} aria-pressed={selected} {...rest}>
+    <button ref={ref} type={type} {...part('root', [styles.button, styles[variant], styles[size], round && styles.round, selected && styles.selected, className], style)} aria-pressed={selected} {...rest} {...pressHandlers(0.9, { onPointerDown, onPointerUp, onPointerLeave, onPointerCancel })}>
       <span {...part('icon', styles.icon)} aria-hidden="true">{children}</span>
     </button>
   );

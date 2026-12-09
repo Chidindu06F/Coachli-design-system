@@ -22,10 +22,11 @@
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
   /* Same motion as Button. Small, so it shrinks a little more: 88% */
+  /* Release springs back: it grows a touch past full size, then settles */
   transition:
     background-color 120ms ease,
     box-shadow 180ms ease,
-    scale 180ms ease-out;
+    scale 420ms cubic-bezier(0.34, 1.8, 0.64, 1);
 }
 
 .icon {
@@ -59,11 +60,18 @@
   background: var(--bg-hover);
 }
 
-/* Press: shrink quickly while held down. `scale` (not `transform`) so a button that is positioned with a
-   transform, like the Carousel arrows, stays in place. */
-.button:active:not(:disabled) {
-  scale: 0.88;
-  transition-duration: 120ms, 180ms, 80ms;
+/* Press: pointer presses are animated in JS (internal/press.ts) so even a quick tap shrinks and springs back.
+   This rule covers Space and Enter. `scale` (not `transform`) so a button positioned with a transform, like the
+   Carousel arrows, stays in place. Hover prepares a layer so the icon scales smoothly. */
+.button:hover:not(:disabled) {
+  will-change: scale;
+}
+.button:active:focus-visible:not(:disabled) {
+  scale: 0.9;
+  transition:
+    background-color 120ms ease,
+    box-shadow 180ms ease,
+    scale 120ms cubic-bezier(0.3, 0, 0.5, 1);
 }
 
 .button:focus-visible {

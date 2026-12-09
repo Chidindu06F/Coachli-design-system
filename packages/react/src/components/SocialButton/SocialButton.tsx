@@ -2,6 +2,7 @@ import { forwardRef } from 'react';
 import type { ButtonHTMLAttributes, ComponentType, ReactNode, SVGProps } from 'react';
 import { AppleLogo, DropboxLogo, GitHubLogo, GoogleLogo, LinkedInLogo, XLogo } from './logos';
 import { parts } from '../../internal/parts';
+import { pressHandlers } from '../../internal/press';
 import type { PartsProps } from '../../internal/parts';
 import styles from './SocialButton.module.css';
 
@@ -34,7 +35,7 @@ export interface SocialButtonProps extends ButtonHTMLAttributes<HTMLButtonElemen
 }
 
 export const SocialButton = forwardRef<HTMLButtonElement, SocialButtonProps>(function SocialButton(
-  { provider, variant = 'filled', iconOnly = false, fullWidth = false, children, className, classNames, styles: partStyles, style, type = 'button', ...rest },
+  { provider, variant = 'filled', iconOnly = false, fullWidth = false, children, className, classNames, styles: partStyles, style, type = 'button', onPointerDown, onPointerUp, onPointerLeave, onPointerCancel, ...rest },
   ref,
 ) {
   const { name, Logo } = providers[provider];
@@ -50,6 +51,7 @@ export const SocialButton = forwardRef<HTMLButtonElement, SocialButtonProps>(fun
       type={type}
       {...part('root', [styles.button, styles[variant], styles[provider], iconOnly && styles.iconOnly, fullWidth && styles.fullWidth, className], style)}
       {...rest}
+      {...pressHandlers(iconOnly ? 0.9 : 0.95, { onPointerDown, onPointerUp, onPointerLeave, onPointerCancel })}
       // Icon-only buttons still need a name, so they fall back to "Continue with <provider>".
       aria-label={rest['aria-label'] ?? (iconOnly ? `Continue with ${name}` : undefined)}
     >
