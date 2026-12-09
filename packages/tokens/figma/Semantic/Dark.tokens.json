@@ -763,12 +763,18 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.10196078431372549,
-          0.10196078431372549,
-          0.10196078431372549
+          0.10980392156862745,
+          0.10980392156862745,
+          0.10980392156862745
         ],
         "alpha": 1,
-        "hex": "#1A1A1A"
+        "hex": "#1C1C1C"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableName": "colours/black/500",
+          "targetVariableSetName": "Primitives"
+        }
       }
     },
     "on-status": {
@@ -776,12 +782,18 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.10196078431372549,
-          0.10196078431372549,
-          0.10196078431372549
+          0.10980392156862745,
+          0.10980392156862745,
+          0.10980392156862745
         ],
         "alpha": 1,
-        "hex": "#1A1A1A"
+        "hex": "#1C1C1C"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableName": "colours/black/500",
+          "targetVariableSetName": "Primitives"
+        }
       }
     }
   },
@@ -962,12 +974,18 @@
       "$value": {
         "colorSpace": "srgb",
         "components": [
-          0.10196078431372549,
-          0.10196078431372549,
-          0.10196078431372549
+          0.10980392156862745,
+          0.10980392156862745,
+          0.10980392156862745
         ],
         "alpha": 1,
-        "hex": "#1A1A1A"
+        "hex": "#1C1C1C"
+      },
+      "$extensions": {
+        "com.figma.aliasData": {
+          "targetVariableName": "colours/black/500",
+          "targetVariableSetName": "Primitives"
+        }
       }
     },
     "chat-sent": {

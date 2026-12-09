@@ -4,6 +4,9 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+### Changes
+- **On-colour tokens are linked in dark mode.** `text/on-status`, `icon/on-status` and `icon/on-contrast` had a typed `#1A1A1A` in dark mode instead of a primitive. They now point to `colours/black/500` (#1C1C1C), in Figma and in code, so they follow the black ramp like every other semantic colour. The change can't be seen.
+
 ## 0.4.0
 
 ### Changes
