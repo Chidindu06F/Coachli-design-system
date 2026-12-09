@@ -5,7 +5,7 @@
 1. **Figma first.** Every component, token and pattern is decided in the COACHLI DESIGN SYSTEM Figma file first. The React package copies it. Code never has a variant, size or colour that Figma doesn't have.
 2. **Only design system components.** Every screen is built from library components: in Figma, instances from COACHLI DESIGN SYSTEM; in code, imports from `@chidindu06f/coachli-react`. No look-alike frames, no components copied from old files, no other UI library.
 3. **Don't detach.** Components have properties and slots for the things that change: text, icons, show/hide options, and slots for custom content (Modal body, Drawer content, Card content, Table cell). Use them. A detached instance stops getting library updates, so it slowly drifts from everything else.
-4. **Tokens, never values.** Colours, spacing, radius and text come from variables and text styles (Figma) or `var(--halo-…)` tokens (code). Never type a hex code or a pixel size. Hard-coded values break dark mode.
+4. **Tokens, never values.** Colours, spacing, radius and text come from variables and text styles (Figma) or `var(--coachli-…)` tokens (code). Never type a hex code or a pixel size. Hard-coded values break dark mode.
 5. **Light and dark.** Every screen works in both. In Figma, switch the Semantic mode on the frame; in code, `data-theme="dark"`.
 6. **Pick the best component, not just one that works.** Several components can often do a job, but one fits best. A choice between three options can be a Select, a Radio group, a Segmented control or Chips; each means something different. See [Choosing components](choosing-components.md).
 

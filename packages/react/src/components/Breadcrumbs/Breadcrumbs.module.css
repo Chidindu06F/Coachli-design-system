@@ -1,7 +1,7 @@
 /* Values mirror the Breadcrumb item, Breadcrumb separator and Breadcrumbs sets in Figma (Breadcrumbs page). */
 
-.sm { --fs: var(--halo-font-size-sm); --lh: var(--halo-line-height-sm); --gap: var(--halo-spacing-3); --icon: 14px; }
-.md { --fs: var(--halo-font-size-md); --lh: var(--halo-line-height-md); --gap: var(--halo-spacing-4); --icon: 16px; }
+.sm { --fs: var(--coachli-font-size-sm); --lh: var(--coachli-line-height-sm); --gap: var(--coachli-spacing-3); --icon: 14px; }
+.md { --fs: var(--coachli-font-size-md); --lh: var(--coachli-line-height-md); --gap: var(--coachli-spacing-4); --icon: 16px; }
 
 .list {
   display: flex;
@@ -10,9 +10,9 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  font-family: var(--halo-font-family-label);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--fs);
-  font-weight: var(--halo-font-weight-regular);
+  font-weight: var(--coachli-font-weight-regular);
   line-height: var(--lh);
   white-space: nowrap;
 }
@@ -26,19 +26,19 @@
 .current {
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
 }
 
 .link {
-  border-radius: var(--halo-radius-2);
-  color: var(--halo-text-secondary);
+  border-radius: var(--coachli-radius-2);
+  color: var(--coachli-text-secondary);
   text-decoration: none;
 }
 
 /* Keyboard focus looks the same as hover */
 .link:hover,
 .link:focus-visible {
-  color: var(--halo-text-primary);
+  color: var(--coachli-text-primary);
   outline: none;
 }
 
@@ -48,8 +48,8 @@
 }
 
 .current {
-  color: var(--halo-text-primary);
-  font-weight: var(--halo-font-weight-semibold);
+  color: var(--coachli-text-primary);
+  font-weight: var(--coachli-font-weight-semibold);
 }
 
 .icon {
@@ -66,12 +66,12 @@
 .separator {
   display: flex;
   align-items: center;
-  color: var(--halo-text-disabled);
+  color: var(--coachli-text-disabled);
   user-select: none;
 }
 
 .separator > svg {
   width: var(--icon);
   height: var(--icon);
-  color: var(--halo-icon-disabled);
+  color: var(--coachli-icon-disabled);
 }

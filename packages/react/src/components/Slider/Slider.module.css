@@ -4,36 +4,36 @@
 .md { --track-h: 6px; --thumb: 20px; }
 
 .field {
-  --fill: var(--halo-surface-brand-contrast);
+  --fill: var(--coachli-surface-brand-contrast);
   display: flex;
   flex-direction: column;
   gap: 0;
   width: 100%;
 }
-.field:has(.range:disabled) { --fill: var(--halo-text-disabled); }
+.field:has(.range:disabled) { --fill: var(--coachli-text-disabled); }
 
-.header { display: flex; justify-content: space-between; align-items: center; gap: var(--halo-spacing-4); }
+.header { display: flex; justify-content: space-between; align-items: center; gap: var(--coachli-spacing-4); }
 .label {
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
-  font-size: var(--halo-font-size-sm);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-sm);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
+  font-size: var(--coachli-font-size-sm);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-sm);
 }
 .value {
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-md);
-  line-height: var(--halo-line-height-md);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-md);
+  line-height: var(--coachli-line-height-md);
   font-variant-numeric: tabular-nums;
 }
 .ends {
   display: flex;
   justify-content: space-between;
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
 }
 
 /* The track is drawn behind the input; the input only draws the handle */
@@ -49,13 +49,13 @@
   position: absolute;
   top: 50%;
   height: var(--track-h);
-  border-radius: var(--halo-radius-10);
+  border-radius: var(--coachli-radius-10);
   transform: translateY(-50%);
 }
 .track::before {
   left: calc(var(--thumb) / -2);
   right: calc(var(--thumb) / -2);
-  background: var(--halo-surface-secondary);
+  background: var(--coachli-surface-secondary);
 }
 /* Brand fill from the start (or the first handle) to the handle */
 .track::after {
@@ -64,7 +64,7 @@
   background: var(--fill);
 }
 .dual::after { left: var(--from); }
-.track:has(.range:disabled)::before { background: var(--halo-button-disabled); }
+.track:has(.range:disabled)::before { background: var(--coachli-button-disabled); }
 
 .range {
   position: absolute;
@@ -86,7 +86,7 @@
   width: var(--thumb);
   height: var(--thumb);
   border-radius: 50%;
-  background: var(--halo-surface-primary);
+  background: var(--coachli-surface-primary);
   box-shadow: inset 0 0 0 2px var(--fill);
 }
 .range::-moz-range-thumb {
@@ -94,19 +94,19 @@
   height: var(--thumb);
   border: 0;
   border-radius: 50%;
-  background: var(--halo-surface-primary);
+  background: var(--coachli-surface-primary);
   box-shadow: inset 0 0 0 2px var(--fill);
 }
-.range:hover:not(:disabled) { --fill: var(--halo-surface-brand-heavy-contrast); }
+.range:hover:not(:disabled) { --fill: var(--coachli-surface-brand-heavy-contrast); }
 .range:focus-visible { outline: none; }
 .range:focus-visible::-webkit-slider-thumb {
-  box-shadow: inset 0 0 0 2px var(--fill), 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus);
+  box-shadow: inset 0 0 0 2px var(--fill), 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus);
 }
 .range:focus-visible::-moz-range-thumb {
-  box-shadow: inset 0 0 0 2px var(--fill), 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus);
+  box-shadow: inset 0 0 0 2px var(--fill), 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus);
 }
-.range:disabled::-webkit-slider-thumb { box-shadow: inset 0 0 0 2px var(--halo-border-secondary); }
-.range:disabled::-moz-range-thumb { box-shadow: inset 0 0 0 2px var(--halo-border-secondary); }
+.range:disabled::-webkit-slider-thumb { box-shadow: inset 0 0 0 2px var(--coachli-border-secondary); }
+.range:disabled::-moz-range-thumb { box-shadow: inset 0 0 0 2px var(--coachli-border-secondary); }
 
 /* Two handles: let clicks through the inputs except on the handles */
 .dual .range { pointer-events: none; }

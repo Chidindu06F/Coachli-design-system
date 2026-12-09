@@ -1,11 +1,11 @@
 /* Values mirror the Accordion item component set in Figma (Accordion page). */
 
 .item {
-  padding-block: var(--halo-spacing-7);
+  padding-block: var(--coachli-spacing-7);
 }
 
 .divider {
-  border-bottom: 1px solid var(--halo-border-secondary);
+  border-bottom: 1px solid var(--coachli-border-secondary);
 }
 
 .heading {
@@ -15,16 +15,16 @@
 .header {
   display: flex;
   align-items: center;
-  gap: var(--halo-spacing-md);
+  gap: var(--coachli-spacing-md);
   width: 100%;
   padding: 0;
   border: 0;
   background: none;
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-heading);
-  font-size: var(--halo-font-size-lg);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-lg);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-heading);
+  font-size: var(--coachli-font-size-lg);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-lg);
   text-align: left;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
@@ -39,9 +39,9 @@
 .iconBox {
   display: inline-flex;
   flex-shrink: 0;
-  padding: var(--halo-spacing-1);
-  border-radius: var(--halo-radius-3);
-  color: var(--halo-icon-primary);
+  padding: var(--coachli-spacing-1);
+  border-radius: var(--coachli-radius-3);
+  color: var(--coachli-icon-primary);
   transition: background-color 120ms ease;
 }
 
@@ -50,29 +50,29 @@
 /* Hover and keyboard focus look the same */
 .header:hover:not(:disabled),
 .header:focus-visible {
-  color: var(--halo-text-brand);
+  color: var(--coachli-text-brand);
   outline: none;
 }
 
 .header:hover:not(:disabled) .iconBox,
 .header:focus-visible .iconBox {
-  background: var(--halo-surface-secondary);
+  background: var(--coachli-surface-secondary);
 }
 
 .disabled .header {
-  color: var(--halo-text-disabled);
+  color: var(--coachli-text-disabled);
   cursor: not-allowed;
 }
 
 .disabled .iconBox {
-  color: var(--halo-icon-disabled);
+  color: var(--coachli-icon-disabled);
 }
 
 /* Disabled content turns grey, whatever is in the slot */
 .disabled .panel {
-  --halo-text-primary: var(--halo-text-disabled);
-  --halo-text-contrast: var(--halo-text-disabled);
-  --halo-text-secondary: var(--halo-text-disabled);
+  --coachli-text-primary: var(--coachli-text-disabled);
+  --coachli-text-contrast: var(--coachli-text-disabled);
+  --coachli-text-secondary: var(--coachli-text-disabled);
 }
 
 /* ---------- Opening and closing ---------- */
@@ -94,7 +94,7 @@
 }
 
 .panelBody {
-  padding-top: var(--halo-spacing-4);
+  padding-top: var(--coachli-spacing-4);
 }
 
 @media (prefers-reduced-motion: reduce) {

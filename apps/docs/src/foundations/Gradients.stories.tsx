@@ -12,15 +12,15 @@ const css = `@property --highlight-angle {
   border: 1.5px solid transparent;
   border-radius: 16px;
   background:
-    linear-gradient(var(--halo-surface-primary), var(--halo-surface-primary)) padding-box,
+    linear-gradient(var(--coachli-surface-primary), var(--coachli-surface-primary)) padding-box,
     conic-gradient(
       from var(--highlight-angle),
-      var(--halo-gradient-highlight-1),
-      var(--halo-gradient-highlight-2),
-      var(--halo-gradient-highlight-3),
-      var(--halo-gradient-highlight-4),
-      var(--halo-gradient-highlight-5),
-      var(--halo-gradient-highlight-1)
+      var(--coachli-gradient-highlight-1),
+      var(--coachli-gradient-highlight-2),
+      var(--coachli-gradient-highlight-3),
+      var(--coachli-gradient-highlight-4),
+      var(--coachli-gradient-highlight-5),
+      var(--coachli-gradient-highlight-1)
     ) border-box;
   animation: highlight-turn 8s linear infinite;
 }
@@ -38,20 +38,20 @@ const still = `.highlight-border-still {
   border: 1.5px solid transparent;
   border-radius: 16px;
   background:
-    linear-gradient(var(--halo-surface-primary), var(--halo-surface-primary)) padding-box,
+    linear-gradient(var(--coachli-surface-primary), var(--coachli-surface-primary)) padding-box,
     linear-gradient(90deg,
-      var(--halo-gradient-highlight-1),
-      var(--halo-gradient-highlight-2) 25%,
-      var(--halo-gradient-highlight-3) 50%,
-      var(--halo-gradient-highlight-4) 75%,
-      var(--halo-gradient-highlight-5)) border-box;
+      var(--coachli-gradient-highlight-1),
+      var(--coachli-gradient-highlight-2) 25%,
+      var(--coachli-gradient-highlight-3) 50%,
+      var(--coachli-gradient-highlight-4) 75%,
+      var(--coachli-gradient-highlight-5)) border-box;
 }`;
 
 function Card({ className, label }: { className: string; label: string }) {
   return (
     <div
       className={className}
-      style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '20px 24px', maxWidth: 720, color: 'var(--halo-text-primary)', fontWeight: 600, fontSize: 'var(--halo-font-size-md)' }}
+      style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '20px 24px', maxWidth: 720, color: 'var(--coachli-text-primary)', fontWeight: 600, fontSize: 'var(--coachli-font-size-md)' }}
     >
       <span>Finish setting up your account</span>
       <span style={styles.muted}>{label}</span>
@@ -59,7 +59,7 @@ function Card({ className, label }: { className: string; label: string }) {
   );
 }
 
-const pre = { ...styles.code, display: 'block', whiteSpace: 'pre', background: 'var(--halo-surface-minimal)', padding: 16, borderRadius: 12, overflowX: 'auto', maxWidth: 720, boxSizing: 'border-box' } as const;
+const pre = { ...styles.code, display: 'block', whiteSpace: 'pre', background: 'var(--coachli-surface-minimal)', padding: 16, borderRadius: 12, overflowX: 'auto', maxWidth: 720, boxSizing: 'border-box' } as const;
 
 function Gradients() {
   return (

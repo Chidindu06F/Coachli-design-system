@@ -1,16 +1,16 @@
 /* Values mirror the Tab and Tabs sets in Figma (Tabs page). */
 
-.tabs { display: flex; flex-direction: column; gap: var(--halo-spacing-7); }
+.tabs { display: flex; flex-direction: column; gap: var(--coachli-spacing-7); }
 .vertical { flex-direction: row; align-items: flex-start; }
 
-.md { --h: 40px; --pad: var(--halo-spacing-6); --text-size: var(--halo-font-size-md); --text-height: var(--halo-line-height-md); }
-.sm { --h: 32px; --pad: var(--halo-spacing-5); --text-size: var(--halo-font-size-sm); --text-height: var(--halo-line-height-sm); }
+.md { --h: 40px; --pad: var(--coachli-spacing-6); --text-size: var(--coachli-font-size-md); --text-height: var(--coachli-line-height-md); }
+.sm { --h: 32px; --pad: var(--coachli-spacing-5); --text-size: var(--coachli-font-size-sm); --text-height: var(--coachli-line-height-sm); }
 
-.list { display: flex; gap: var(--halo-spacing-2); }
-.line .list { box-shadow: inset 0 -1px 0 var(--halo-border-secondary); }
-.vertical .list { flex-direction: column; flex-shrink: 0; width: 200px; gap: var(--halo-spacing-1); }
-.vertical.line .list { box-shadow: inset 1px 0 0 var(--halo-border-secondary); }
-.pill .list { gap: var(--halo-spacing-2); }
+.list { display: flex; gap: var(--coachli-spacing-2); }
+.line .list { box-shadow: inset 0 -1px 0 var(--coachli-border-secondary); }
+.vertical .list { flex-direction: column; flex-shrink: 0; width: 200px; gap: var(--coachli-spacing-1); }
+.vertical.line .list { box-shadow: inset 1px 0 0 var(--coachli-border-secondary); }
+.pill .list { gap: var(--coachli-spacing-2); }
 .fullWidth .tab { flex: 1; }
 
 .tab {
@@ -20,26 +20,26 @@
   height: var(--h);
   padding: 0;
   border: 0;
-  border-radius: var(--halo-radius-2);
+  border-radius: var(--coachli-radius-2);
   background: transparent;
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-label);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--text-size);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   line-height: var(--text-height);
   cursor: pointer;
   white-space: nowrap;
 }
 .tab:hover:not(:disabled),
-.selected { color: var(--halo-text-primary); }
-.tab:disabled { color: var(--halo-text-disabled); cursor: not-allowed; }
+.selected { color: var(--coachli-text-primary); }
+.tab:disabled { color: var(--coachli-text-disabled); cursor: not-allowed; }
 .tab:focus-visible {
   outline: none;
-  background: var(--halo-surface-primary);
-  color: var(--halo-text-primary);
+  background: var(--coachli-surface-primary);
+  color: var(--coachli-text-primary);
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
 
 .content {
@@ -47,7 +47,7 @@
   flex: 1;
   align-items: center;
   justify-content: center;
-  gap: var(--halo-spacing-3);
+  gap: var(--coachli-spacing-3);
   padding: 0 var(--pad);
 }
 .vertical .content { justify-content: flex-start; }
@@ -58,16 +58,16 @@
 /* Line: a 2px indicator under the tab, or on its left when vertical. */
 .line .tab { box-shadow: inset 0 -2px 0 var(--indicator, transparent); }
 .line.vertical .tab { width: 100%; box-shadow: inset 2px 0 0 var(--indicator, transparent); }
-.line .selected { --indicator: var(--halo-surface-brand-contrast); }
-.line .tab:focus-visible { box-shadow: inset 0 -2px 0 var(--indicator, transparent), 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus); }
-.line.vertical .tab:focus-visible { box-shadow: inset 2px 0 0 var(--indicator, transparent), 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus); }
+.line .selected { --indicator: var(--coachli-surface-brand-contrast); }
+.line .tab:focus-visible { box-shadow: inset 0 -2px 0 var(--indicator, transparent), 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus); }
+.line.vertical .tab:focus-visible { box-shadow: inset 2px 0 0 var(--indicator, transparent), 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus); }
 
 /* Pill: a grey pill behind the selected tab. */
-.pill .tab { border-radius: var(--halo-radius-10); }
+.pill .tab { border-radius: var(--coachli-radius-10); }
 .pill.vertical .tab { width: 100%; }
-.pill .selected { background: var(--halo-surface-minimal); }
+.pill .selected { background: var(--coachli-surface-minimal); }
 /* The count badge (Neutral Soft) turns white on the grey pill, or it disappears into it. Figma: Tab, Pill, Selected. */
-.pill .selected [data-halo='badge'] { --soft-bg: var(--halo-surface-primary); }
+.pill .selected [data-coachli='badge'] { --soft-bg: var(--coachli-surface-primary); }
 
 .panel { flex: 1; min-width: 0; outline: none; }
-.panel:focus-visible { border-radius: var(--halo-radius-2); box-shadow: 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus); }
+.panel:focus-visible { border-radius: var(--coachli-radius-2); box-shadow: 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus); }

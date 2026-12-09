@@ -30,7 +30,7 @@ export const Award = forwardRef<SVGSVGElement, AwardProps>(function Award({ name
       aria-label={label || undefined}
       aria-hidden={label ? undefined : true}
       focusable="false"
-      data-halo="award"
+      data-coachli="award"
       data-inactive={inactive || undefined}
       className={cx(styles.award, className)}
       // The drawing is a fixed string from this package, never user input.

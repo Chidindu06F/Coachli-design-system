@@ -79,7 +79,7 @@ export const Checkable: Story = {
     return (
       <div>
         <Tree nodes={permissions} checkable checked={checked} onCheckedChange={setChecked} defaultExpanded={['projects', 'billing']} aria-label="Permissions" />
-        <p style={{ font: '13px/20px var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' }}>{checked.length} permissions on</p>
+        <p style={{ font: '13px/20px var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' }}>{checked.length} permissions on</p>
       </div>
     );
   },

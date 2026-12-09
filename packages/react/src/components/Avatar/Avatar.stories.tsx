@@ -24,7 +24,7 @@ const sizeLabel: Record<AvatarSize, string> = { xs: 'XS', sm: 'S', md: 'M', lg: 
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 24 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
 const card: CSSProperties = {
   display: 'flex',
   flexDirection: 'column',
@@ -32,8 +32,8 @@ const card: CSSProperties = {
   width: 360,
   padding: 20,
   borderRadius: 16,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
 };
 
 function badge(type: AvatarStatusType, size?: AvatarSize) {
@@ -116,7 +116,7 @@ export const Statuses: Story = {
       <span />
       {sizes.map((s) => <span key={s} style={caption}>{sizeLabel[s]}</span>)}
       {statusTypes.map((t) => [
-        <span key={t} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{title(t)}</span>,
+        <span key={t} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{title(t)}</span>,
         ...sizes.map((s) => (
           <span key={`${t}-${s}`}>
             <Avatar size={s} src={photo(3)} name="Chidi Obi" status={badge(t)} />

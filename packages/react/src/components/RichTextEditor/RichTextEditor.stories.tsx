@@ -64,7 +64,7 @@ export const LinksAndImages: Story = {
           onImageUpload={demoUpload}
           onImageUploadError={(file, error) => setMessage(`${file.name}: ${error instanceof Error ? error.message : 'upload failed'}`)}
         />
-        {message && <p style={{ margin: 0, color: 'var(--halo-state-error-primary)' }}>{message}</p>}
+        {message && <p style={{ margin: 0, color: 'var(--coachli-state-error-primary)' }}>{message}</p>}
         <details>
           <summary>HTML</summary>
           <pre style={{ whiteSpace: 'pre-wrap', fontSize: 12 }}>{html}</pre>

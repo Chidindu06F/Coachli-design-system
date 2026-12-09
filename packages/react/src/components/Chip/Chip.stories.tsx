@@ -51,7 +51,7 @@ export const Multiple: Story = {
     const [value, setValue] = useState(['Career coach', 'Business coach']);
     return (
       <div style={{ display: 'grid', gap: 8, maxWidth: 480 }}>
-        <span id="coach-label" style={{ font: '600 14px/22px var(--halo-font-family-body)', color: 'var(--halo-text-primary)' }}>
+        <span id="coach-label" style={{ font: '600 14px/22px var(--coachli-font-family-body)', color: 'var(--coachli-text-primary)' }}>
           What do you coach?
         </span>
         <ChipGroup aria-labelledby="coach-label" value={value} onChange={setValue}>

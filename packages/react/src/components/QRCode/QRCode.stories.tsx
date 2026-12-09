@@ -40,7 +40,7 @@ export const Sizes: Story = {
 export const WithLogo: Story = {
   args: {
     logo: (
-      <span style={{ display: 'grid', placeItems: 'center', width: '100%', height: '100%', borderRadius: 6, background: 'var(--halo-color-black-900)', color: 'var(--halo-color-neutrals-0)' }}>
+      <span style={{ display: 'grid', placeItems: 'center', width: '100%', height: '100%', borderRadius: 6, background: 'var(--coachli-color-black-900)', color: 'var(--coachli-color-neutrals-0)' }}>
         <Lightning weight="fill" />
       </span>
     ),

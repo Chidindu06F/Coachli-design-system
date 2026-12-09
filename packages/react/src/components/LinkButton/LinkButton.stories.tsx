@@ -11,7 +11,7 @@ const sizes: LinkButtonSize[] = ['md', 'sm'];
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 24 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
 const card: CSSProperties = {
   width: 380,
   display: 'flex',
@@ -19,12 +19,12 @@ const card: CSSProperties = {
   gap: 14,
   padding: 24,
   borderRadius: 20,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
-  color: 'var(--halo-text-primary)',
-  font: '400 14px/22px var(--halo-font-family-body)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
+  color: 'var(--coachli-text-primary)',
+  font: '400 14px/22px var(--coachli-font-family-body)',
 };
-const field: CSSProperties = { padding: '10px 12px', borderRadius: 10, border: '1px solid var(--halo-border-secondary)' };
+const field: CSSProperties = { padding: '10px 12px', borderRadius: 10, border: '1px solid var(--coachli-border-secondary)' };
 
 const meta = {
   title: 'Components/Link button',
@@ -76,7 +76,7 @@ export const Sizes: Story = {
       <span />
       {sizes.map((s) => <span key={s} style={caption}>{s}</span>)}
       {variants.map((v) => [
-        <span key={v} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{title(v)}</span>,
+        <span key={v} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{title(v)}</span>,
         ...sizes.map((s) => <LinkButton key={`${v}-${s}`} href="#" variant={v} size={s} iconRight={<ArrowRight />}>View all</LinkButton>),
       ])}
     </div>

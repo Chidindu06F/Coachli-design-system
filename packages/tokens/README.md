@@ -1,6 +1,6 @@
 # @chidindu06f/coachli-tokens
 
-Halo's design tokens as CSS variables, JSON and JS, generated from the Halo Figma variables.
+The Coachli design tokens as CSS variables, JSON and JS, generated from the COACHLI DESIGN SYSTEM Figma variables.
 
 ```bash
 npm install @chidindu06f/coachli-tokens
@@ -10,7 +10,7 @@ npm install @chidindu06f/coachli-tokens
 import '@chidindu06f/coachli-tokens/css';           // all CSS variables, light + dark
 import { vars, tokens } from '@chidindu06f/coachli-tokens';
 
-vars['surface-primary'];                // "var(--halo-surface-primary)"
+vars['surface-primary'];                // "var(--coachli-surface-primary)"
 ```
 
 ## Themes
@@ -43,12 +43,12 @@ Figma variable → CSS variable:
 
 | Figma | CSS |
 | --- | --- |
-| `surface/primary` | `--halo-surface-primary` |
-| `colours/purple/300` | `--halo-color-purple-300` |
-| `spacing/spacing-md` | `--halo-spacing-md` |
-| `size/md` (Typography) | `--halo-font-size-md` (rem) |
-| `weight/semibold` | `--halo-font-weight-semibold` (600) |
-| `grid/columns` (Layout) | `--halo-grid-columns` (4, 8 or 12, changes at each breakpoint) |
+| `surface/primary` | `--coachli-surface-primary` |
+| `colours/purple/300` | `--coachli-color-purple-300` |
+| `spacing/spacing-md` | `--coachli-spacing-md` |
+| `size/md` (Typography) | `--coachli-font-size-md` (rem) |
+| `weight/semibold` | `--coachli-font-weight-semibold` (600) |
+| `grid/columns` (Layout) | `--coachli-grid-columns` (4, 8 or 12, changes at each breakpoint) |
 
 ## Breakpoints
 
@@ -56,9 +56,9 @@ The **Layout** collection has one mode per screen size. Its values start at the 
 
 | Token | Mobile | Tablet | Desktop | Wide |
 | --- | --- | --- | --- | --- |
-| `--halo-grid-columns` | 4 | 8 | 12 | 12 |
-| `--halo-grid-gutter` | 16px | 24px | 24px | 24px |
-| `--halo-grid-margin` | 16px | 24px | 40px | 80px |
-| `--halo-container-max-width` | 1280px | 1280px | 1280px | 1280px |
+| `--coachli-grid-columns` | 4 | 8 | 12 | 12 |
+| `--coachli-grid-gutter` | 16px | 24px | 24px | 24px |
+| `--coachli-grid-margin` | 16px | 24px | 40px | 80px |
+| `--coachli-container-max-width` | 1280px | 1280px | 1280px | 1280px |
 
 The same names are set as **code syntax** on each Figma variable, so Dev Mode shows the CSS variable.

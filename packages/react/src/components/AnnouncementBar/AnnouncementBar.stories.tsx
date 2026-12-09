@@ -50,11 +50,11 @@ export const Phone: Story = {
 /** At the top of the app, above the sidebar and the page. It stays put while the page scrolls. */
 export const InTheApp: Story = {
   render: (args) => (
-    <div style={{ height: 360, overflow: 'auto', background: 'var(--halo-surface-minimal)' }}>
+    <div style={{ height: 360, overflow: 'auto', background: 'var(--coachli-surface-minimal)' }}>
       <AnnouncementBar {...args} />
       <div style={{ display: 'flex', gap: 16, padding: 16 }}>
-        <div style={{ width: 220, height: 600, borderRadius: 12, background: 'var(--halo-surface-primary)' }} />
-        <div style={{ flex: 1, height: 600, borderRadius: 12, background: 'var(--halo-surface-primary)' }} />
+        <div style={{ width: 220, height: 600, borderRadius: 12, background: 'var(--coachli-surface-primary)' }} />
+        <div style={{ flex: 1, height: 600, borderRadius: 12, background: 'var(--coachli-surface-primary)' }} />
       </div>
     </div>
   ),

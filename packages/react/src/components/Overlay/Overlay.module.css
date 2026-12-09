@@ -5,8 +5,8 @@
   inset: 0;
   z-index: 900;
   display: flex;
-  padding: var(--halo-spacing-9);
-  background: var(--halo-surface-overlay);
+  padding: var(--coachli-spacing-9);
+  background: var(--coachli-surface-overlay);
   animation: fade 160ms ease-out;
 }
 .blur { backdrop-filter: blur(8px); }

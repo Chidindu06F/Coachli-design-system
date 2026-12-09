@@ -27,7 +27,7 @@ export const AvatarGroup = forwardRef<HTMLDivElement, AvatarGroupProps>(function
 
 
   return (
-    <div ref={ref} role="group" data-halo="avatar-group" aria-label={ariaLabel ?? `${total ?? avatars.length} people`} className={classes} {...rest}>
+    <div ref={ref} role="group" data-coachli="avatar-group" aria-label={ariaLabel ?? `${total ?? avatars.length} people`} className={classes} {...rest}>
       {shown.map((a) => cloneElement(a, { size, className: [styles.member, a.props.className].filter(Boolean).join(' ') }))}
       {extra > 0 && (
         <span data-part="more" className={`${styles.avatar} ${styles.member}`} role="img" aria-label={`${extra} more`}>

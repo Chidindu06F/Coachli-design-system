@@ -2,20 +2,20 @@
 
 .sm {
   --w: 28px; --h: 16px; --thumb: 12px; --nudge: 2px;
-  --gap: var(--halo-spacing-3);
-  --label-size: var(--halo-font-size-sm); --label-height: var(--halo-line-height-sm);
-  --desc-size: var(--halo-font-size-xs); --desc-height: var(--halo-line-height-xs);
+  --gap: var(--coachli-spacing-3);
+  --label-size: var(--coachli-font-size-sm); --label-height: var(--coachli-line-height-sm);
+  --desc-size: var(--coachli-font-size-xs); --desc-height: var(--coachli-line-height-xs);
 }
 .md {
   --w: 36px; --h: 20px; --thumb: 16px; --nudge: 1px;
-  --gap: var(--halo-spacing-4);
-  --label-size: var(--halo-font-size-md); --label-height: var(--halo-line-height-md);
-  --desc-size: var(--halo-font-size-sm); --desc-height: var(--halo-line-height-sm);
+  --gap: var(--coachli-spacing-4);
+  --label-size: var(--coachli-font-size-md); --label-height: var(--coachli-line-height-md);
+  --desc-size: var(--coachli-font-size-sm); --desc-height: var(--coachli-line-height-sm);
 }
 
 .track {
-  --off: var(--halo-surface-contrast);
-  --on: var(--halo-surface-brand-contrast);
+  --off: var(--coachli-surface-contrast);
+  --on: var(--coachli-surface-brand-contrast);
   /* How far the thumb has travelled, set by Switch.tsx while it moves; the track fills with it */
   --p: 0%;
   --bg: color-mix(in srgb, var(--on) var(--p), var(--off));
@@ -24,19 +24,19 @@
   flex-shrink: 0;
   width: var(--w);
   height: var(--h);
-  padding: var(--halo-spacing-1);
+  padding: var(--coachli-spacing-1);
   border: 0;
-  border-radius: var(--halo-radius-10);
+  border-radius: var(--coachli-radius-10);
   background: var(--bg);
   cursor: pointer;
 }
 .track[aria-checked='true'] { --p: 100%; }
-.track:hover:not(:disabled) { --off: var(--halo-surface-heavy-contrast); --on: var(--halo-surface-brand-heavy-contrast); }
+.track:hover:not(:disabled) { --off: var(--coachli-surface-heavy-contrast); --on: var(--coachli-surface-brand-heavy-contrast); }
 .track:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus);
+  box-shadow: 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus);
 }
-.track:disabled { --bg: var(--halo-button-disabled); cursor: not-allowed; }
+.track:disabled { --bg: var(--coachli-button-disabled); cursor: not-allowed; }
 
 /* The thumb stretches toward where it is going, then rounds back up. Switch.tsx sets --x and --grow. */
 .thumb {
@@ -46,24 +46,24 @@
   width: calc(var(--thumb) + var(--grow));
   height: var(--thumb);
   border-radius: var(--thumb);
-  background: var(--halo-icon-on-contrast);
+  background: var(--coachli-icon-on-contrast);
   transform: translateX(var(--x));
 }
 .track[aria-checked='true'] .thumb { --x: calc(var(--w) - var(--thumb) - 4px); }
-.track:disabled .thumb { background: var(--halo-surface-primary); }
+.track:disabled .thumb { background: var(--coachli-surface-primary); }
 
 .field {
   display: inline-flex;
   align-items: flex-start;
   gap: var(--gap);
-  font-family: var(--halo-font-family-label);
+  font-family: var(--coachli-font-family-label);
 }
-.end { display: flex; width: 100%; flex-direction: row-reverse; justify-content: space-between; gap: var(--halo-spacing-7); }
+.end { display: flex; width: 100%; flex-direction: row-reverse; justify-content: space-between; gap: var(--coachli-spacing-7); }
 .control { display: inline-flex; padding-top: var(--nudge); }
 .text { display: flex; flex-direction: column; }
-.label { color: var(--halo-text-primary); font-size: var(--label-size); line-height: var(--label-height); cursor: pointer; }
-.description { color: var(--halo-text-secondary); font-family: var(--halo-font-family-body); font-size: var(--desc-size); line-height: var(--desc-height); }
+.label { color: var(--coachli-text-primary); font-size: var(--label-size); line-height: var(--label-height); cursor: pointer; }
+.description { color: var(--coachli-text-secondary); font-family: var(--coachli-font-family-body); font-size: var(--desc-size); line-height: var(--desc-height); }
 .disabled .label,
-.disabled .description { color: var(--halo-text-disabled); cursor: not-allowed; }
+.disabled .description { color: var(--coachli-text-disabled); cursor: not-allowed; }
 
 

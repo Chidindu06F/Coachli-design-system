@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SRC = path.join(ROOT, 'figma');
 const DIST = path.join(ROOT, 'dist');
-const PREFIX = 'halo';
+const PREFIX = 'coachli';
 
 const FONT_WEIGHTS = { thin: 100, light: 300, regular: 400, medium: 500, semibold: 600, bold: 700, extrabold: 800, black: 900 };
 const FONT_FALLBACK = 'system-ui, -apple-system, "Segoe UI", sans-serif';

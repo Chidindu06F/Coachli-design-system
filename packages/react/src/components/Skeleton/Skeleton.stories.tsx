@@ -8,8 +8,8 @@ const card: CSSProperties = {
   width: 280,
   padding: 16,
   borderRadius: 12,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
 };
 
 const meta = {

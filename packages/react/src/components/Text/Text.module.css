@@ -2,22 +2,22 @@
 
 .text {
   margin: 0;
-  font-family: var(--halo-font-family-body);
+  font-family: var(--coachli-font-family-body);
 }
 
 /* ---------- Sizes ---------- */
 
-.lg { font-size: var(--halo-font-size-lg); line-height: var(--halo-line-height-lg); }
-.md { font-size: var(--halo-font-size-md); line-height: var(--halo-line-height-md); }
-.sm { font-size: var(--halo-font-size-sm); line-height: var(--halo-line-height-sm); }
+.lg { font-size: var(--coachli-font-size-lg); line-height: var(--coachli-line-height-lg); }
+.md { font-size: var(--coachli-font-size-md); line-height: var(--coachli-line-height-md); }
+.sm { font-size: var(--coachli-font-size-sm); line-height: var(--coachli-line-height-sm); }
 
 /* ---------- Weights ---------- */
 
-.regular { font-weight: var(--halo-font-weight-regular); }
-.semibold { font-weight: var(--halo-font-weight-semibold); }
+.regular { font-weight: var(--coachli-font-weight-regular); }
+.semibold { font-weight: var(--coachli-font-weight-semibold); }
 
 /* ---------- Colours ---------- */
 
-.primary { color: var(--halo-text-primary); }
-.contrast { color: var(--halo-text-contrast); }
-.secondary { color: var(--halo-text-secondary); }
+.primary { color: var(--coachli-text-primary); }
+.contrast { color: var(--coachli-text-contrast); }
+.secondary { color: var(--coachli-text-secondary); }

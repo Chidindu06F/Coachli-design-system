@@ -1,9 +1,9 @@
 # @chidindu06f/coachli-react
 
-React components for the Halo design system, with light and dark mode, built on the `@chidindu06f/coachli-tokens` CSS variables.
+React components for the Coachli design system, with light and dark mode, built on the `@chidindu06f/coachli-tokens` CSS variables.
 
 ```bash
-npm install @chidindu06f/coachli-react @chidindu06f/coachli-tokens @fontsource/geist
+npm install @chidindu06f/coachli-react @chidindu06f/coachli-tokens @fontsource/inter
 ```
 
 Load the tokens, the component styles and the font once, at the top of your app:
@@ -11,9 +11,9 @@ Load the tokens, the component styles and the font once, at the top of your app:
 ```tsx
 import '@chidindu06f/coachli-tokens/css';
 import '@chidindu06f/coachli-react/styles.css';
-import '@fontsource/geist/400.css';
-import '@fontsource/geist/600.css';
-import '@fontsource/geist/700.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
 ```
 
 Then use the components:

@@ -26,15 +26,15 @@ const sizes: CompactButtonSize[] = ['lg', 'md'];
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 16 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
-const panel: CSSProperties = { padding: 24, borderRadius: 16, background: 'var(--halo-surface-minimal)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
+const panel: CSSProperties = { padding: 24, borderRadius: 16, background: 'var(--coachli-surface-minimal)' };
 const card: CSSProperties = {
   width: 380,
   borderRadius: 16,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
-  color: 'var(--halo-text-primary)',
-  font: '400 14px/22px var(--halo-font-family-body)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
+  color: 'var(--coachli-text-primary)',
+  font: '400 14px/22px var(--coachli-font-family-body)',
   overflow: 'hidden',
 };
 
@@ -44,7 +44,7 @@ function Grid({ columns, rows }: { columns: string[]; rows: [string, ReactNode[]
       <span />
       {columns.map((c) => <span key={c} style={caption}>{c}</span>)}
       {rows.map(([label, cells]) => [
-        <span key={label} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{label}</span>,
+        <span key={label} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{label}</span>,
         ...cells.map((cell, i) => <div key={`${label}-${i}`}>{cell}</div>),
       ])}
     </div>
@@ -87,7 +87,7 @@ export const Styles: Story = {
     <div style={row}>
       <CompactButton variant="stroke" aria-label="Close"><X /></CompactButton>
       <CompactButton variant="ghost" aria-label="Settings"><Gear /></CompactButton>
-      <div style={{ ...panel, background: 'var(--halo-surface-secondary)', padding: 12 }}>
+      <div style={{ ...panel, background: 'var(--coachli-surface-secondary)', padding: 12 }}>
         <CompactButton variant="fill" aria-label="Add"><Plus /></CompactButton>
       </div>
     </div>
@@ -138,7 +138,7 @@ function Toolbar() {
       <CompactButton variant="ghost" selected={!!on.bold} onClick={() => toggle('bold')} aria-label="Bold"><TextB /></CompactButton>
       <CompactButton variant="ghost" selected={!!on.italic} onClick={() => toggle('italic')} aria-label="Italic"><TextItalic /></CompactButton>
       <CompactButton variant="ghost" selected={!!on.underline} onClick={() => toggle('underline')} aria-label="Underline"><TextUnderline /></CompactButton>
-      <span style={{ width: 1, height: 16, background: 'var(--halo-border-secondary)', margin: '0 4px' }} />
+      <span style={{ width: 1, height: 16, background: 'var(--coachli-border-secondary)', margin: '0 4px' }} />
       <CompactButton variant="ghost" aria-label="Bulleted list"><ListBullets /></CompactButton>
       <CompactButton variant="ghost" aria-label="Add link"><LinkSimple /></CompactButton>
     </div>
@@ -161,14 +161,14 @@ export const InUse: Story = {
           <CompactButton variant="ghost" aria-label="More options"><DotsThree /></CompactButton>
           <CompactButton variant="ghost" aria-label="Close"><X /></CompactButton>
         </div>
-        <div style={{ padding: '8px 16px', background: 'var(--halo-surface-minimal)' }}><Toolbar /></div>
-        <p style={{ margin: 0, padding: '16px 20px 24px', color: 'var(--halo-text-contrast)' }}>
+        <div style={{ padding: '8px 16px', background: 'var(--coachli-surface-minimal)' }}><Toolbar /></div>
+        <p style={{ margin: 0, padding: '16px 20px 24px', color: 'var(--coachli-text-contrast)' }}>
           Share the first draft with the team on Friday, then collect feedback before the review next week.
         </p>
       </div>
       <div style={card}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px 12px 20px' }}>
-          <FilePdf size={24} color="var(--halo-text-brand)" />
+          <FilePdf size={24} color="var(--coachli-text-brand)" />
           <span style={{ flex: 1 }}>Project brief.pdf</span>
           <CompactButton variant="ghost" aria-label="Download Project brief.pdf"><DownloadSimple /></CompactButton>
           <CompactButton variant="ghost" aria-label="Delete Project brief.pdf"><Trash /></CompactButton>
@@ -181,11 +181,11 @@ export const InUse: Story = {
               gap: 8,
               padding: '8px 8px 8px 14px',
               borderRadius: 10,
-              border: '1px solid var(--halo-border-secondary)',
-              background: 'var(--halo-surface-minimal)',
+              border: '1px solid var(--coachli-border-secondary)',
+              background: 'var(--coachli-surface-minimal)',
             }}
           >
-            <span style={{ flex: 1, color: 'var(--halo-text-contrast)' }}>halo.design/f/brief-2026</span>
+            <span style={{ flex: 1, color: 'var(--coachli-text-contrast)' }}>coachli.co/f/brief-2026</span>
             <CompactButton variant="stroke" aria-label="Copy link"><Copy /></CompactButton>
           </div>
         </div>

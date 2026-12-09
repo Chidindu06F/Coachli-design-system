@@ -6,7 +6,7 @@ const sizes = typography.filter((t) => t.name.startsWith('size/'));
 const weights = typography.filter((t) => t.name.startsWith('weight/'));
 const lineHeightVar = (size: string) => typography.find((t) => t.name === `line-height/${size}`)?.cssVar;
 
-const cell = { padding: '12px', borderBottom: '1px solid var(--halo-border-primary)', verticalAlign: 'middle' } as const;
+const cell = { padding: '12px', borderBottom: '1px solid var(--coachli-border-primary)', verticalAlign: 'middle' } as const;
 
 function Typography() {
   const family = typography.find((t) => t.name === 'family/body');

@@ -5,16 +5,16 @@
   display: inline-flex;
   flex-shrink: 0;
   overflow: hidden;
-  border: 1px solid var(--halo-border-secondary);
-  border-radius: var(--halo-radius-6);
+  border: 1px solid var(--coachli-border-secondary);
+  border-radius: var(--coachli-radius-6);
   /* Scanners read dark on light, so the code keeps these colours in dark mode. */
-  background: var(--qr-light, var(--halo-color-neutrals-0));
+  background: var(--qr-light, var(--coachli-color-neutrals-0));
   box-sizing: content-box;
 }
 
 .code { display: block; }
-.light { fill: var(--qr-light, var(--halo-color-neutrals-0)); }
-.dark { fill: var(--qr-dark, var(--halo-color-black-900)); }
+.light { fill: var(--qr-light, var(--coachli-color-neutrals-0)); }
+.dark { fill: var(--qr-dark, var(--coachli-color-black-900)); }
 
 .logo {
   position: absolute;
@@ -25,8 +25,8 @@
   justify-content: center;
   overflow: hidden;
   padding: 4px;
-  border-radius: var(--halo-radius-4);
-  background: var(--qr-light, var(--halo-color-neutrals-0));
+  border-radius: var(--coachli-radius-4);
+  background: var(--qr-light, var(--coachli-color-neutrals-0));
   transform: translate(-50%, -50%);
   box-sizing: border-box;
 }
@@ -42,24 +42,24 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: var(--halo-spacing-4);
-  padding: var(--halo-spacing-5);
+  gap: var(--coachli-spacing-4);
+  padding: var(--coachli-spacing-5);
   text-align: center;
 }
 
 .message {
-  color: var(--halo-color-black-900);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-sm);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-sm);
+  color: var(--coachli-color-black-900);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-sm);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-sm);
 }
 
-.scanned { gap: var(--halo-spacing-2); }
-.check { width: 32px; height: 32px; color: var(--halo-icon-positive); }
+.scanned { gap: var(--coachli-spacing-2); }
+.check { width: 32px; height: 32px; color: var(--coachli-icon-positive); }
 .hint {
-  color: var(--halo-color-neutrals-900);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  color: var(--coachli-color-neutrals-900);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
 }

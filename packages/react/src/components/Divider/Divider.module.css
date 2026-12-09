@@ -1,11 +1,11 @@
 /* Values mirror the Divider component set in Figma (Divider page). */
 
 .divider {
-  --line: var(--halo-border-secondary);
+  --line: var(--coachli-border-secondary);
   --style: solid;
   flex-shrink: 0;
 }
-.strong { --line: var(--halo-border-strong); }
+.strong { --line: var(--coachli-border-strong); }
 .dashed { --style: dashed; }
 
 .horizontal:not(.labelled) { width: 100%; border-top: 1px var(--style) var(--line); }
@@ -14,19 +14,19 @@
 .labelled {
   display: flex;
   align-items: center;
-  gap: var(--halo-spacing-6);
+  gap: var(--coachli-spacing-6);
 }
 .labelled.vertical { flex-direction: column; align-self: stretch; }
 
 .line { flex: 1; }
 .horizontal .line { border-top: 1px var(--style) var(--line); }
 .vertical .line { border-left: 1px var(--style) var(--line); min-height: 1em; }
-.horizontal.start .line:first-child { flex: 0 0 var(--halo-spacing-9); }
+.horizontal.start .line:first-child { flex: 0 0 var(--coachli-spacing-9); }
 
 .label {
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
   white-space: nowrap;
 }

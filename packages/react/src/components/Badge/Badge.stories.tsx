@@ -16,7 +16,7 @@ const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 const icons = { None: undefined, Star: <Star />, Lightning: <Lightning />, CheckCircle: <CheckCircle /> };
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
 const card: CSSProperties = {
   display: 'flex',
   flexDirection: 'column',
@@ -24,8 +24,8 @@ const card: CSSProperties = {
   width: 360,
   padding: 20,
   borderRadius: 16,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
 };
 const line: CSSProperties = { display: 'flex', alignItems: 'center', gap: 12 };
 
@@ -66,7 +66,7 @@ export const ColoursAndStyles: Story = {
       <span />
       {variants.map((v) => <span key={v} style={caption}>{title(v)}</span>)}
       {colors.map((c) => [
-        <span key={c} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{title(c)}</span>,
+        <span key={c} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{title(c)}</span>,
         ...variants.map((v) => <span key={`${c}-${v}`}><Badge color={c} variant={v}>{title(c)}</Badge></span>),
       ])}
     </div>
@@ -159,7 +159,7 @@ export const InUse: Story = {
           [<ChatCircle key="c" />, 'Messages', <Badge key="b" size="sm" count={12} aria-label="12 unread" />],
           [<Gear key="g" />, 'Settings', null],
         ].map(([icon, label, badge]) => (
-          <div key={String(label)} style={{ ...line, gap: 10, padding: '6px 0', color: 'var(--halo-icon-primary)' }}>
+          <div key={String(label)} style={{ ...line, gap: 10, padding: '6px 0', color: 'var(--coachli-icon-primary)' }}>
             <span style={{ display: 'flex', fontSize: 20 }}>{icon}</span>
             <Text style={{ flex: 1 }}>{label}</Text>
             {badge}

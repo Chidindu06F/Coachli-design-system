@@ -4,25 +4,25 @@
   /* Set per variant and provider below */
   --bg: transparent;
   --bg-hover: transparent;
-  --fg: var(--halo-text-on-color);
+  --fg: var(--coachli-text-on-color);
   --logo: var(--fg);
   --outline: transparent;
 
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--halo-spacing-2);
-  padding: var(--halo-spacing-6);
+  gap: var(--coachli-spacing-2);
+  padding: var(--coachli-spacing-6);
   border: 0;
-  border-radius: var(--halo-radius-xl);
+  border-radius: var(--coachli-radius-xl);
   background: var(--bg);
   color: var(--fg);
   /* Figma "outside" stroke: drawn outside the box, so it doesn't change the size */
   box-shadow: 0 0 0 1px var(--outline);
-  font-family: var(--halo-font-family-label);
-  font-size: var(--halo-font-size-xl);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-lg);
+  font-family: var(--coachli-font-family-label);
+  font-size: var(--coachli-font-size-xl);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-lg);
   white-space: nowrap;
   cursor: pointer;
   user-select: none;
@@ -35,7 +35,7 @@
 }
 
 .label {
-  padding-inline: var(--halo-spacing-2);
+  padding-inline: var(--coachli-spacing-2);
 }
 
 .logo {
@@ -69,8 +69,8 @@
 .button:focus-visible {
   outline: none;
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus-neutral);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus-neutral);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -85,25 +85,25 @@
 
 .filled.apple {
   /* Black in light mode, white in dark mode */
-  --bg: var(--halo-surface-invert);
-  --bg-hover: var(--halo-surface-heavy-contrast);
-  --fg: var(--halo-text-invert);
+  --bg: var(--coachli-surface-invert);
+  --bg-hover: var(--coachli-surface-heavy-contrast);
+  --fg: var(--coachli-text-invert);
 }
 
-.filled.google { --bg: var(--halo-social-google); --bg-hover: var(--halo-social-google-hover); }
-.filled.x { --bg: var(--halo-social-x); --bg-hover: var(--halo-social-x-hover); }
-.filled.linkedin { --bg: var(--halo-social-linkedin); --bg-hover: var(--halo-social-linkedin-hover); }
-.filled.dropbox { --bg: var(--halo-social-dropbox); --bg-hover: var(--halo-social-dropbox-hover); }
-.filled.github { --bg: var(--halo-social-github); --bg-hover: var(--halo-social-github-hover); }
+.filled.google { --bg: var(--coachli-social-google); --bg-hover: var(--coachli-social-google-hover); }
+.filled.x { --bg: var(--coachli-social-x); --bg-hover: var(--coachli-social-x-hover); }
+.filled.linkedin { --bg: var(--coachli-social-linkedin); --bg-hover: var(--coachli-social-linkedin-hover); }
+.filled.dropbox { --bg: var(--coachli-social-dropbox); --bg-hover: var(--coachli-social-dropbox-hover); }
+.filled.github { --bg: var(--coachli-social-github); --bg-hover: var(--coachli-social-github-hover); }
 
 /* ---------- Outline ---------- */
 
 .outline {
-  --bg: var(--halo-surface-primary);
-  --bg-hover: var(--halo-button-secondary-hover);
-  --fg: var(--halo-text-primary);
-  --logo: var(--halo-icon-primary);
-  --outline: var(--halo-border-secondary);
+  --bg: var(--coachli-surface-primary);
+  --bg-hover: var(--coachli-button-secondary-hover);
+  --fg: var(--coachli-text-primary);
+  --logo: var(--coachli-icon-primary);
+  --outline: var(--coachli-border-secondary);
 }
 
 /* ---------- Layout ---------- */

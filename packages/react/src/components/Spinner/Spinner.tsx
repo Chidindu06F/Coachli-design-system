@@ -61,7 +61,7 @@ export interface LoadingIndicatorProps extends HTMLAttributes<HTMLDivElement> {
 /** A spinner with a visible label. */
 export function LoadingIndicator({ layout = 'inline', children = 'Loading…', className, ...rest }: LoadingIndicatorProps) {
   return (
-    <div role="status" data-halo="loading-indicator" className={cx(styles.indicator, styles[layout], className)} {...rest}>
+    <div role="status" data-coachli="loading-indicator" className={cx(styles.indicator, styles[layout], className)} {...rest}>
       <Spinner size={layout === 'inline' ? 'sm' : 'lg'} label="" />
       <span>{children}</span>
     </div>

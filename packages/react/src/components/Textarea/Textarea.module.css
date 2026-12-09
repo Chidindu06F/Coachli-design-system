@@ -1,23 +1,23 @@
 /* Values mirror the Textarea and Textarea field sets in Figma (Textarea page). */
 
-.sm { --pad: var(--halo-spacing-5); --text-size: var(--halo-font-size-sm); --text-height: var(--halo-line-height-sm); }
-.md { --pad: var(--halo-spacing-6); --text-size: var(--halo-font-size-md); --text-height: var(--halo-line-height-md); }
-.lg { --pad: var(--halo-spacing-7); --text-size: var(--halo-font-size-md); --text-height: var(--halo-line-height-md); }
+.sm { --pad: var(--coachli-spacing-5); --text-size: var(--coachli-font-size-sm); --text-height: var(--coachli-line-height-sm); }
+.md { --pad: var(--coachli-spacing-6); --text-size: var(--coachli-font-size-md); --text-height: var(--coachli-line-height-md); }
+.lg { --pad: var(--coachli-spacing-7); --text-size: var(--coachli-font-size-md); --text-height: var(--coachli-line-height-md); }
 
 .textarea {
   box-sizing: border-box;
-  --line: var(--halo-border-strong);
+  --line: var(--coachli-border-strong);
   display: block;
   width: 100%;
   min-height: 120px;
   padding: var(--pad);
   border: 0;
-  border-radius: var(--halo-radius-6);
+  border-radius: var(--coachli-radius-6);
   outline: none;
-  background: var(--halo-surface-primary);
+  background: var(--coachli-surface-primary);
   box-shadow: inset 0 0 0 1px var(--line);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--text-size);
   line-height: var(--text-height);
   resize: vertical;
@@ -28,21 +28,21 @@
 .wrap { position: relative; width: 100%; }
 .withStatus { padding-right: calc(var(--pad) * 2 + 20px); }
 .status { position: absolute; top: calc(var(--pad) + (var(--text-height) - 20px) / 2); right: var(--pad); pointer-events: none; }
-.textarea::placeholder { color: var(--halo-text-secondary); opacity: 1; }
+.textarea::placeholder { color: var(--coachli-text-secondary); opacity: 1; }
 
-.textarea:hover:not(:disabled) { --line: var(--halo-border-contrast); }
+.textarea:hover:not(:disabled) { --line: var(--coachli-border-contrast); }
 .textarea:focus {
-  --line: var(--halo-surface-brand-contrast);
+  --line: var(--coachli-surface-brand-contrast);
   box-shadow:
     inset 0 0 0 1px var(--line),
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
-.textarea[aria-invalid='true'] { --line: var(--halo-state-error-primary); }
+.textarea[aria-invalid='true'] { --line: var(--coachli-state-error-primary); }
 .textarea:disabled {
-  --line: var(--halo-border-secondary);
-  background: var(--halo-surface-minimal);
-  color: var(--halo-text-disabled);
+  --line: var(--coachli-border-secondary);
+  background: var(--coachli-surface-minimal);
+  color: var(--coachli-text-disabled);
   cursor: not-allowed;
 }
 

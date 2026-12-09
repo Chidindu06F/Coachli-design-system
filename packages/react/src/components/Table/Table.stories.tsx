@@ -36,7 +36,7 @@ const columns: DataTableColumn<Member>[] = [
         <Avatar size="sm" name={m.name} color={m.id % 2 ? 'purple' : 'neutral'} />
         <div>
           <div>{m.name}</div>
-          <div style={{ color: 'var(--halo-text-secondary)', fontSize: 'var(--halo-font-size-sm)' }}>{m.email}</div>
+          <div style={{ color: 'var(--coachli-text-secondary)', fontSize: 'var(--coachli-font-size-sm)' }}>{m.email}</div>
         </div>
       </div>
     ),
@@ -154,10 +154,10 @@ export const FiltersAndExpandableRows: Story = {
       pageSize={5}
       expandable={{
         render: (m) => (
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, auto)', justifyContent: 'start', gap: '4px 48px', font: '14px/22px var(--halo-font-family-body)' }}>
-            <span style={{ color: 'var(--halo-text-secondary)' }}>Email</span>
-            <span style={{ color: 'var(--halo-text-secondary)' }}>Projects</span>
-            <span style={{ color: 'var(--halo-text-secondary)' }}>Joined</span>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, auto)', justifyContent: 'start', gap: '4px 48px', font: '14px/22px var(--coachli-font-family-body)' }}>
+            <span style={{ color: 'var(--coachli-text-secondary)' }}>Email</span>
+            <span style={{ color: 'var(--coachli-text-secondary)' }}>Projects</span>
+            <span style={{ color: 'var(--coachli-text-secondary)' }}>Joined</span>
             <span>{m.email}</span>
             <span>{m.projects}</span>
             <span>{`${(m.id % 28) + 1} Mar 2026`}</span>

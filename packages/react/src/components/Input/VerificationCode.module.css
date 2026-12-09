@@ -2,40 +2,40 @@
 
 .code {
   display: flex;
-  gap: var(--halo-spacing-4);
+  gap: var(--coachli-spacing-4);
 }
-.sm { --box: 40px; --text-size: var(--halo-font-size-md); }
-.md { --box: 48px; --text-size: var(--halo-font-size-lg); }
+.sm { --box: 40px; --text-size: var(--coachli-font-size-md); }
+.md { --box: 48px; --text-size: var(--coachli-font-size-lg); }
 
 .digit {
-  --line: var(--halo-border-strong);
+  --line: var(--coachli-border-strong);
   width: var(--box);
   height: var(--box);
   padding: 0;
   border: 0;
-  border-radius: var(--halo-radius-xl);
-  background: var(--halo-surface-primary);
+  border-radius: var(--coachli-radius-xl);
+  background: var(--coachli-surface-primary);
   box-shadow: inset 0 0 0 1px var(--line);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--text-size);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   text-align: center;
   outline: none;
-  caret-color: var(--halo-surface-brand-contrast);
+  caret-color: var(--coachli-surface-brand-contrast);
 }
-.digit:hover:not(:disabled) { --line: var(--halo-border-contrast); }
+.digit:hover:not(:disabled) { --line: var(--coachli-border-contrast); }
 .digit:focus {
-  --line: var(--halo-surface-brand-contrast);
+  --line: var(--coachli-surface-brand-contrast);
   box-shadow:
     inset 0 0 0 1px var(--line),
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
-.digit[aria-invalid='true'] { --line: var(--halo-state-error-primary); }
+.digit[aria-invalid='true'] { --line: var(--coachli-state-error-primary); }
 .digit:disabled {
-  --line: var(--halo-border-secondary);
-  background: var(--halo-surface-minimal);
-  color: var(--halo-text-disabled);
+  --line: var(--coachli-border-secondary);
+  background: var(--coachli-surface-minimal);
+  color: var(--coachli-text-disabled);
   cursor: not-allowed;
 }

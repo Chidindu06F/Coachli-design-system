@@ -1,7 +1,7 @@
 /* Story canvas follows the active theme */
 html,
 body {
-  background: var(--halo-surface-primary);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
+  background: var(--coachli-surface-primary);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
 }

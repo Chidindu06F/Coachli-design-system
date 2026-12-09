@@ -3,58 +3,58 @@
 .field {
   display: flex;
   flex-direction: column;
-  gap: var(--halo-spacing-3);
+  gap: var(--coachli-spacing-3);
   min-width: 0;
 }
 
 .labelRow {
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
 }
 
 .label {
   display: inline-flex;
-  gap: var(--halo-spacing-2);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
-  font-size: var(--halo-font-size-sm);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-sm);
+  gap: var(--coachli-spacing-2);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
+  font-size: var(--coachli-font-size-sm);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-sm);
 }
 
-.required { color: var(--halo-state-error-primary); }
+.required { color: var(--coachli-state-error-primary); }
 
 .optional {
-  color: var(--halo-text-secondary);
-  font-weight: var(--halo-font-weight-regular);
+  color: var(--coachli-text-secondary);
+  font-weight: var(--coachli-font-weight-regular);
 }
 
 .hintRow {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: var(--halo-spacing-4);
+  gap: var(--coachli-spacing-4);
 }
 
 .hint {
   display: inline-flex;
   align-items: flex-start;
-  gap: var(--halo-spacing-2);
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  gap: var(--coachli-spacing-2);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
 }
 
-.error { color: var(--halo-state-error-primary); }
+.error { color: var(--coachli-state-error-primary); }
 
 .count {
   margin-left: auto;
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }

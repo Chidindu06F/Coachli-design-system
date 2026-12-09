@@ -24,7 +24,7 @@
 /* ---------- Handle ---------- */
 
 .handle {
-  --line: var(--halo-border-secondary);
+  --line: var(--coachli-border-secondary);
 
   position: relative;
   display: flex;
@@ -64,12 +64,12 @@
 
 .handle:hover,
 .handle:active {
-  --line: var(--halo-border-strong);
+  --line: var(--coachli-border-strong);
 }
 
 .handle:focus-visible {
-  --line: var(--halo-border-strong);
-  box-shadow: 0 0 0 2px var(--halo-border-focus);
+  --line: var(--coachli-border-strong);
+  box-shadow: 0 0 0 2px var(--coachli-border-focus);
 }
 
 .grip {
@@ -78,10 +78,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--halo-border-secondary);
-  border-radius: var(--halo-radius-sm);
-  background: var(--halo-surface-primary);
-  color: var(--halo-text-secondary);
+  border: 1px solid var(--coachli-border-secondary);
+  border-radius: var(--coachli-radius-sm);
+  background: var(--coachli-surface-primary);
+  color: var(--coachli-text-secondary);
 }
 
 .horizontal > .handle .grip {

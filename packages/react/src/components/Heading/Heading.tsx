@@ -23,7 +23,7 @@ export const Heading = forwardRef<HTMLHeadingElement, HeadingProps>(function Hea
   const Tag = as ?? (size === 'sm' ? 'h2' : 'h1');
   const classes = [styles.heading, styles[size], styles[color], className].filter(Boolean).join(' ');
   return (
-    <Tag ref={ref} data-halo="heading" className={classes} {...rest}>
+    <Tag ref={ref} data-coachli="heading" className={classes} {...rest}>
       {children}
     </Tag>
   );

@@ -61,7 +61,7 @@ export const Day: Story = {
     return (
       <div style={{ display: 'grid', gap: 12 }}>
         <EventCalendar {...args} defaultView="day" onSlotClick={setSlot} />
-        <span style={{ fontFamily: 'var(--halo-font-family-body)', fontSize: 14 }}>{slot ? `Add an event at ${slot.toLocaleString()}` : 'Click an empty slot.'}</span>
+        <span style={{ fontFamily: 'var(--coachli-font-family-body)', fontSize: 14 }}>{slot ? `Add an event at ${slot.toLocaleString()}` : 'Click an empty slot.'}</span>
       </div>
     );
   },
@@ -106,7 +106,7 @@ export const CustomDays: Story = {
         onValueChange={setSelected}
         renderDay={(d) => {
           const price = 80 + ((d.getDate() * 37) % 60);
-          return <span style={{ color: price < 100 ? 'var(--halo-tag-green-text)' : 'var(--halo-text-secondary)' }}>₦{price}k</span>;
+          return <span style={{ color: price < 100 ? 'var(--coachli-tag-green-text)' : 'var(--coachli-text-secondary)' }}>₦{price}k</span>;
         }}
       />
     );

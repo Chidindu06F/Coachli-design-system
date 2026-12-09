@@ -24,7 +24,7 @@ const sizeLabel: Record<ButtonSize, string> = { xs: 'XS', sm: 'S', md: 'M', lg: 
 const title = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 16 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
 
 function Grid({ columns, rows }: { columns: string[]; rows: [string, ReactNode[]][] }) {
   return (
@@ -32,7 +32,7 @@ function Grid({ columns, rows }: { columns: string[]; rows: [string, ReactNode[]
       <span />
       {columns.map((c) => <span key={c} style={caption}>{c}</span>)}
       {rows.map(([label, cells]) => [
-        <span key={label} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{label}</span>,
+        <span key={label} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{label}</span>,
         ...cells.map((cell, i) => <div key={`${label}-${i}`}>{cell}</div>),
       ])}
     </div>
@@ -86,7 +86,7 @@ export const Types: Story = {
  * A gradient button for upgrades and paid features, like upgrading a plan or starting a trial.
  * Use at most one per screen and never next to a Primary button, so it keeps its pull.
  * Everyday actions such as saving or sending stay Primary. The gradient comes from the
- * `--halo-button-premium-start`, `-middle` and `-end` tokens.
+ * `--coachli-button-premium-start`, `-middle` and `-end` tokens.
  */
 export const Premium: Story = {
   render: () => (

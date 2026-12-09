@@ -21,7 +21,7 @@ export interface SparklineProps extends Omit<SVGAttributes<SVGSVGElement>, 'chil
 /** A tiny trend line with no axes, for stat cards and table rows. Pair it with a Badge for the change. Figma: Sparkline. */
 export function Sparkline({ data, label, width = 120, height = 40, fill = true, color = 1, className, ...rest }: SparklineProps) {
   const id = useId();
-  const stroke = `var(--halo-chart-series-${color})`;
+  const stroke = `var(--coachli-chart-series-${color})`;
   const min = Math.min(...data);
   const max = Math.max(...data);
   const span = max - min || 1;
@@ -30,7 +30,7 @@ export function Sparkline({ data, label, width = 120, height = 40, fill = true, 
   const line = smoothPath(pts);
   const last = pts[pts.length - 1];
   return (
-    <svg data-halo="sparkline" className={cx(styles.sparkline, className)} width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img" aria-label={label} {...rest}>
+    <svg data-coachli="sparkline" className={cx(styles.sparkline, className)} width={width} height={height} viewBox={`0 0 ${width} ${height}`} role="img" aria-label={label} {...rest}>
       <defs>
         <linearGradient id={id} x1="0" x2="0" y1="0" y2="1">
           <stop offset="0%" stopColor={stroke} stopOpacity={0.16} />

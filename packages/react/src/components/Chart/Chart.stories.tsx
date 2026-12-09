@@ -139,9 +139,9 @@ export const Pie: Story = {
 /** A trend next to a number. */
 export const SparklineInCard: Story = {
   render: () => (
-    <div style={{ display: 'flex', alignItems: 'flex-end', gap: 24, fontFamily: 'var(--halo-font-family-body)' }}>
+    <div style={{ display: 'flex', alignItems: 'flex-end', gap: 24, fontFamily: 'var(--coachli-font-family-body)' }}>
       <div>
-        <div style={{ color: 'var(--halo-text-secondary)', fontSize: 14 }}>Earnings this month</div>
+        <div style={{ color: 'var(--coachli-text-secondary)', fontSize: 14 }}>Earnings this month</div>
         <div style={{ fontSize: 28, fontWeight: 600 }}>₦1,860,000</div>
       </div>
       <Sparkline label="Earnings up 18% over the month" data={[8, 14, 11, 18, 16, 24, 22, 30]} />

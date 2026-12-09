@@ -122,10 +122,10 @@ const gradient = (id: string, stops: string[], x2 = 0.9, y2 = 1, x1 = 0.1, y1 = 
 // Inactive awards (not earned yet) are flat gray with a gray symbol. The colours are tokens, so they turn to
 // shades of black in dark mode. CSS variables only work in style, not in SVG attributes.
 const INACTIVE = {
-  face: 'var(--halo-award-inactive-face)',
-  edge: 'var(--halo-award-inactive-edge)',
-  shade: 'var(--halo-award-inactive-edge-shade)',
-  symbol: 'var(--halo-award-inactive-symbol)',
+  face: 'var(--coachli-award-inactive-face)',
+  edge: 'var(--coachli-award-inactive-edge)',
+  shade: 'var(--coachli-award-inactive-edge-shade)',
+  symbol: 'var(--coachli-award-inactive-symbol)',
 };
 
 /**

@@ -1,7 +1,7 @@
 {
   "name": "@chidindu06f/coachli-react",
   "version": "0.4.0",
-  "description": "React components for the Coachli design system (based on Halo).",
+  "description": "React components for the Coachli design system.",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",

@@ -47,7 +47,7 @@ export const ImagePlaceholder = forwardRef<HTMLDivElement, ImagePlaceholderProps
       role={label ? 'img' : undefined}
       aria-label={label || undefined}
       aria-hidden={label ? undefined : true}
-      data-halo="image-placeholder"
+      data-coachli="image-placeholder"
       className={cx(styles.root, className)}
       style={{ width: width ?? (small ? 64 : '100%'), aspectRatio: ASPECT[ratio], ...style }}
       {...rest}

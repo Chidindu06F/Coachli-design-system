@@ -21,9 +21,9 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const frame: CSSProperties = { height: 280, border: '1px solid var(--halo-border-secondary)', borderRadius: 16, overflow: 'hidden', background: 'var(--halo-surface-primary)' };
+const frame: CSSProperties = { height: 280, border: '1px solid var(--coachli-border-secondary)', borderRadius: 16, overflow: 'hidden', background: 'var(--coachli-surface-primary)' };
 const Fill = ({ children }: { children: ReactNode }) => (
-  <div style={{ display: 'flex', height: '100%', alignItems: 'center', justifyContent: 'center', font: '600 14px/20px var(--halo-font-family-label)', color: 'var(--halo-text-secondary)' }}>{children}</div>
+  <div style={{ display: 'flex', height: '100%', alignItems: 'center', justifyContent: 'center', font: '600 14px/20px var(--coachli-font-family-label)', color: 'var(--coachli-text-secondary)' }}>{children}</div>
 );
 
 /** Two panels side by side. */

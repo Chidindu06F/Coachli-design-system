@@ -8,7 +8,7 @@ const variants: SocialButtonVariant[] = ['filled', 'outline'];
 const names: Record<SocialProvider, string> = { apple: 'Apple', google: 'Google', x: 'X', linkedin: 'LinkedIn', dropbox: 'Dropbox', github: 'GitHub' };
 
 const row: CSSProperties = { display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 12 };
-const caption: CSSProperties = { font: '500 13px/1.4 var(--halo-font-family-body)', color: 'var(--halo-text-secondary)' };
+const caption: CSSProperties = { font: '500 13px/1.4 var(--coachli-font-family-body)', color: 'var(--coachli-text-secondary)' };
 const card: CSSProperties = {
   width: 400,
   display: 'flex',
@@ -16,10 +16,10 @@ const card: CSSProperties = {
   gap: 12,
   padding: 28,
   borderRadius: 20,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
-  color: 'var(--halo-text-primary)',
-  font: '400 14px/22px var(--halo-font-family-body)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
+  color: 'var(--coachli-text-primary)',
+  font: '400 14px/22px var(--coachli-font-family-body)',
 };
 
 const meta = {
@@ -61,7 +61,7 @@ export const Providers: Story = {
       <span style={caption}>Icon</span>
       <span style={caption}>Icon</span>
       {providers.map((p) => [
-        <span key={`${p}-n`} style={{ ...caption, color: 'var(--halo-text-primary)' }}>{names[p]}</span>,
+        <span key={`${p}-n`} style={{ ...caption, color: 'var(--coachli-text-primary)' }}>{names[p]}</span>,
         <SocialButton key={`${p}-f`} provider={p} />,
         <SocialButton key={`${p}-o`} provider={p} variant="outline" />,
         <SocialButton key={`${p}-fi`} provider={p} iconOnly />,
@@ -88,14 +88,14 @@ export const InUse: Story = {
     <div style={{ ...row, alignItems: 'flex-start', gap: 24 }}>
       <div style={card}>
         <strong style={{ fontSize: 20, lineHeight: '28px' }}>Welcome back</strong>
-        <span style={{ color: 'var(--halo-text-secondary)' }}>Sign in to continue to Coachli.</span>
+        <span style={{ color: 'var(--coachli-text-secondary)' }}>Sign in to continue to Coachli.</span>
         <SocialButton provider="google" fullWidth />
         <SocialButton provider="apple" fullWidth />
         <SocialButton provider="github" fullWidth />
       </div>
       <div style={{ ...card, alignItems: 'center' }}>
         <strong style={{ fontSize: 20, lineHeight: '28px' }}>Create your account</strong>
-        <span style={{ color: 'var(--halo-text-secondary)' }}>Sign up with</span>
+        <span style={{ color: 'var(--coachli-text-secondary)' }}>Sign up with</span>
         <div style={row}>
           {(['google', 'apple', 'x', 'github'] as const).map((p) => (
             <SocialButton key={p} provider={p} variant="outline" iconOnly />

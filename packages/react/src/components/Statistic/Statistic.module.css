@@ -1,36 +1,36 @@
 /* Values mirror the Statistic component set in Figma (Statistic page). */
 
 .statistic {
-  --label-size: var(--halo-font-size-sm);
-  --label-line: var(--halo-line-height-sm);
-  --value-size: var(--halo-font-size-3xl);
-  --value-line: var(--halo-line-height-3xl);
+  --label-size: var(--coachli-font-size-sm);
+  --label-line: var(--coachli-line-height-sm);
+  --value-size: var(--coachli-font-size-3xl);
+  --value-line: var(--coachli-line-height-3xl);
 
   display: flex;
   flex-direction: column;
-  gap: var(--halo-spacing-4);
+  gap: var(--coachli-spacing-4);
   min-width: 0;
 }
 
 .sm {
-  --value-size: var(--halo-font-size-2xl);
-  --value-line: var(--halo-line-height-2xl);
-  gap: var(--halo-spacing-2);
+  --value-size: var(--coachli-font-size-2xl);
+  --value-line: var(--coachli-line-height-2xl);
+  gap: var(--coachli-spacing-2);
 }
 
 .lg {
-  --label-size: var(--halo-font-size-md);
-  --label-line: var(--halo-line-height-md);
-  --value-size: var(--halo-font-size-4xl);
-  --value-line: var(--halo-line-height-4xl);
+  --label-size: var(--coachli-font-size-md);
+  --label-line: var(--coachli-line-height-md);
+  --value-size: var(--coachli-font-size-4xl);
+  --value-line: var(--coachli-line-height-4xl);
 }
 
 .label {
   display: flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
+  gap: var(--coachli-spacing-2);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--label-size);
   line-height: var(--label-line);
 }
@@ -39,7 +39,7 @@
   display: inline-flex;
   width: 16px;
   height: 16px;
-  color: var(--halo-text-secondary);
+  color: var(--coachli-text-secondary);
 }
 
 .icon > svg {
@@ -50,12 +50,12 @@
 .value {
   display: flex;
   align-items: baseline;
-  gap: var(--halo-spacing-1);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
+  gap: var(--coachli-spacing-1);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--value-size);
   line-height: var(--value-line);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   font-variant-numeric: tabular-nums;
 }
 
@@ -66,22 +66,22 @@
 
 .suffix {
   font-size: 0.6em;
-  font-weight: var(--halo-font-weight-semibold);
-  color: var(--halo-text-secondary);
+  font-weight: var(--coachli-font-weight-semibold);
+  color: var(--coachli-text-secondary);
 }
 
 .footer {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--halo-spacing-4);
+  gap: var(--coachli-spacing-4);
 }
 
 .comparison {
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-sm);
-  line-height: var(--halo-line-height-sm);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-sm);
+  line-height: var(--coachli-line-height-sm);
 }
 
 .valueSkeleton {

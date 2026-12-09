@@ -3,9 +3,9 @@ import { cx } from './cx';
 
 /**
  * Lets people style the parts inside a component without reaching for the internal class names.
- * Every part also gets a stable `data-part` attribute, and the outer element gets `data-halo`
+ * Every part also gets a stable `data-part` attribute, and the outer element gets `data-coachli`
  * with the component's name, so parts can be styled from your own CSS too:
- * `[data-halo='modal'] [data-part='header'] { … }`.
+ * `[data-coachli='modal'] [data-part='header'] { … }`.
  */
 export interface PartsProps<P extends string> {
   /** Extra class names for the parts inside the component, by part name, like `{ header: 'my-header' }`. */
@@ -19,7 +19,7 @@ type Falsy = false | null | undefined;
 /** What `part()` spreads onto an element. */
 export interface PartAttributes {
   'data-part': string;
-  'data-halo'?: string;
+  'data-coachli'?: string;
   className: string | undefined;
   style: CSSProperties | undefined;
 }
@@ -29,7 +29,7 @@ export type PartFn<P extends string> = (part: P, className?: string | Falsy | (s
 
 /**
  * Returns a function that gives an element its part name, its classes and its styles.
- * `root` is the outer element: it also gets `data-halo` with the component's name.
+ * `root` is the outer element: it also gets `data-coachli` with the component's name.
  *
  * ```tsx
  * const part = parts('modal', { classNames, styles: partStyles });
@@ -42,7 +42,7 @@ export function parts<P extends string>(component: string, { classNames, styles 
     const classes = Array.isArray(className) ? className : [className];
     return {
       'data-part': part,
-      ...(part === 'root' ? { 'data-halo': component } : {}),
+      ...(part === 'root' ? { 'data-coachli': component } : {}),
       className: cx(...classes, classNames?.[part]) || undefined,
       style: style || own ? { ...style, ...own } : undefined,
     };

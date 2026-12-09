@@ -17,7 +17,7 @@ export default defineConfig({
   },
   css: {
     modules: {
-      generateScopedName: 'halo-[local]-[hash:base64:5]',
+      generateScopedName: 'coachli-[local]-[hash:base64:5]',
     },
   },
 });

@@ -4,7 +4,7 @@ This app is the Coachli dashboard. All UI is built with the Coachli design syste
 
 - Import UI from `@chidindu06f/coachli-react`. Do not hand-build buttons, inputs, selects, modals, drawers, menus, tables, tabs, badges, toasts, tooltips or spinners, and do not add another UI library.
 - Pick the best component for the job, not just one that works: https://github.com/Chidindu06F/Coachli-design-system/blob/main/guidelines/choosing-components.md
-- In CSS use `var(--halo-…)` tokens only. No hex or rgb colours, no pixel font sizes.
+- In CSS use `var(--coachli-…)` tokens only. No hex or rgb colours, no pixel font sizes.
 - Follow the decided patterns: https://github.com/Chidindu06F/Coachli-design-system/blob/main/guidelines/patterns.md
 - Copy is short, plain and one line; money is `NGN 10,000` (never `.00`). Rules: https://github.com/Chidindu06F/Coachli-design-system/blob/main/guidelines/copy.md and https://github.com/Chidindu06F/Coachli-design-system/blob/main/guidelines/formats.md
 - Component docs and props: https://chidindu06f.github.io/Coachli-design-system/

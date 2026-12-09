@@ -4,26 +4,26 @@
   /* Set per variant and size below */
   --bg: transparent;
   --bg-hover: transparent;
-  --fg: var(--halo-text-primary);
-  --icon: var(--halo-icon-primary);
+  --fg: var(--coachli-text-primary);
+  --icon: var(--coachli-icon-primary);
   --outline: transparent;
-  --ring: var(--halo-border-focus);
-  --pad: var(--halo-spacing-4);
+  --ring: var(--coachli-border-focus);
+  --pad: var(--coachli-spacing-4);
   --icon-size: 20px;
 
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
   padding: var(--pad);
   border: 0;
-  border-radius: var(--halo-radius-xl);
+  border-radius: var(--coachli-radius-xl);
   background: var(--bg);
   color: var(--fg);
   /* Figma "outside" stroke: drawn outside the box, so it doesn't change the size */
   box-shadow: 0 0 0 1px var(--outline);
-  font-family: var(--halo-font-family-label);
-  font-weight: var(--halo-font-weight-semibold);
+  font-family: var(--coachli-font-family-label);
+  font-weight: var(--coachli-font-weight-semibold);
   white-space: nowrap;
   cursor: pointer;
   user-select: none;
@@ -36,7 +36,7 @@
 }
 
 .label {
-  padding-inline: var(--halo-spacing-2);
+  padding-inline: var(--coachli-spacing-2);
 }
 
 .icon {
@@ -85,14 +85,14 @@
   outline: none;
   /* 2px gap in the page colour, then a 2px ring */
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
+    0 0 0 2px var(--coachli-surface-primary),
     0 0 0 4px var(--ring);
 }
 
 .button:disabled {
-  --bg: var(--halo-button-disabled);
-  --fg: var(--halo-text-disabled);
-  --icon: var(--halo-icon-disabled);
+  --bg: var(--coachli-button-disabled);
+  --fg: var(--coachli-text-disabled);
+  --icon: var(--coachli-icon-disabled);
   --outline: transparent;
   cursor: not-allowed;
 }
@@ -100,34 +100,34 @@
 /* ---------- Types ---------- */
 
 .primary {
-  --bg: var(--halo-button-primary);
-  --bg-hover: var(--halo-button-primary-hover);
-  --fg: var(--halo-button-primary-label);
-  --icon: var(--halo-button-primary-label);
+  --bg: var(--coachli-button-primary);
+  --bg-hover: var(--coachli-button-primary-hover);
+  --fg: var(--coachli-button-primary-label);
+  --icon: var(--coachli-button-primary-label);
 }
 
 .secondary {
-  --bg: var(--halo-button-secondary);
-  --bg-hover: var(--halo-button-secondary-hover);
-  --outline: var(--halo-border-secondary);
+  --bg: var(--coachli-button-secondary);
+  --bg-hover: var(--coachli-button-secondary-hover);
+  --outline: var(--coachli-border-secondary);
 }
 
 /* For upgrades and paid features only: at most one per screen, never next to a Primary */
 .premium {
-  --premium: linear-gradient(90deg, var(--halo-button-premium-start), var(--halo-button-premium-middle), var(--halo-button-premium-end));
+  --premium: linear-gradient(90deg, var(--coachli-button-premium-start), var(--coachli-button-premium-middle), var(--coachli-button-premium-end));
   --bg: var(--premium);
   /* Hover and Pressed lighten the gradient with a thin white wash */
   --bg-hover: linear-gradient(rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.14)), var(--premium);
-  --fg: var(--halo-text-on-color);
-  --icon: var(--halo-icon-on-color);
+  --fg: var(--coachli-text-on-color);
+  --icon: var(--coachli-icon-on-color);
 }
 
 .ghost {
-  --bg-hover: var(--halo-button-secondary-hover);
+  --bg-hover: var(--coachli-button-secondary-hover);
 }
 
 .ghost:focus-visible {
-  background: var(--halo-surface-primary);
+  background: var(--coachli-surface-primary);
 }
 
 .ghost:disabled {
@@ -135,11 +135,11 @@
 }
 
 .destructive {
-  --bg: var(--halo-button-destructive);
-  --bg-hover: var(--halo-button-destructive-hover);
-  --fg: var(--halo-text-on-negative);
-  --icon: var(--halo-icon-on-negative);
-  --ring: var(--halo-border-focus-destructive);
+  --bg: var(--coachli-button-destructive);
+  --bg-hover: var(--coachli-button-destructive-hover);
+  --fg: var(--coachli-text-on-negative);
+  --icon: var(--coachli-icon-on-negative);
+  --ring: var(--coachli-border-focus-destructive);
 }
 
 /* ---------- Sizes ---------- */
@@ -147,38 +147,38 @@
    Text and icon-only buttons share a height: 28 / 32 / 40 / 48. */
 
 .xs {
-  --pad: var(--halo-spacing-2);
+  --pad: var(--coachli-spacing-2);
   --icon-size: 16px;
-  font-size: var(--halo-font-size-sm);
-  line-height: var(--halo-line-height-sm);
+  font-size: var(--coachli-font-size-sm);
+  line-height: var(--coachli-line-height-sm);
 }
 
 .sm {
-  --pad: var(--halo-spacing-3);
+  --pad: var(--coachli-spacing-3);
   --icon-size: 16px;
-  font-size: var(--halo-font-size-md);
-  line-height: var(--halo-line-height-sm);
+  font-size: var(--coachli-font-size-md);
+  line-height: var(--coachli-line-height-sm);
 }
 
 .md {
-  --pad: var(--halo-spacing-4);
+  --pad: var(--coachli-spacing-4);
   --icon-size: 20px;
-  font-size: var(--halo-font-size-lg);
-  line-height: var(--halo-line-height-lg);
+  font-size: var(--coachli-font-size-lg);
+  line-height: var(--coachli-line-height-lg);
 }
 
 .lg {
-  --pad: var(--halo-spacing-6);
+  --pad: var(--coachli-spacing-6);
   --icon-size: 24px;
-  font-size: var(--halo-font-size-xl);
-  line-height: var(--halo-line-height-lg);
+  font-size: var(--coachli-font-size-xl);
+  line-height: var(--coachli-line-height-lg);
 }
 
 /* Icon-only buttons are circles */
-.iconOnly.xs { --pad: var(--halo-spacing-3); }
-.iconOnly.sm { --pad: var(--halo-spacing-4); }
-.iconOnly.md { --pad: var(--halo-spacing-5); }
-.iconOnly.lg { --pad: var(--halo-spacing-6); }
+.iconOnly.xs { --pad: var(--coachli-spacing-3); }
+.iconOnly.sm { --pad: var(--coachli-spacing-4); }
+.iconOnly.md { --pad: var(--coachli-spacing-5); }
+.iconOnly.lg { --pad: var(--coachli-spacing-6); }
 
 /* Loading: the content stays in place (keeping the width and the accessible name) but goes invisible under a spinner. */
 .loading {
@@ -191,5 +191,5 @@
   inset: 0;
   margin: auto;
 }
-.primary .spinner { --arc: var(--halo-button-primary-label); --track: var(--halo-button-primary-label); }
+.primary .spinner { --arc: var(--coachli-button-primary-label); --track: var(--coachli-button-primary-label); }
 

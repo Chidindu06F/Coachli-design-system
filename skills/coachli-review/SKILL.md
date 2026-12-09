@@ -16,7 +16,7 @@ Go through every item. Fix what you can; list anything you couldn't.
 ## Tokens
 
 - [ ] No hex, rgb or hsl colours and no pixel font sizes in the diff.
-- [ ] Spacing, radius and colours use `var(--halo-…)` (code) or variables (Figma).
+- [ ] Spacing, radius and colours use `var(--coachli-…)` (code) or variables (Figma).
 
 ## Copy and formats
 

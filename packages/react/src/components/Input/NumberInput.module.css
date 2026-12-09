@@ -17,7 +17,7 @@
   top: 0;
   bottom: 0;
   overflow: hidden;
-  color: var(--halo-text-primary);
+  color: var(--coachli-text-primary);
   font-variant-numeric: tabular-nums;
   pointer-events: none;
 }
@@ -34,7 +34,7 @@
 .number .wall,
 .number .wall:hover,
 .number .wall:active {
-  --icon-color: var(--halo-icon-disabled);
+  --icon-color: var(--coachli-icon-disabled);
   --outline: transparent;
   background: transparent;
   cursor: not-allowed;

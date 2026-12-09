@@ -5,5 +5,5 @@
 }
 .status > svg { width: var(--icon, 20px); height: var(--icon, 20px); }
 
-.error { color: var(--halo-icon-negative); }
-.valid { color: var(--halo-icon-positive); }
+.error { color: var(--coachli-icon-negative); }
+.valid { color: var(--coachli-icon-positive); }

@@ -1,14 +1,14 @@
 /* Values mirror the Segment and Segmented control sets in Figma (Segmented control page). */
 
-.sm { --h: 28px; --pad: var(--halo-spacing-5); --text-size: var(--halo-font-size-xs); --text-height: var(--halo-line-height-xs); }
-.md { --h: 36px; --pad: var(--halo-spacing-6); --text-size: var(--halo-font-size-sm); --text-height: var(--halo-line-height-sm); }
+.sm { --h: 28px; --pad: var(--coachli-spacing-5); --text-size: var(--coachli-font-size-xs); --text-height: var(--coachli-line-height-xs); }
+.md { --h: 36px; --pad: var(--coachli-spacing-6); --text-size: var(--coachli-font-size-sm); --text-height: var(--coachli-line-height-sm); }
 
 .track {
   display: inline-flex;
-  gap: var(--halo-spacing-1);
-  padding: var(--halo-spacing-1);
-  border-radius: var(--halo-radius-10);
-  background: var(--halo-surface-minimal);
+  gap: var(--coachli-spacing-1);
+  padding: var(--coachli-spacing-1);
+  border-radius: var(--coachli-radius-10);
+  background: var(--coachli-surface-minimal);
 }
 .full { display: flex; width: 100%; }
 .full .segment { flex: 1; }
@@ -17,14 +17,14 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: var(--halo-spacing-3);
+  gap: var(--coachli-spacing-3);
   height: var(--h);
   padding: 0 var(--pad);
   border: 0;
-  border-radius: var(--halo-radius-10);
+  border-radius: var(--coachli-radius-10);
   background: transparent;
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-label);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--text-size);
   line-height: var(--text-height);
   white-space: nowrap;
@@ -35,19 +35,19 @@
 .icon { display: inline-flex; width: 16px; height: 16px; }
 .icon > svg { width: 100%; height: 100%; }
 
-.segment:hover:not(:disabled) { color: var(--halo-text-primary); }
+.segment:hover:not(:disabled) { color: var(--coachli-text-primary); }
 .segment[aria-checked='true'] {
-  background: var(--halo-surface-primary);
-  box-shadow: inset 0 0 0 1px var(--halo-border-secondary);
-  color: var(--halo-text-primary);
-  font-weight: var(--halo-font-weight-semibold);
+  background: var(--coachli-surface-primary);
+  box-shadow: inset 0 0 0 1px var(--coachli-border-secondary);
+  color: var(--coachli-text-primary);
+  font-weight: var(--coachli-font-weight-semibold);
 }
 .segment:focus-visible {
   outline: none;
-  background: var(--halo-surface-primary);
-  box-shadow: 0 0 0 2px var(--halo-surface-primary), 0 0 0 4px var(--halo-border-focus);
+  background: var(--coachli-surface-primary);
+  box-shadow: 0 0 0 2px var(--coachli-surface-primary), 0 0 0 4px var(--coachli-border-focus);
 }
-.segment:disabled { color: var(--halo-text-disabled); cursor: not-allowed; }
+.segment:disabled { color: var(--coachli-text-disabled); cursor: not-allowed; }
 
 @media (prefers-reduced-motion: reduce) {
   .segment { transition: none; }

@@ -1,19 +1,19 @@
 /* Values mirror the Link button component set in Figma (Button page). */
 
 .link {
-  --fg: var(--halo-button-primary);
+  --fg: var(--coachli-button-primary);
   --icon-size: 20px;
 
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
   padding: 0;
   border: 0;
   background: none;
   color: var(--fg);
-  font-family: var(--halo-font-family-body);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-md);
+  font-family: var(--coachli-font-family-body);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-md);
   text-decoration: none;
   white-space: nowrap;
   cursor: pointer;
@@ -48,24 +48,24 @@
 
 .link:disabled,
 .link[aria-disabled='true'] {
-  --fg: var(--halo-text-disabled);
+  --fg: var(--coachli-text-disabled);
   cursor: not-allowed;
 }
 
 /* ---------- Types ---------- */
 
 .destructive {
-  --fg: var(--halo-button-destructive);
+  --fg: var(--coachli-button-destructive);
 }
 
 /* ---------- Sizes ---------- */
 
 .md {
   --icon-size: 20px;
-  font-size: var(--halo-font-size-md);
+  font-size: var(--coachli-font-size-md);
 }
 
 .sm {
   --icon-size: 16px;
-  font-size: var(--halo-font-size-sm);
+  font-size: var(--coachli-font-size-sm);
 }

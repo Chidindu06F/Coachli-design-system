@@ -3,8 +3,8 @@
 .button {
   /* Set per variant, size and state below */
   --bg: transparent;
-  --bg-hover: var(--halo-button-secondary-hover);
-  --icon-color: var(--halo-icon-primary);
+  --bg-hover: var(--coachli-button-secondary-hover);
+  --icon-color: var(--coachli-icon-primary);
   --outline: transparent;
   --icon-size: 20px;
 
@@ -12,9 +12,9 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  padding: var(--halo-spacing-1);
+  padding: var(--coachli-spacing-1);
   border: 0;
-  border-radius: var(--halo-radius-3);
+  border-radius: var(--coachli-radius-3);
   background: var(--bg);
   color: var(--icon-color);
   /* Figma "outside" stroke: drawn outside the box, so it doesn't change the size */
@@ -42,12 +42,12 @@
 /* ---------- Styles ---------- */
 
 .stroke {
-  --bg: var(--halo-surface-primary);
-  --outline: var(--halo-border-secondary);
+  --bg: var(--coachli-surface-primary);
+  --outline: var(--coachli-border-secondary);
 }
 
 .fill {
-  --bg: var(--halo-surface-primary);
+  --bg: var(--coachli-surface-primary);
 }
 
 /* ---------- States ---------- */
@@ -69,25 +69,25 @@
 .button:focus-visible {
   outline: none;
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
 
 .ghost:focus-visible {
-  background: var(--halo-surface-primary);
+  background: var(--coachli-surface-primary);
 }
 
 .selected {
   /* Neutral grey, the same as hover, so active tools stay calm (Figma: State=Selected) */
-  --bg: var(--halo-surface-secondary);
-  --bg-hover: var(--halo-surface-secondary);
-  --icon-color: var(--halo-icon-primary);
+  --bg: var(--coachli-surface-secondary);
+  --bg-hover: var(--coachli-surface-secondary);
+  --icon-color: var(--coachli-icon-primary);
   --outline: transparent;
 }
 
 .button:disabled {
-  --bg: var(--halo-button-disabled);
-  --icon-color: var(--halo-icon-disabled);
+  --bg: var(--coachli-button-disabled);
+  --icon-color: var(--coachli-icon-disabled);
   --outline: transparent;
   cursor: not-allowed;
 }
@@ -110,5 +110,5 @@
 .md { --icon-size: 16px; }
 
 .round {
-  border-radius: var(--halo-radius-xl);
+  border-radius: var(--coachli-radius-xl);
 }

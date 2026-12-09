@@ -3,18 +3,18 @@
   position: relative;
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
-  color: var(--halo-text-primary);
+  gap: var(--coachli-spacing-2);
+  color: var(--coachli-text-primary);
   cursor: pointer;
 }
 .icon { display: inline-flex; align-items: center; justify-content: center; max-width: 20px; max-height: 20px; }
 .icon > * { display: block; max-width: 100%; max-height: 100%; }
 .label {
-  font-family: var(--halo-font-family-body);
-  font-size: var(--text-size, var(--halo-font-size-md));
-  line-height: var(--text-height, var(--halo-line-height-md));
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--text-size, var(--coachli-font-size-md));
+  line-height: var(--text-height, var(--coachli-line-height-md));
 }
-.caret { width: 16px; height: 16px; color: var(--halo-icon-primary); }
+.caret { width: 16px; height: 16px; color: var(--coachli-icon-primary); }
 /* The real select covers the box so clicks, keyboard and screen readers use it. */
 .native {
   position: absolute;
@@ -25,6 +25,6 @@
   cursor: inherit;
   font: inherit;
 }
-.root:focus-within { border-radius: var(--halo-radius-2); box-shadow: 0 0 0 2px var(--halo-border-focus); }
-.disabled { color: var(--halo-text-disabled); cursor: not-allowed; }
-.disabled .caret { color: var(--halo-icon-disabled); }
+.root:focus-within { border-radius: var(--coachli-radius-2); box-shadow: 0 0 0 2px var(--coachli-border-focus); }
+.disabled { color: var(--coachli-text-disabled); cursor: not-allowed; }
+.disabled .caret { color: var(--coachli-icon-disabled); }

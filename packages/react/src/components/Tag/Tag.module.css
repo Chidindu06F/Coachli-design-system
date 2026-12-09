@@ -1,25 +1,25 @@
 /* Values mirror the Tag set in Figma (Tags page). */
 
-.sm { --h: 24px; --icon: 12px; --text-size: var(--halo-font-size-xs); --text-height: var(--halo-line-height-xs); }
-.md { --h: 28px; --icon: 16px; --text-size: var(--halo-font-size-sm); --text-height: var(--halo-line-height-sm); }
+.sm { --h: 24px; --icon: 12px; --text-size: var(--coachli-font-size-xs); --text-height: var(--coachli-line-height-xs); }
+.md { --h: 28px; --icon: 16px; --text-size: var(--coachli-font-size-sm); --text-height: var(--coachli-line-height-sm); }
 
 .tag {
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
   max-width: 100%;
   height: var(--h);
-  padding: 0 var(--halo-spacing-3);
-  border-radius: var(--halo-radius-xl);
-  background: var(--halo-surface-secondary);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
+  padding: 0 var(--coachli-spacing-3);
+  border-radius: var(--coachli-radius-xl);
+  background: var(--coachli-surface-secondary);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--text-size);
   line-height: var(--text-height);
   white-space: nowrap;
 }
-.avatar { display: inline-flex; margin-left: calc(var(--halo-spacing-1) * -1); }
-.icon { display: inline-flex; width: var(--icon); height: var(--icon); color: var(--halo-icon-primary); }
+.avatar { display: inline-flex; margin-left: calc(var(--coachli-spacing-1) * -1); }
+.icon { display: inline-flex; width: var(--icon); height: var(--icon); color: var(--coachli-icon-primary); }
 .icon > svg { width: 100%; height: 100%; }
 .label { overflow: hidden; text-overflow: ellipsis; }
 
@@ -31,31 +31,31 @@
   height: var(--icon);
   padding: 0;
   border: 0;
-  border-radius: var(--halo-radius-10);
+  border-radius: var(--coachli-radius-10);
   background: transparent;
-  color: var(--halo-icon-primary);
+  color: var(--coachli-icon-primary);
   cursor: pointer;
 }
 .remove > svg { width: 100%; height: 100%; }
-.remove:hover:not(:disabled) { background: var(--halo-surface-secondary); }
-.remove:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--halo-border-focus); }
+.remove:hover:not(:disabled) { background: var(--coachli-surface-secondary); }
+.remove:focus-visible { outline: none; box-shadow: 0 0 0 2px var(--coachli-border-focus); }
 
 /* Colours. Icons and the remove button take the label colour. */
-.blue { --tag-fill: var(--halo-tag-blue-surface); --tag-text: var(--halo-tag-blue-text); }
-.green { --tag-fill: var(--halo-tag-green-surface); --tag-text: var(--halo-tag-green-text); }
-.yellow { --tag-fill: var(--halo-tag-yellow-surface); --tag-text: var(--halo-tag-yellow-text); }
-.orange { --tag-fill: var(--halo-tag-orange-surface); --tag-text: var(--halo-tag-orange-text); }
-.red { --tag-fill: var(--halo-tag-red-surface); --tag-text: var(--halo-tag-red-text); }
-.pink { --tag-fill: var(--halo-tag-pink-surface); --tag-text: var(--halo-tag-pink-text); }
-.purple { --tag-fill: var(--halo-tag-purple-surface); --tag-text: var(--halo-tag-purple-text); }
+.blue { --tag-fill: var(--coachli-tag-blue-surface); --tag-text: var(--coachli-tag-blue-text); }
+.green { --tag-fill: var(--coachli-tag-green-surface); --tag-text: var(--coachli-tag-green-text); }
+.yellow { --tag-fill: var(--coachli-tag-yellow-surface); --tag-text: var(--coachli-tag-yellow-text); }
+.orange { --tag-fill: var(--coachli-tag-orange-surface); --tag-text: var(--coachli-tag-orange-text); }
+.red { --tag-fill: var(--coachli-tag-red-surface); --tag-text: var(--coachli-tag-red-text); }
+.pink { --tag-fill: var(--coachli-tag-pink-surface); --tag-text: var(--coachli-tag-pink-text); }
+.purple { --tag-fill: var(--coachli-tag-purple-surface); --tag-text: var(--coachli-tag-purple-text); }
 /* A colour someone picked: a light tint of it, with the label mixed toward the main text colour so it stays readable in both modes. */
 .custom {
-  --tag-fill: color-mix(in srgb, var(--tag-custom) 18%, var(--halo-surface-primary));
-  --tag-text: color-mix(in srgb, var(--tag-custom) 55%, var(--halo-text-primary));
+  --tag-fill: color-mix(in srgb, var(--tag-custom) 18%, var(--coachli-surface-primary));
+  --tag-text: color-mix(in srgb, var(--tag-custom) 55%, var(--coachli-text-primary));
 }
 .blue, .green, .yellow, .orange, .red, .pink, .purple, .custom { background: var(--tag-fill); color: var(--tag-text); }
 :is(.blue, .green, .yellow, .orange, .red, .pink, .purple, .custom) :is(.icon, .remove) { color: var(--tag-text); }
 
-.disabled { background: var(--halo-surface-minimal); color: var(--halo-text-disabled); }
+.disabled { background: var(--coachli-surface-minimal); color: var(--coachli-text-disabled); }
 .disabled .icon,
-.disabled .remove { color: var(--halo-icon-disabled); cursor: not-allowed; }
+.disabled .remove { color: var(--coachli-icon-disabled); cursor: not-allowed; }

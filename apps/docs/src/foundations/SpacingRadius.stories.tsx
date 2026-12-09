@@ -10,7 +10,7 @@ function SpacingRow({ t }: { t: Token }) {
     <div style={{ display: 'grid', gridTemplateColumns: '220px 60px 1fr', alignItems: 'center', gap: 16, padding: '6px 0' }}>
       <Code>{t.cssVar}</Code>
       <span style={styles.muted}>{value(t)}px</span>
-      <div style={{ height: 16, width: `var(${t.cssVar})`, background: 'var(--halo-surface-brand-contrast)', borderRadius: 2 }} />
+      <div style={{ height: 16, width: `var(${t.cssVar})`, background: 'var(--coachli-surface-brand-contrast)', borderRadius: 2 }} />
     </div>
   );
 }
@@ -25,12 +25,12 @@ function RadiusGrid({ items }: { items: Token[] }) {
               width: 72,
               height: 72,
               borderRadius: `var(${t.cssVar})`,
-              background: 'var(--halo-surface-brand)',
-              border: '2px solid var(--halo-border-contrast)',
+              background: 'var(--coachli-surface-brand)',
+              border: '2px solid var(--coachli-border-contrast)',
             }}
           />
           <div style={{ marginTop: 6 }}>
-            <Code>{t.cssVar.replace('--halo-', '')}</Code>
+            <Code>{t.cssVar.replace('--coachli-', '')}</Code>
           </div>
           <div style={styles.muted}>{value(t)}px</div>
         </div>

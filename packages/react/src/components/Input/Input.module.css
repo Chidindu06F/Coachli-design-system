@@ -2,67 +2,67 @@
 
 .sm {
   --height: 32px;
-  --pad: var(--halo-spacing-5);
-  --gap: var(--halo-spacing-3);
-  --base-gap: var(--halo-spacing-3);
+  --pad: var(--coachli-spacing-5);
+  --gap: var(--coachli-spacing-3);
+  --base-gap: var(--coachli-spacing-3);
   --icon: 16px;
-  --text-size: var(--halo-font-size-sm);
-  --text-height: var(--halo-line-height-sm);
+  --text-size: var(--coachli-font-size-sm);
+  --text-height: var(--coachli-line-height-sm);
 }
 .md {
   --height: 40px;
-  --pad: var(--halo-spacing-6);
-  --gap: var(--halo-spacing-4);
-  --base-gap: var(--halo-spacing-4);
+  --pad: var(--coachli-spacing-6);
+  --gap: var(--coachli-spacing-4);
+  --base-gap: var(--coachli-spacing-4);
   --icon: 20px;
-  --text-size: var(--halo-font-size-md);
-  --text-height: var(--halo-line-height-md);
+  --text-size: var(--coachli-font-size-md);
+  --text-height: var(--coachli-line-height-md);
 }
 .lg {
   --height: 48px;
-  --pad: var(--halo-spacing-7);
-  --gap: var(--halo-spacing-4);
-  --base-gap: var(--halo-spacing-4);
+  --pad: var(--coachli-spacing-7);
+  --gap: var(--coachli-spacing-4);
+  --base-gap: var(--coachli-spacing-4);
   --icon: 20px;
-  --text-size: var(--halo-font-size-md);
-  --text-height: var(--halo-line-height-md);
+  --text-size: var(--coachli-font-size-md);
+  --text-height: var(--coachli-line-height-md);
 }
 
 .box {
   box-sizing: border-box;
-  --line: var(--halo-border-strong);
+  --line: var(--coachli-border-strong);
   display: flex;
   align-items: center;
   gap: var(--gap);
   min-width: 0;
   height: var(--height);
   padding: 0 var(--pad);
-  border-radius: var(--halo-radius-xl);
-  background: var(--halo-surface-primary);
+  border-radius: var(--coachli-radius-xl);
+  background: var(--coachli-surface-primary);
   box-shadow: inset 0 0 0 1px var(--line);
-  color: var(--halo-text-primary);
+  color: var(--coachli-text-primary);
   transition: box-shadow 120ms ease;
 }
 
-.box:hover:not(.disabled) { --line: var(--halo-border-contrast); }
+.box:hover:not(.disabled) { --line: var(--coachli-border-contrast); }
 
 .box:focus-within {
-  --line: var(--halo-surface-brand-contrast);
+  --line: var(--coachli-surface-brand-contrast);
   box-shadow:
     inset 0 0 0 1px var(--line),
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
 
 .invalid,
 .invalid:hover:not(.disabled),
-.invalid:focus-within { --line: var(--halo-state-error-primary); }
+.invalid:focus-within { --line: var(--coachli-state-error-primary); }
 
 
 .disabled {
-  --line: var(--halo-border-secondary);
-  background: var(--halo-surface-minimal);
-  color: var(--halo-text-disabled);
+  --line: var(--coachli-border-secondary);
+  background: var(--coachli-surface-minimal);
+  color: var(--coachli-text-disabled);
   cursor: not-allowed;
 }
 
@@ -75,34 +75,34 @@
   outline: none;
   background: transparent;
   color: inherit;
-  font-family: var(--halo-font-family-body);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--text-size);
   line-height: var(--text-height);
   text-overflow: ellipsis;
 }
-.input::placeholder { color: var(--halo-text-secondary); opacity: 1; }
+.input::placeholder { color: var(--coachli-text-secondary); opacity: 1; }
 .input:disabled { cursor: not-allowed; }
-.disabled .input::placeholder { color: var(--halo-text-disabled); }
+.disabled .input::placeholder { color: var(--coachli-text-disabled); }
 
 .icon,
 .end {
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
-  color: var(--halo-icon-primary);
+  color: var(--coachli-icon-primary);
 }
 .icon > svg,
 .end > svg { width: var(--icon); height: var(--icon); }
 .disabled .icon,
-.disabled .end { color: var(--halo-icon-disabled); }
+.disabled .end { color: var(--coachli-icon-disabled); }
 
 .affix {
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
-  gap: var(--halo-spacing-4);
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
+  gap: var(--coachli-spacing-4);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--text-size);
   line-height: var(--text-height);
   white-space: nowrap;
@@ -113,7 +113,7 @@
   content: '';
   width: 1px;
   height: var(--icon);
-  background: var(--halo-border-secondary);
+  background: var(--coachli-border-secondary);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -126,10 +126,10 @@
  * Text gets 4px more of its own, so text at the edge is still 10 / 12 / 16px,
  * and the gap between an icon and text is 4px less so it stays the same.
  */
-.box.tightSm { --pad: var(--halo-spacing-3); --gap: var(--halo-spacing-1); }
-.box.tightMd { --pad: var(--halo-spacing-4); --gap: var(--halo-spacing-2); }
-.box.tightLg { --pad: var(--halo-spacing-6); --gap: var(--halo-spacing-2); }
-.box:is(.tightSm, .tightMd, .tightLg) { --text-inset: var(--halo-spacing-2); }
+.box.tightSm { --pad: var(--coachli-spacing-3); --gap: var(--coachli-spacing-1); }
+.box.tightMd { --pad: var(--coachli-spacing-4); --gap: var(--coachli-spacing-2); }
+.box.tightLg { --pad: var(--coachli-spacing-6); --gap: var(--coachli-spacing-2); }
+.box:is(.tightSm, .tightMd, .tightLg) { --text-inset: var(--coachli-spacing-2); }
 .box:is(.tightSm, .tightMd, .tightLg) .input { padding-inline: var(--text-inset); }
 .box:is(.tightSm, .tightMd, .tightLg) .prefix { padding-left: var(--text-inset); }
 .box:is(.tightSm, .tightMd, .tightLg) .suffix { padding-right: var(--text-inset); }

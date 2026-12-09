@@ -7,24 +7,24 @@ const value = (name: string, mode: string) => layout.find((t) => t.name === name
 const modes = ['mobile', 'tablet', 'desktop', 'wide'];
 const ranges: Record<string, string> = { mobile: '0 to 599px', tablet: '600 to 1,023px', desktop: '1,024 to 1,439px', wide: '1,440px and up' };
 
-const cell: CSSProperties = { padding: '12px', borderBottom: '1px solid var(--halo-border-primary)', textAlign: 'left' };
+const cell: CSSProperties = { padding: '12px', borderBottom: '1px solid var(--coachli-border-primary)', textAlign: 'left' };
 
 // The live grid uses only the CSS variables, so it changes at each breakpoint on its own.
 const container: CSSProperties = {
-  maxWidth: 'calc(var(--halo-container-max-width) + 2 * var(--halo-grid-margin))',
+  maxWidth: 'calc(var(--coachli-container-max-width) + 2 * var(--coachli-grid-margin))',
   margin: '0 auto',
-  paddingInline: 'var(--halo-grid-margin)',
+  paddingInline: 'var(--coachli-grid-margin)',
 };
 const gridStyle: CSSProperties = {
   display: 'grid',
-  gridTemplateColumns: 'repeat(var(--halo-grid-columns), minmax(0, 1fr))',
-  columnGap: 'var(--halo-grid-gutter)',
+  gridTemplateColumns: 'repeat(var(--coachli-grid-columns), minmax(0, 1fr))',
+  columnGap: 'var(--coachli-grid-gutter)',
 };
 const column: CSSProperties = {
   height: 120,
   borderRadius: 8,
-  background: 'var(--halo-surface-brand)',
-  border: '1px solid var(--halo-border-contrast)',
+  background: 'var(--coachli-surface-brand)',
+  border: '1px solid var(--coachli-border-contrast)',
 };
 
 function GridLayout() {
@@ -69,12 +69,12 @@ function LiveGrid() {
     <div style={{ ...container, paddingBlock: 24 }}>
       <div style={gridStyle}>
         {Array.from({ length: 12 }, (_, i) => (
-          <div key={i} className="halo-grid-col" style={column} />
+          <div key={i} className="coachli-grid-col" style={column} />
         ))}
       </div>
-      <style>{`.halo-grid-col:nth-child(n + 5) { display: none; }
-@media (min-width: 600px) { .halo-grid-col:nth-child(n + 5) { display: block; } .halo-grid-col:nth-child(n + 9) { display: none; } }
-@media (min-width: 1024px) { .halo-grid-col:nth-child(n + 9) { display: block; } }`}</style>
+      <style>{`.coachli-grid-col:nth-child(n + 5) { display: none; }
+@media (min-width: 600px) { .coachli-grid-col:nth-child(n + 5) { display: block; } .coachli-grid-col:nth-child(n + 9) { display: none; } }
+@media (min-width: 1024px) { .coachli-grid-col:nth-child(n + 9) { display: block; } }`}</style>
     </div>
   );
 }
@@ -82,16 +82,16 @@ function LiveGrid() {
 function Usage() {
   return (
     <Page title="Using the grid in code" lead="The grid values are CSS variables, so any layout can use them.">
-      <pre style={{ ...styles.code, background: 'var(--halo-surface-minimal)', padding: 24, borderRadius: 12, overflowX: 'auto' }}>{`.page {
-  max-width: calc(var(--halo-container-max-width) + 2 * var(--halo-grid-margin));
+      <pre style={{ ...styles.code, background: 'var(--coachli-surface-minimal)', padding: 24, borderRadius: 12, overflowX: 'auto' }}>{`.page {
+  max-width: calc(var(--coachli-container-max-width) + 2 * var(--coachli-grid-margin));
   margin: 0 auto;
-  padding-inline: var(--halo-grid-margin);
+  padding-inline: var(--coachli-grid-margin);
 }
 
 .page-grid {
   display: grid;
-  grid-template-columns: repeat(var(--halo-grid-columns), minmax(0, 1fr));
-  column-gap: var(--halo-grid-gutter);
+  grid-template-columns: repeat(var(--coachli-grid-columns), minmax(0, 1fr));
+  column-gap: var(--coachli-grid-gutter);
 }
 
 /* Span whole columns, e.g. a sidebar and content on desktop */

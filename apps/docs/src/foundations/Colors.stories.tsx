@@ -3,7 +3,7 @@ import { byCollection, Code, groupBy, Page, Section, styles, type Token } from '
 
 const semanticColors = byCollection('Semantic').filter((t) => t.type === 'color');
 
-const cell = { padding: '10px 12px', borderBottom: '1px solid var(--halo-border-primary)', verticalAlign: 'middle' } as const;
+const cell = { padding: '10px 12px', borderBottom: '1px solid var(--coachli-border-primary)', verticalAlign: 'middle' } as const;
 
 function Row({ token }: { token: Token }) {
   const alias = (mode: string) => token.alias[mode]?.replace(/^(Primitives|Semantic)\//, '').replace('colours/', '');
@@ -16,7 +16,7 @@ function Row({ token }: { token: Token }) {
             height: 32,
             borderRadius: 6,
             background: `var(${token.cssVar})`,
-            border: '1px solid var(--halo-border-secondary)',
+            border: '1px solid var(--coachli-border-secondary)',
           }}
         />
       </td>
@@ -27,7 +27,7 @@ function Row({ token }: { token: Token }) {
       {(['light', 'dark'] as const).map((mode) => (
         <td key={mode} style={cell}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ width: 12, height: 12, borderRadius: 3, background: String(token.values[mode]), border: '1px solid var(--halo-border-secondary)' }} />
+            <span style={{ width: 12, height: 12, borderRadius: 3, background: String(token.values[mode]), border: '1px solid var(--coachli-border-secondary)' }} />
             <Code>{String(token.values[mode])}</Code>
           </div>
           <div style={styles.muted}>{alias(mode)}</div>

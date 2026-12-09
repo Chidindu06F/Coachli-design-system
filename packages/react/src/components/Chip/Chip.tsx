@@ -83,7 +83,7 @@ export const ChipGroup = forwardRef<HTMLDivElement, ChipGroupProps>(function Chi
   };
   return (
     <ChipGroupContext.Provider value={ctx}>
-      <div ref={ref} role="group" aria-label={label} data-halo="chip-group" className={[styles.group, className].filter(Boolean).join(' ')} {...rest}>
+      <div ref={ref} role="group" aria-label={label} data-coachli="chip-group" className={[styles.group, className].filter(Boolean).join(' ')} {...rest}>
         {children}
       </div>
     </ChipGroupContext.Provider>

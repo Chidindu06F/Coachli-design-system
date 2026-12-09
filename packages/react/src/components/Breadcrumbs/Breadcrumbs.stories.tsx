@@ -18,8 +18,8 @@ const card: CSSProperties = {
   width: 380,
   padding: 24,
   borderRadius: 16,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
 };
 const line: CSSProperties = { display: 'flex', alignItems: 'center', gap: 10 };
 
@@ -139,7 +139,7 @@ export const InUse: Story = {
           [<FileSvg key="s" />, 'logo-mark.svg', '4 KB'],
           [<FilePng key="p" />, 'logo-mark@2x.png', '38 KB'],
         ].map(([icon, name, meta]) => (
-          <div key={String(name)} style={{ ...line, padding: '6px 0', color: 'var(--halo-icon-primary)' }}>
+          <div key={String(name)} style={{ ...line, padding: '6px 0', color: 'var(--coachli-icon-primary)' }}>
             <span style={{ display: 'flex', fontSize: 20 }}>{icon}</span>
             <Text style={{ flex: 1 }}>{name}</Text>
             <Text size="sm" color="secondary">{meta}</Text>

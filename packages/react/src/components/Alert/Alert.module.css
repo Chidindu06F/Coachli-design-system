@@ -15,27 +15,27 @@
 
 /* ---------- Layout and size ---------- */
 
-.inline.md { --gap: var(--halo-spacing-6); --pad-y: var(--halo-spacing-7); --pad-x: var(--halo-spacing-7); --radius: var(--halo-radius-5); --body-gap: var(--halo-spacing-6); --text-gap: var(--halo-spacing-1); --icon: 20px; }
-.inline.sm { --gap: var(--halo-spacing-4); --pad-y: var(--halo-spacing-6); --pad-x: var(--halo-spacing-6); --radius: var(--halo-radius-4); --body-gap: var(--halo-spacing-4); --text-gap: var(--halo-spacing-1); --icon: 16px; }
-.banner.md { --gap: var(--halo-spacing-6); --pad-y: var(--halo-spacing-6); --pad-x: var(--halo-spacing-9); --radius: var(--halo-radius-5); --body-gap: var(--halo-spacing-7); --text-gap: var(--halo-spacing-4); --icon: 20px; }
-.banner.sm { --gap: var(--halo-spacing-4); --pad-y: var(--halo-spacing-4); --pad-x: var(--halo-spacing-7); --radius: var(--halo-radius-4); --body-gap: var(--halo-spacing-6); --text-gap: var(--halo-spacing-4); --icon: 16px; }
+.inline.md { --gap: var(--coachli-spacing-6); --pad-y: var(--coachli-spacing-7); --pad-x: var(--coachli-spacing-7); --radius: var(--coachli-radius-5); --body-gap: var(--coachli-spacing-6); --text-gap: var(--coachli-spacing-1); --icon: 20px; }
+.inline.sm { --gap: var(--coachli-spacing-4); --pad-y: var(--coachli-spacing-6); --pad-x: var(--coachli-spacing-6); --radius: var(--coachli-radius-4); --body-gap: var(--coachli-spacing-4); --text-gap: var(--coachli-spacing-1); --icon: 16px; }
+.banner.md { --gap: var(--coachli-spacing-6); --pad-y: var(--coachli-spacing-6); --pad-x: var(--coachli-spacing-9); --radius: var(--coachli-radius-5); --body-gap: var(--coachli-spacing-7); --text-gap: var(--coachli-spacing-4); --icon: 20px; }
+.banner.sm { --gap: var(--coachli-spacing-4); --pad-y: var(--coachli-spacing-4); --pad-x: var(--coachli-spacing-7); --radius: var(--coachli-radius-4); --body-gap: var(--coachli-spacing-6); --text-gap: var(--coachli-spacing-4); --icon: 16px; }
 .banner { align-items: center; }
 
-.md { --title-size: var(--halo-font-size-md); --title-height: var(--halo-line-height-md); --desc-size: var(--halo-font-size-md); --desc-height: var(--halo-line-height-md); }
-.sm { --title-size: var(--halo-font-size-sm); --title-height: var(--halo-line-height-sm); --desc-size: var(--halo-font-size-sm); --desc-height: var(--halo-line-height-sm); }
+.md { --title-size: var(--coachli-font-size-md); --title-height: var(--coachli-line-height-md); --desc-size: var(--coachli-font-size-md); --desc-height: var(--coachli-line-height-md); }
+.sm { --title-size: var(--coachli-font-size-sm); --title-height: var(--coachli-line-height-sm); --desc-size: var(--coachli-font-size-sm); --desc-height: var(--coachli-line-height-sm); }
 
 /* ---------- Colour ---------- */
 
-.information { --tone: var(--halo-state-information-primary); --tone-bg: var(--halo-state-information-invert); --tone-line: var(--halo-state-information-secondary); --tone-text: var(--halo-state-information-contrast); }
-.success { --tone: var(--halo-state-success-primary); --tone-bg: var(--halo-state-success-invert); --tone-line: var(--halo-state-success-secondary); --tone-text: var(--halo-state-success-contrast); }
-.warning { --tone: var(--halo-state-warning-primary); --tone-bg: var(--halo-state-warning-invert); --tone-line: var(--halo-state-warning-secondary); --tone-text: var(--halo-state-warning-contrast); }
-.error { --tone: var(--halo-state-error-primary); --tone-bg: var(--halo-state-error-invert); --tone-line: var(--halo-state-error-secondary); --tone-text: var(--halo-state-error-contrast); }
+.information { --tone: var(--coachli-state-information-primary); --tone-bg: var(--coachli-state-information-invert); --tone-line: var(--coachli-state-information-secondary); --tone-text: var(--coachli-state-information-contrast); }
+.success { --tone: var(--coachli-state-success-primary); --tone-bg: var(--coachli-state-success-invert); --tone-line: var(--coachli-state-success-secondary); --tone-text: var(--coachli-state-success-contrast); }
+.warning { --tone: var(--coachli-state-warning-primary); --tone-bg: var(--coachli-state-warning-invert); --tone-line: var(--coachli-state-warning-secondary); --tone-text: var(--coachli-state-warning-contrast); }
+.error { --tone: var(--coachli-state-error-primary); --tone-bg: var(--coachli-state-error-invert); --tone-line: var(--coachli-state-error-secondary); --tone-text: var(--coachli-state-error-contrast); }
 
-.soft { --bg: var(--tone-bg); --line: var(--tone-line); --icon-color: var(--tone); --title-color: var(--halo-text-primary); --desc-color: var(--tone-text); }
-.outline { --bg: var(--halo-surface-primary); --line: var(--halo-border-secondary); --icon-color: var(--tone); --title-color: var(--halo-text-primary); --desc-color: var(--halo-text-secondary); }
+.soft { --bg: var(--tone-bg); --line: var(--tone-line); --icon-color: var(--tone); --title-color: var(--coachli-text-primary); --desc-color: var(--tone-text); }
+.outline { --bg: var(--coachli-surface-primary); --line: var(--coachli-border-secondary); --icon-color: var(--tone); --title-color: var(--coachli-text-primary); --desc-color: var(--coachli-text-secondary); }
 /* Filled colours are bright in both themes, so the text stays black. */
-.filled { --bg: var(--tone); --icon-color: var(--halo-color-black-900); --title-color: var(--halo-color-black-900); --desc-color: var(--halo-color-black-900); }
-.filled .close { --icon-color: var(--halo-color-black-900); }
+.filled { --bg: var(--tone); --icon-color: var(--coachli-color-black-900); --title-color: var(--coachli-color-black-900); --desc-color: var(--coachli-color-black-900); }
+.filled .close { --icon-color: var(--coachli-color-black-900); }
 
 /* ---------- Parts ---------- */
 
@@ -70,17 +70,17 @@
 
 .title {
   color: var(--title-color);
-  font-family: var(--halo-font-family-label);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--title-size);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   line-height: var(--title-height);
 }
 .description {
   color: var(--desc-color);
-  font-family: var(--halo-font-family-body);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--desc-size);
   line-height: var(--desc-height);
 }
 
-.actions { display: flex; flex-wrap: wrap; gap: var(--halo-spacing-4); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--coachli-spacing-4); }
 .close { flex-shrink: 0; }

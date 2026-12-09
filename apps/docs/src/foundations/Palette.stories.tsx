@@ -20,7 +20,7 @@ function Palette() {
                     height: 56,
                     borderRadius: 8,
                     background: `var(${t.cssVar})`,
-                    border: '1px solid var(--halo-border-secondary)',
+                    border: '1px solid var(--coachli-border-secondary)',
                   }}
                 />
                 <div style={{ fontSize: 13, fontWeight: 600, marginTop: 6 }}>{t.name.split('/').pop()}</div>

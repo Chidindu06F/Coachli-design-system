@@ -3,11 +3,11 @@
 /* ---------- Sizes ---------- */
 /* --s avatar, --b badge, --d dot, --w badge ring, --pos/--top badge offsets, --overlap in groups */
 
-.xs { --s: 24px; --b: 12px; --d: 6px; --w: 1px; --pos: 14px; --top: -2px; --icon: 14px; --fs: var(--halo-font-size-xs); --nfs: var(--halo-font-size-2xs); --np: 3px; --overlap: -6px; }
-.sm { --s: 32px; --b: 14px; --d: 8px; --w: 1.5px; --pos: 20px; --top: -2px; --icon: 18px; --fs: var(--halo-font-size-sm); --nfs: var(--halo-font-size-2xs); --np: 3px; --overlap: -8px; }
-.md { --s: 40px; --b: 16px; --d: 10px; --w: 2px; --pos: 26px; --top: -2px; --icon: 20px; --fs: var(--halo-font-size-md); --nfs: var(--halo-font-size-xs); --np: 3px; --overlap: -10px; }
-.lg { --s: 48px; --b: 20px; --d: 12px; --w: 2px; --pos: 31px; --top: -3px; --icon: 24px; --fs: var(--halo-font-size-lg); --nfs: var(--halo-font-size-sm); --np: 4px; --overlap: -12px; }
-.xl { --s: 64px; --b: 24px; --d: 14px; --w: 2px; --pos: 43px; --top: -3px; --icon: 32px; --fs: var(--halo-font-size-3xl); --nfs: var(--halo-font-size-md); --np: 5px; --overlap: -16px; }
+.xs { --s: 24px; --b: 12px; --d: 6px; --w: 1px; --pos: 14px; --top: -2px; --icon: 14px; --fs: var(--coachli-font-size-xs); --nfs: var(--coachli-font-size-2xs); --np: 3px; --overlap: -6px; }
+.sm { --s: 32px; --b: 14px; --d: 8px; --w: 1.5px; --pos: 20px; --top: -2px; --icon: 18px; --fs: var(--coachli-font-size-sm); --nfs: var(--coachli-font-size-2xs); --np: 3px; --overlap: -8px; }
+.md { --s: 40px; --b: 16px; --d: 10px; --w: 2px; --pos: 26px; --top: -2px; --icon: 20px; --fs: var(--coachli-font-size-md); --nfs: var(--coachli-font-size-xs); --np: 3px; --overlap: -10px; }
+.lg { --s: 48px; --b: 20px; --d: 12px; --w: 2px; --pos: 31px; --top: -3px; --icon: 24px; --fs: var(--coachli-font-size-lg); --nfs: var(--coachli-font-size-sm); --np: 4px; --overlap: -12px; }
+.xl { --s: 64px; --b: 24px; --d: 14px; --w: 2px; --pos: 43px; --top: -3px; --icon: 32px; --fs: var(--coachli-font-size-3xl); --nfs: var(--coachli-font-size-md); --np: 5px; --overlap: -16px; }
 
 /* ---------- Avatar ---------- */
 
@@ -32,15 +32,15 @@
   color: var(--fg);
 }
 
-.neutral { --bg: var(--halo-surface-secondary); --fg: var(--halo-text-contrast); }
-.purple { --bg: var(--halo-tag-purple-surface); --fg: var(--halo-tag-purple-text); }
-.blue { --bg: var(--halo-state-information-secondary); --fg: var(--halo-state-information-contrast); }
-.green { --bg: var(--halo-state-success-secondary); --fg: var(--halo-state-success-contrast); }
-.orange { --bg: var(--halo-state-warning-secondary); --fg: var(--halo-state-warning-contrast); }
-.pink { --bg: var(--halo-tag-pink-surface); --fg: var(--halo-tag-pink-text); }
-.yellow { --bg: var(--halo-tag-yellow-surface); --fg: var(--halo-tag-yellow-text); }
-.red { --bg: var(--halo-tag-red-surface); --fg: var(--halo-tag-red-text); }
-.teal { --bg: var(--halo-surface-brand-secondary); --fg: var(--halo-text-brand); }
+.neutral { --bg: var(--coachli-surface-secondary); --fg: var(--coachli-text-contrast); }
+.purple { --bg: var(--coachli-tag-purple-surface); --fg: var(--coachli-tag-purple-text); }
+.blue { --bg: var(--coachli-state-information-secondary); --fg: var(--coachli-state-information-contrast); }
+.green { --bg: var(--coachli-state-success-secondary); --fg: var(--coachli-state-success-contrast); }
+.orange { --bg: var(--coachli-state-warning-secondary); --fg: var(--coachli-state-warning-contrast); }
+.pink { --bg: var(--coachli-tag-pink-surface); --fg: var(--coachli-tag-pink-text); }
+.yellow { --bg: var(--coachli-tag-yellow-surface); --fg: var(--coachli-tag-yellow-text); }
+.red { --bg: var(--coachli-tag-red-surface); --fg: var(--coachli-tag-red-text); }
+.teal { --bg: var(--coachli-surface-brand-secondary); --fg: var(--coachli-text-brand); }
 
 .image {
   display: block;
@@ -50,9 +50,9 @@
 }
 
 .initials {
-  font-family: var(--halo-font-family-body);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--fs);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   line-height: 1;
   user-select: none;
 }
@@ -88,9 +88,9 @@
   right: calc(var(--s) - var(--pos) - var(--b));
   bottom: calc(var(--s) - var(--pos) - var(--b));
   display: flex;
-  padding: var(--halo-spacing-1);
-  border-radius: var(--halo-radius-10);
-  background: var(--halo-surface-primary);
+  padding: var(--coachli-spacing-1);
+  border-radius: var(--coachli-radius-10);
+  background: var(--coachli-surface-primary);
 }
 
 /* ---------- Avatar status ---------- */
@@ -103,7 +103,7 @@
   justify-content: center;
   width: var(--b);
   height: var(--b);
-  --ring: 0 0 0 var(--w) var(--halo-surface-primary);
+  --ring: 0 0 0 var(--w) var(--coachli-surface-primary);
 }
 
 .dot {
@@ -114,10 +114,10 @@
   box-shadow: var(--ring);
 }
 
-.status-online { --dot: var(--halo-state-success-primary); }
-.status-offline { --dot: var(--halo-surface-contrast); }
-.status-busy { --dot: var(--halo-state-error-primary); }
-.status-away { --dot: var(--halo-state-warning-primary); }
+.status-online { --dot: var(--coachli-state-success-primary); }
+.status-offline { --dot: var(--coachli-surface-contrast); }
+.status-busy { --dot: var(--coachli-state-error-primary); }
+.status-away { --dot: var(--coachli-state-warning-primary); }
 
 /* Verified: a seal with a seal-shaped white ring behind it */
 .sealRing {
@@ -126,7 +126,7 @@
   left: calc(-1 * var(--w));
   width: calc(var(--b) + 2 * var(--w));
   height: calc(var(--b) + 2 * var(--w));
-  fill: var(--halo-surface-primary);
+  fill: var(--coachli-surface-primary);
 }
 
 .seal {
@@ -134,11 +134,11 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  fill: var(--halo-state-information-primary);
+  fill: var(--coachli-state-information-primary);
 }
 
 /* The tick, plus and cross are cut out of the icon, so a circle behind them sets their colour. */
-.cutout { fill: var(--cut, var(--halo-icon-on-color)); }
+.cutout { fill: var(--cut, var(--coachli-icon-on-color)); }
 
 .status-add,
 .status-remove,
@@ -154,22 +154,22 @@
   fill: var(--badge);
 }
 
-.status-add { --badge: var(--halo-surface-brand-contrast); }
-.status-remove { --badge: var(--halo-surface-invert); --cut: var(--halo-icon-invert); }
+.status-add { --badge: var(--coachli-surface-brand-contrast); }
+.status-remove { --badge: var(--coachli-surface-invert); --cut: var(--coachli-icon-invert); }
 
 .status-icon,
-.status-logo { background: var(--halo-surface-primary); }
+.status-logo { background: var(--coachli-surface-primary); }
 
 /* Icon badge: plain by default; brand fills it like a small primary button. Figma: Type=Icon, Brand. */
-.status-icon { --icon-colour: var(--halo-icon-primary); }
-.status-icon.brand { background: var(--halo-surface-brand-contrast); --icon-colour: var(--halo-icon-on-brand); }
+.status-icon { --icon-colour: var(--coachli-icon-primary); }
+.status-icon.brand { background: var(--coachli-surface-brand-contrast); --icon-colour: var(--coachli-icon-on-brand); }
 
 /* Any icon passed to an icon badge, such as a pencil. Uses currentColor. */
 .iconSlot {
   display: flex;
   width: 64%;
   height: 64%;
-  color: var(--icon-colour, var(--halo-icon-primary));
+  color: var(--icon-colour, var(--coachli-icon-primary));
 }
 
 .iconSlot > * {
@@ -180,7 +180,7 @@
 .pinIcon {
   width: 64%;
   height: 64%;
-  fill: var(--icon-colour, var(--halo-icon-primary));
+  fill: var(--icon-colour, var(--coachli-icon-primary));
 }
 
 .logo {
@@ -200,12 +200,12 @@
   min-width: var(--b);
   padding: 0 var(--np);
   border-radius: 999px;
-  background: var(--halo-state-error-primary);
+  background: var(--coachli-state-error-primary);
   box-shadow: var(--ring);
-  color: var(--halo-text-on-negative);
-  font-family: var(--halo-font-family-body);
+  color: var(--coachli-text-on-negative);
+  font-family: var(--coachli-font-family-body);
   font-size: var(--nfs);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   line-height: var(--b);
   white-space: nowrap;
 }
@@ -220,4 +220,4 @@
 .member + .member { margin-left: var(--overlap); }
 
 /* A ring in the page colour separates overlapping avatars */
-.member > .circle { box-shadow: 0 0 0 2px var(--halo-surface-primary); }
+.member > .circle { box-shadow: 0 0 0 2px var(--coachli-surface-primary); }

@@ -10,12 +10,12 @@
   height: var(--h);
   min-width: var(--h); /* a single digit is a circle */
   padding: 0 var(--pad);
-  border-radius: var(--halo-radius-10);
+  border-radius: var(--coachli-radius-10);
   background: var(--bg);
   color: var(--fg);
-  font-family: var(--halo-font-family-label);
+  font-family: var(--coachli-font-family-label);
   font-size: var(--fs);
-  font-weight: var(--halo-font-weight-semibold);
+  font-weight: var(--coachli-font-weight-semibold);
   line-height: 1;
   white-space: nowrap;
   vertical-align: middle;
@@ -31,20 +31,20 @@
 
 /* ---------- Sizes ---------- */
 
-.xs { --h: 16px; --pad: var(--halo-spacing-2); --gap: var(--halo-spacing-1); --fs: var(--halo-font-size-xs); --icon: 10px; --dot: 4px; }
-.sm { --h: 20px; --pad: var(--halo-spacing-3); --gap: var(--halo-spacing-2); --fs: var(--halo-font-size-sm); --icon: 12px; --dot: 6px; }
-.md { --h: 24px; --pad: var(--halo-spacing-4); --gap: var(--halo-spacing-2); --fs: var(--halo-font-size-sm); --icon: 14px; --dot: 6px; }
-.lg { --h: 28px; --pad: var(--halo-spacing-5); --gap: var(--halo-spacing-3); --fs: var(--halo-font-size-md); --icon: 16px; --dot: 8px; }
+.xs { --h: 16px; --pad: var(--coachli-spacing-2); --gap: var(--coachli-spacing-1); --fs: var(--coachli-font-size-xs); --icon: 10px; --dot: 4px; }
+.sm { --h: 20px; --pad: var(--coachli-spacing-3); --gap: var(--coachli-spacing-2); --fs: var(--coachli-font-size-sm); --icon: 12px; --dot: 6px; }
+.md { --h: 24px; --pad: var(--coachli-spacing-4); --gap: var(--coachli-spacing-2); --fs: var(--coachli-font-size-sm); --icon: 14px; --dot: 6px; }
+.lg { --h: 28px; --pad: var(--coachli-spacing-5); --gap: var(--coachli-spacing-3); --fs: var(--coachli-font-size-md); --icon: 16px; --dot: 8px; }
 
 /* ---------- Colours ---------- */
 /* --soft-bg and --soft-fg tint the badge, --strong is the solid fill, outline border and dot */
 
-.neutral { --soft-bg: var(--halo-surface-secondary); --soft-fg: var(--halo-text-contrast); --strong: var(--halo-text-contrast); --line: var(--halo-border-secondary); --solid-bg: var(--halo-surface-invert); --solid-fg: var(--halo-text-invert); }
-.brand { --soft-bg: var(--halo-surface-brand-secondary); --soft-fg: var(--halo-text-brand); --strong: var(--halo-surface-brand-contrast); --line: var(--halo-border-contrast); --solid-bg: var(--halo-surface-brand-contrast); --solid-fg: var(--halo-text-on-brand); }
-.information { --soft-bg: var(--halo-state-information-secondary); --soft-fg: var(--halo-state-information-contrast); --strong: var(--halo-state-information-primary); }
-.success { --soft-bg: var(--halo-state-success-secondary); --soft-fg: var(--halo-state-success-contrast); --strong: var(--halo-state-success-primary); }
-.warning { --soft-bg: var(--halo-state-warning-secondary); --soft-fg: var(--halo-state-warning-contrast); --strong: var(--halo-state-warning-primary); }
-.error { --soft-bg: var(--halo-state-error-secondary); --soft-fg: var(--halo-state-error-contrast); --strong: var(--halo-state-error-primary); }
+.neutral { --soft-bg: var(--coachli-surface-secondary); --soft-fg: var(--coachli-text-contrast); --strong: var(--coachli-text-contrast); --line: var(--coachli-border-secondary); --solid-bg: var(--coachli-surface-invert); --solid-fg: var(--coachli-text-invert); }
+.brand { --soft-bg: var(--coachli-surface-brand-secondary); --soft-fg: var(--coachli-text-brand); --strong: var(--coachli-surface-brand-contrast); --line: var(--coachli-border-contrast); --solid-bg: var(--coachli-surface-brand-contrast); --solid-fg: var(--coachli-text-on-brand); }
+.information { --soft-bg: var(--coachli-state-information-secondary); --soft-fg: var(--coachli-state-information-contrast); --strong: var(--coachli-state-information-primary); }
+.success { --soft-bg: var(--coachli-state-success-secondary); --soft-fg: var(--coachli-state-success-contrast); --strong: var(--coachli-state-success-primary); }
+.warning { --soft-bg: var(--coachli-state-warning-secondary); --soft-fg: var(--coachli-state-warning-contrast); --strong: var(--coachli-state-warning-primary); }
+.error { --soft-bg: var(--coachli-state-error-secondary); --soft-fg: var(--coachli-state-error-contrast); --strong: var(--coachli-state-error-primary); }
 
 /* ---------- Styles ---------- */
 
@@ -52,7 +52,7 @@
 
 .solid {
   --bg: var(--solid-bg, var(--strong));
-  --fg: var(--solid-fg, var(--halo-text-on-status));
+  --fg: var(--solid-fg, var(--coachli-text-on-status));
   --dot-colour: var(--fg);
 }
 

@@ -52,14 +52,14 @@ import { Button } from '@chidindu06f/coachli-react';
 
 Switch themes with `data-theme` on `<html>`: `light` (default), `dark`, or `system` (follows the device).
 
-Every token is a CSS variable. They keep Halo's `--halo-` prefix so improvements from Halo can still be brought in:
+Every token is a CSS variable with the `--coachli-` prefix:
 
 ```css
 .panel {
-  background: var(--halo-surface-primary);
-  color: var(--halo-text-primary);
-  padding: var(--halo-spacing-md);
-  border-radius: var(--halo-radius-md);
+  background: var(--coachli-surface-primary);
+  color: var(--coachli-text-primary);
+  padding: var(--coachli-spacing-md);
+  border-radius: var(--coachli-radius-md);
 }
 ```
 
@@ -101,15 +101,6 @@ pnpm tokens:merge  # apply packages/tokens/coachli/export.json, then rebuild the
 ```
 
 How to keep Figma and code in sync, and how to release, is in [MAINTAINING.md](MAINTAINING.md).
-
-### Relationship to Halo
-
-This repository is a copy of Halo. The original Halo code and Figma file are never changed from here: pushing to the `halo` remotes is disabled. To bring in later Halo improvements:
-
-```bash
-git fetch halo
-git merge halo/main   # then resolve conflicts, rebuild and check Storybook
-```
 
 ## License
 

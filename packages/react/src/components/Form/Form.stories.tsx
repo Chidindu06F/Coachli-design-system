@@ -35,7 +35,7 @@ const roles = [
 
 const Result = ({ values }: { values: FormValues | null }) =>
   values ? (
-    <pre style={{ margin: 0, padding: 16, borderRadius: 12, background: 'var(--halo-surface-secondary)', font: '13px/20px var(--halo-font-family-mono, monospace)' }}>{JSON.stringify(values, null, 2)}</pre>
+    <pre style={{ margin: 0, padding: 16, borderRadius: 12, background: 'var(--coachli-surface-secondary)', font: '13px/20px var(--coachli-font-family-mono, monospace)' }}>{JSON.stringify(values, null, 2)}</pre>
   ) : null;
 
 /** Sections, a row of two fields, required fields and one custom rule. Submit it empty to see the errors. */

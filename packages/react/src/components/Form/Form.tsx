@@ -156,7 +156,7 @@ export interface FormSectionProps extends Omit<HTMLAttributes<HTMLElement>, 'tit
 /** A titled group of fields, like Personal details. */
 export function FormSection({ title, description, className, children, ...rest }: FormSectionProps) {
   return (
-    <section data-halo="form-section" className={[styles.section, className].filter(Boolean).join(' ')} {...rest}>
+    <section data-coachli="form-section" className={[styles.section, className].filter(Boolean).join(' ')} {...rest}>
       {(title || description) && (
         <div className={styles.sectionHead}>
           {title && <h3 className={styles.sectionTitle}>{title}</h3>}
@@ -175,7 +175,7 @@ export interface FormRowProps extends HTMLAttributes<HTMLDivElement> {
 
 /** Puts fields side by side, like first and last name. */
 export function FormRow({ columns = 2, className, style, ...rest }: FormRowProps) {
-  return <div data-halo="form-row" className={[styles.row, className].filter(Boolean).join(' ')} style={{ ['--columns' as string]: columns, ...style }} {...rest} />;
+  return <div data-coachli="form-row" className={[styles.row, className].filter(Boolean).join(' ')} style={{ ['--columns' as string]: columns, ...style }} {...rest} />;
 }
 
 export interface FormActionsProps extends HTMLAttributes<HTMLDivElement> {
@@ -187,5 +187,5 @@ export interface FormActionsProps extends HTMLAttributes<HTMLDivElement> {
 
 /** The buttons at the end of a form, like Cancel and Save. */
 export function FormActions({ align = 'end', divider = false, className, ...rest }: FormActionsProps) {
-  return <div data-halo="form-actions" className={[styles.actions, styles[align], divider && styles.divider, className].filter(Boolean).join(' ')} {...rest} />;
+  return <div data-coachli="form-actions" className={[styles.actions, styles[align], divider && styles.divider, className].filter(Boolean).join(' ')} {...rest} />;
 }

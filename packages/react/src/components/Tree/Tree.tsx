@@ -192,7 +192,7 @@ export const Tree = forwardRef<HTMLUListElement, TreeProps>(function Tree(
           }}
         >
           <div
-            {...part('row', [styles.row, isSelected && styles.selected, node.disabled && styles.disabled], { paddingInlineStart: `calc(${level - 1} * var(--indent) + var(--halo-spacing-3))` })}
+            {...part('row', [styles.row, isSelected && styles.selected, node.disabled && styles.disabled], { paddingInlineStart: `calc(${level - 1} * var(--indent) + var(--coachli-spacing-3))` })}
             onClick={() => {
               setFocus(node.id);
               activate(node);

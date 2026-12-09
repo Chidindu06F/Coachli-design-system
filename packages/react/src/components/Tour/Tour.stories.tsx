@@ -22,7 +22,7 @@ const steps: TourStep[] = [
 function Screen({ onStart }: { onStart: () => void }) {
   return (
     <div style={{ display: 'grid', gap: 24, maxWidth: 880 }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: 12, border: '1px solid var(--halo-border-secondary)', borderRadius: 16 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 12, padding: 12, border: '1px solid var(--coachli-border-secondary)', borderRadius: 16 }}>
         <div id="tour-search" style={{ flex: 1, maxWidth: 360 }}>
           <Input iconLeft={<MagnifyingGlass />} placeholder="Search" aria-label="Search" />
         </div>

@@ -2,9 +2,9 @@
 
 .confetti {
   /* The six confetti colours from Figma: aubergine, logo green, aqua, soft purple, yellow, pink */
-  --confetti-1: var(--halo-color-aubergine-300);
+  --confetti-1: var(--coachli-color-aubergine-300);
   --confetti-2: #BDF8AF;
-  --confetti-3: var(--halo-color-teal-250);
+  --confetti-3: var(--coachli-color-teal-250);
   --confetti-4: #CBC1E1;
   --confetti-5: #FFC74D;
   --confetti-6: #E55973;

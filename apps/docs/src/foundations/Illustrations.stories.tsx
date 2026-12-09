@@ -11,7 +11,7 @@ function Illustrations() {
       lead={
         <>
           Forty spot illustrations for empty states. Use one with <Code>{'<Illustration name="no-results" />'}</Code>, usually in the
-          media slot of Empty state. Recolour them with the <Code>--halo-illustration-*</Code> variables.
+          media slot of Empty state. Recolour them with the <Code>--coachli-illustration-*</Code> variables.
         </>
       }
     >

@@ -27,7 +27,7 @@ If that path doesn't exist (the skill was copied by hand), read the same files o
 1. **Use the components.** In code, import from `@chidindu06f/coachli-react`. In Figma, use instances from COACHLI DESIGN SYSTEM. Never hand-build a button, input, select, modal, drawer, menu, table, tab bar, badge, toast, tooltip, avatar, progress bar or spinner, and never add another UI library (MUI, Chakra, shadcn, Radix, Headless UI, Ant).
 2. **Pick the best component, not one that merely works.** Use the table in `choosing-components.md`. A Select, Radio group, Segmented control and Chips can all pick one option, but each fits a different job.
 3. **Don't detach or restyle.** Use properties and slots (Modal body, Drawer content, Card content, Table cell) in Figma; `classNames`/`styles` props in code. Never override a component's look.
-4. **Tokens only.** In CSS, `var(--halo-…)` only: no hex, rgb or hsl, no pixel font sizes, no made-up spacing. In Figma, variables and text styles only.
+4. **Tokens only.** In CSS, `var(--coachli-…)` only: no hex, rgb or hsl, no pixel font sizes, no made-up spacing. In Figma, variables and text styles only.
 5. **Light, dark and mobile.** Every screen works with `data-theme="dark"` and at 390px wide.
 6. **Never invent a component.** If nothing fits, compose from existing ones and follow `coachli-gaps`. Only the designer adds components, in Figma first.
 
@@ -57,11 +57,11 @@ Only for layout (grids, page padding, gaps between components):
 .section {
   display: flex;
   flex-direction: column;
-  gap: var(--halo-spacing-6);
-  padding: var(--halo-spacing-8);
-  background: var(--halo-surface-primary);
-  border: 1px solid var(--halo-border-secondary);
-  border-radius: var(--halo-radius-md);
+  gap: var(--coachli-spacing-6);
+  padding: var(--coachli-spacing-8);
+  background: var(--coachli-surface-primary);
+  border: 1px solid var(--coachli-border-secondary);
+  border-radius: var(--coachli-radius-md);
 }
 ```
 
@@ -76,7 +76,7 @@ Text uses the `Text` component. Icons are Phosphor, Regular weight.
 - Tabs holding a list show a count badge.
 - Badges are never the brand colour.
 - Missing images use `ImagePlaceholder`; missing profile photos use `Avatar` initials.
-- Form fields 20px apart (`--halo-spacing-8`).
+- Form fields 20px apart (`--coachli-spacing-8`).
 - Page titles and greetings are `<Heading>` (24); section titles `<Heading size="sm">` (18). Body text is `<Text>`. Never style a raw `<h1>` yourself.
 - Choices shown as pills (interests, topics, days) are `<Chip>` inside `<ChipGroup>`, never Buttons, Badges or Tags.
 - Cover image uploads are `<ImageUpload kind="cover">`, with an Unsplash Button in `extraActions` where the design shows one.

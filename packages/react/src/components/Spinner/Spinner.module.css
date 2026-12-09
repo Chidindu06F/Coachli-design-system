@@ -1,14 +1,14 @@
 /* Values mirror the Spinner and Loading indicator sets in Figma (Spinner page). */
 
 .spinner {
-  --arc: var(--halo-surface-brand-contrast);
-  --track: var(--halo-surface-secondary);
+  --arc: var(--coachli-surface-brand-contrast);
+  --track: var(--coachli-surface-secondary);
   --track-opacity: 1;
   display: inline-flex;
   flex-shrink: 0;
 }
-.neutral { --arc: var(--halo-icon-primary); }
-.onBrand { --arc: var(--halo-icon-on-brand); --track: var(--halo-icon-on-brand); --track-opacity: 0.3; }
+.neutral { --arc: var(--coachli-icon-primary); }
+.onBrand { --arc: var(--coachli-icon-on-brand); --track: var(--coachli-icon-on-brand); --track-opacity: 0.3; }
 
 .spinner svg { animation: spin 1s linear infinite; }
 .track { stroke: var(--track); opacity: var(--track-opacity); }
@@ -24,10 +24,10 @@
 .indicator {
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-4);
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-sm);
-  line-height: var(--halo-line-height-sm);
+  gap: var(--coachli-spacing-4);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-sm);
+  line-height: var(--coachli-line-height-sm);
 }
-.stacked { flex-direction: column; gap: var(--halo-spacing-6); }
+.stacked { flex-direction: column; gap: var(--coachli-spacing-6); }

@@ -23,10 +23,10 @@ type Story = StoryObj<typeof meta>;
 
 export const Playground: Story = {
   render: (args) => (
-    <div style={{ height: 320, padding: 24, fontFamily: 'var(--halo-font-family-body)', color: 'var(--halo-text-primary)' }}>
+    <div style={{ height: 320, padding: 24, fontFamily: 'var(--coachli-font-family-body)', color: 'var(--coachli-text-primary)' }}>
       Page content behind the overlay.
       <Overlay {...args}>
-        <div style={{ padding: 24, borderRadius: 16, background: 'var(--halo-surface-primary)' }}>Content on top</div>
+        <div style={{ padding: 24, borderRadius: 16, background: 'var(--coachli-surface-primary)' }}>Content on top</div>
       </Overlay>
     </div>
   ),

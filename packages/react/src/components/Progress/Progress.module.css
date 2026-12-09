@@ -1,17 +1,17 @@
 /* Values mirror the Progress bar, Progress circle and Progress field sets in Figma (Progress page). */
 
 .track {
-  --fill: var(--halo-surface-brand-contrast);
+  --fill: var(--coachli-surface-brand-contrast);
   position: relative;
   width: 100%;
   overflow: hidden;
-  border-radius: var(--halo-radius-10);
-  background: var(--halo-surface-secondary);
+  border-radius: var(--coachli-radius-10);
+  background: var(--coachli-surface-secondary);
 }
 .sm { height: 4px; }
 .md { height: 8px; }
-.success { --fill: var(--halo-surface-positive); }
-.error { --fill: var(--halo-surface-negative); }
+.success { --fill: var(--coachli-surface-positive); }
+.error { --fill: var(--coachli-surface-negative); }
 
 .fill {
   display: block;
@@ -37,7 +37,7 @@
 .field {
   display: flex;
   flex-direction: column;
-  gap: var(--halo-spacing-3);
+  gap: var(--coachli-spacing-3);
   width: 100%;
 }
 
@@ -45,36 +45,36 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--halo-spacing-4);
+  gap: var(--coachli-spacing-4);
 }
 
 .label {
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
-  font-size: var(--halo-font-size-sm);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-sm);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
+  font-size: var(--coachli-font-size-sm);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-sm);
 }
 
 .value {
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-sm);
-  line-height: var(--halo-line-height-sm);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-sm);
+  line-height: var(--coachli-line-height-sm);
   font-variant-numeric: tabular-nums;
 }
 
 .hint {
   display: flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
-  color: var(--halo-text-secondary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-xs);
-  line-height: var(--halo-line-height-xs);
+  gap: var(--coachli-spacing-2);
+  color: var(--coachli-text-secondary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-xs);
+  line-height: var(--coachli-line-height-xs);
 }
-.hintError { color: var(--halo-state-error-primary); }
-.hintIcon { width: 16px; height: 16px; flex-shrink: 0; color: var(--halo-icon-negative); }
+.hintError { color: var(--coachli-state-error-primary); }
+.hintIcon { width: 16px; height: 16px; flex-shrink: 0; color: var(--coachli-icon-negative); }
 
 /* ---------- Circle ---------- */
 
@@ -86,9 +86,9 @@
   flex-shrink: 0;
 }
 .circle svg { position: absolute; inset: 0; }
-.ring { stroke: var(--halo-surface-secondary); }
+.ring { stroke: var(--coachli-surface-secondary); }
 .arc {
-  stroke: var(--halo-surface-brand-contrast);
+  stroke: var(--coachli-surface-brand-contrast);
   transform: rotate(-90deg);
   transform-origin: center;
   transition: stroke-dasharray 240ms ease;
@@ -96,12 +96,12 @@
 
 .circleValue {
   position: relative;
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-label);
-  font-weight: var(--halo-font-weight-semibold);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-label);
+  font-weight: var(--coachli-font-weight-semibold);
 }
-.circle-md .circleValue { font-size: var(--halo-font-size-2xs); line-height: var(--halo-line-height-2xs); }
-.circle-lg .circleValue { font-size: var(--halo-font-size-sm); line-height: var(--halo-line-height-sm); }
+.circle-md .circleValue { font-size: var(--coachli-font-size-2xs); line-height: var(--coachli-line-height-2xs); }
+.circle-lg .circleValue { font-size: var(--coachli-font-size-sm); line-height: var(--coachli-line-height-sm); }
 
 @media (prefers-reduced-motion: reduce) {
   .fill, .arc { transition: none; }

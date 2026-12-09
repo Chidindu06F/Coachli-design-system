@@ -14,10 +14,10 @@ const card: CSSProperties = {
   gap: 12,
   padding: 20,
   borderRadius: 16,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
-  font: '500 15px/22px var(--halo-font-family-body)',
-  color: 'var(--halo-text-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
+  font: '500 15px/22px var(--coachli-font-family-body)',
+  color: 'var(--coachli-text-primary)',
 };
 
 const meta = {

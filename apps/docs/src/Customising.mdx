@@ -10,7 +10,7 @@ The tokens set how the whole system looks. Sometimes you only need one component
 1. **Tokens** for the whole app (see Foundations).
 2. **`className` and `style`** for the outer element of one component.
 3. **`classNames` and `styles`** for the parts inside it, like a modal's header or a table's cells.
-4. **`data-halo` and `data-part`** attributes, for styling parts from your own CSS files.
+4. **`data-coachli` and `data-part`** attributes, for styling parts from your own CSS files.
 
 Your styles always win over the component's: classes are added after its own, and inline styles are merged on top.
 
@@ -33,7 +33,7 @@ The same alert and field, as they ship and with a few parts changed.
     <InputField
       label="Work email"
       placeholder="you@company.com"
-      fieldStyles={{ label: { color: 'var(--halo-text-brand)' } }}
+      fieldStyles={{ label: { color: 'var(--coachli-text-brand)' } }}
       styles={{ root: { borderRadius: 4 } }}
     />
   </div>
@@ -84,21 +84,21 @@ Components that come with a label and hint, like `InputField`, `SelectField` and
 
 ## From your own CSS
 
-Every component's outer element has `data-halo` with its name, and every part has `data-part`. Use them instead of the internal class names, which change between builds.
+Every component's outer element has `data-coachli` with its name, and every part has `data-part`. Use them instead of the internal class names, which change between builds.
 
 ```css
 /* Every modal header in the app */
-[data-halo='modal'] [data-part='header'] {
-  border-bottom: 1px solid var(--halo-border-secondary);
+[data-coachli='modal'] [data-part='header'] {
+  border-bottom: 1px solid var(--coachli-border-secondary);
 }
 
 /* Only inside the settings page */
-.settings [data-halo='tabs'] [data-part='tab'] {
+.settings [data-coachli='tabs'] [data-part='tab'] {
   padding-inline: 20px;
 }
 ```
 
-Names are kebab-case for the component (`date-range-picker`, `event-calendar`, `toast-region`) and camelCase for the part (`headerCell`, `dayHeader`). When a component sits inside another, the part name from the outer one wins, so the close button in a modal reads `data-part="close"` and still has `data-halo="compact-button"`.
+Names are kebab-case for the component (`date-range-picker`, `event-calendar`, `toast-region`) and camelCase for the part (`headerCell`, `dayHeader`). When a component sits inside another, the part name from the outer one wins, so the close button in a modal reads `data-part="close"` and still has `data-coachli="compact-button"`.
 
 ## In Figma
 

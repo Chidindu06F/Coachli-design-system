@@ -71,8 +71,8 @@ type TriggerProps = PickerBase & {
   range?: { start?: string; end?: string; startPlaceholder: string; endPlaceholder: string };
   onToggle: () => void;
   dialogId: string;
-  /** Component name for data-halo. */
-  halo: string;
+  /** Component name for data-coachli. */
+  component: string;
 };
 
 const Trigger = forwardRef<HTMLButtonElement, TriggerProps>(function Trigger(
@@ -87,14 +87,14 @@ const Trigger = forwardRef<HTMLButtonElement, TriggerProps>(function Trigger(
     className,
     onToggle,
     dialogId,
-    halo,
+    component,
     classNames,
     styles: partStyles,
     ...aria
   },
   ref,
 ) {
-  const part = parts<DatePickerPart>(halo, { classNames, styles: partStyles });
+  const part = parts<DatePickerPart>(component, { classNames, styles: partStyles });
   return (
     <button
       ref={ref}
@@ -156,7 +156,7 @@ export const DatePicker = forwardRef<HTMLButtonElement, DatePickerProps>(functio
   const show = format ?? ((d: Date) => formatDate(d, locale));
   return (
     <>
-      <Trigger ref={mergeRefs(ref, p.anchor)} open={p.open} text={date ? show(date) : undefined} placeholder={placeholder} dialogId={dialogId} onToggle={() => p.setOpen(!p.open)} halo="date-picker" classNames={classNames} styles={partStyles} {...rest} />
+      <Trigger ref={mergeRefs(ref, p.anchor)} open={p.open} text={date ? show(date) : undefined} placeholder={placeholder} dialogId={dialogId} onToggle={() => p.setOpen(!p.open)} component="date-picker" classNames={classNames} styles={partStyles} {...rest} />
       {name && <input type="hidden" name={name} value={date ? isoDate(date) : ''} />}
       {p.open && (
         <Portal>
@@ -220,7 +220,7 @@ export const DateRangePicker = forwardRef<HTMLButtonElement, DateRangePickerProp
           setDraft(range);
           p.setOpen(!p.open);
         }}
-        halo="date-range-picker"
+        component="date-range-picker"
         classNames={classNames}
         styles={partStyles}
         {...rest}

@@ -1,43 +1,43 @@
 /* Values mirror the Chip set in Figma (Chip page). */
 
-.group { display: flex; flex-wrap: wrap; gap: var(--halo-spacing-4); }
+.group { display: flex; flex-wrap: wrap; gap: var(--coachli-spacing-4); }
 
 .chip {
   box-sizing: border-box;
   display: inline-flex;
   align-items: center;
-  gap: var(--halo-spacing-2);
+  gap: var(--coachli-spacing-2);
   height: 32px;
-  padding: 0 var(--halo-spacing-6);
-  border: 1px solid var(--halo-border-secondary);
-  border-radius: var(--halo-radius-xl);
-  background: var(--halo-surface-primary);
-  color: var(--halo-text-primary);
-  font-family: var(--halo-font-family-body);
-  font-size: var(--halo-font-size-md);
-  font-weight: var(--halo-font-weight-semibold);
-  line-height: var(--halo-line-height-md);
+  padding: 0 var(--coachli-spacing-6);
+  border: 1px solid var(--coachli-border-secondary);
+  border-radius: var(--coachli-radius-xl);
+  background: var(--coachli-surface-primary);
+  color: var(--coachli-text-primary);
+  font-family: var(--coachli-font-family-body);
+  font-size: var(--coachli-font-size-md);
+  font-weight: var(--coachli-font-weight-semibold);
+  line-height: var(--coachli-line-height-md);
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 120ms ease, border-color 120ms ease;
 }
-.chip:hover:not(:disabled) { background: var(--halo-surface-minimal); border-color: var(--halo-border-strong); }
+.chip:hover:not(:disabled) { background: var(--coachli-surface-minimal); border-color: var(--coachli-border-strong); }
 .chip:focus-visible {
   outline: none;
-  box-shadow: 0 0 0 3px var(--halo-border-focus);
+  box-shadow: 0 0 0 3px var(--coachli-border-focus);
 }
 
 .selected {
-  border-color: var(--halo-state-information-primary);
-  background: var(--halo-tag-blue-surface);
-  color: var(--halo-tag-blue-text);
+  border-color: var(--coachli-state-information-primary);
+  background: var(--coachli-tag-blue-surface);
+  color: var(--coachli-tag-blue-text);
 }
-.selected:hover:not(:disabled) { background: var(--halo-state-information-secondary); border-color: var(--halo-state-information-primary); }
+.selected:hover:not(:disabled) { background: var(--coachli-state-information-secondary); border-color: var(--coachli-state-information-primary); }
 
 .chip:disabled {
-  border-color: var(--halo-border-secondary);
-  background: var(--halo-surface-minimal);
-  color: var(--halo-text-disabled);
+  border-color: var(--coachli-border-secondary);
+  background: var(--coachli-surface-minimal);
+  color: var(--coachli-text-disabled);
   cursor: not-allowed;
 }
 

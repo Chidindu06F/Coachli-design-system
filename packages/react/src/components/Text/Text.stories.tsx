@@ -16,8 +16,8 @@ const card: CSSProperties = {
   gap: 8,
   padding: 24,
   borderRadius: 20,
-  border: '1px solid var(--halo-border-secondary)',
-  background: 'var(--halo-surface-primary)',
+  border: '1px solid var(--coachli-border-secondary)',
+  background: 'var(--coachli-surface-primary)',
 };
 
 const meta = {
@@ -70,7 +70,7 @@ export const InUse: Story = {
   render: () => (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'flex-start' }}>
       <div style={card}>
-        <strong style={{ fontSize: 18, lineHeight: '26px', color: 'var(--halo-text-primary)' }}>Website redesign</strong>
+        <strong style={{ fontSize: 18, lineHeight: '26px', color: 'var(--coachli-text-primary)' }}>Website redesign</strong>
         <Text color="contrast">New homepage, pricing page and onboarding flow, ready for review by Friday.</Text>
         <Text size="sm" color="secondary">Updated 2 hours ago · 4 comments</Text>
       </div>

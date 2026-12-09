@@ -1,9 +1,9 @@
 /* Values mirror the Carousel set in Figma (Carousel page). */
 
 .carousel {
-  --gap: var(--halo-spacing-7);
+  --gap: var(--coachli-spacing-7);
   display: grid;
-  gap: var(--halo-spacing-6);
+  gap: var(--coachli-spacing-6);
   min-width: 0;
 }
 
@@ -18,14 +18,14 @@
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
-  border-radius: var(--halo-radius-6);
+  border-radius: var(--coachli-radius-6);
   outline: none;
 }
 .track::-webkit-scrollbar { display: none; }
 .track:focus-visible {
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
 
 .slide {
@@ -37,7 +37,7 @@
   display: grid;
   height: 100%;
   overflow: hidden;
-  border-radius: var(--halo-radius-6);
+  border-radius: var(--coachli-radius-6);
 }
 
 .arrow {
@@ -45,36 +45,36 @@
   top: 50%;
   transform: translateY(-50%);
 }
-.prev { left: var(--halo-spacing-6); }
-.next { right: var(--halo-spacing-6); }
+.prev { left: var(--coachli-spacing-6); }
+.next { right: var(--coachli-spacing-6); }
 .arrow:disabled { visibility: hidden; }
 
 .dots {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--halo-spacing-3);
+  gap: var(--coachli-spacing-3);
 }
 .dot {
   width: 8px;
   height: 8px;
   padding: 0;
   border: 0;
-  border-radius: var(--halo-radius-10);
-  background: var(--halo-surface-secondary);
+  border-radius: var(--coachli-radius-10);
+  background: var(--coachli-surface-secondary);
   cursor: pointer;
   transition: width 160ms ease, background-color 160ms ease;
 }
-.dot:hover { background: var(--halo-border-strong); }
+.dot:hover { background: var(--coachli-border-strong); }
 .dot[aria-current='true'] {
   width: 20px;
-  background: var(--halo-surface-brand-contrast);
+  background: var(--coachli-surface-brand-contrast);
 }
 .dot:focus-visible {
   outline: none;
   box-shadow:
-    0 0 0 2px var(--halo-surface-primary),
-    0 0 0 4px var(--halo-border-focus);
+    0 0 0 2px var(--coachli-surface-primary),
+    0 0 0 4px var(--coachli-border-focus);
 }
 
 @media (prefers-reduced-motion: reduce) {

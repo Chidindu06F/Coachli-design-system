@@ -407,12 +407,12 @@ const SLOTS: Record<string, string> = {
   K: 'accent-strong',
 };
 
-/** Slot letters to CSS variable names, like A to --halo-illustration-accent. */
+/** Slot letters to CSS variable names, like A to --coachli-illustration-accent. */
 export const illustrationSlots = SLOTS;
 
 /** The inner SVG for an illustration, with colours as CSS variables. */
 export function illustrationMarkup(name: IllustrationName) {
-  return ART[name].replace(/@([BSODHAK])/g, (_, s: string) => `var(--halo-illustration-${SLOTS[s]})`);
+  return ART[name].replace(/@([BSODHAK])/g, (_, s: string) => `var(--coachli-illustration-${SLOTS[s]})`);
 }
 
 /** The inner SVG with slot letters left in place, for tools that swap in their own colours. */

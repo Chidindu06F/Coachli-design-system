@@ -34,7 +34,7 @@ export const Styles: Story = {
 /** A vertical line between items in a row. */
 export const Vertical: Story = {
   render: () => (
-    <div style={{ display: 'flex', alignItems: 'center', gap: 12, height: 24, fontFamily: 'var(--halo-font-family-body)' }}>
+    <div style={{ display: 'flex', alignItems: 'center', gap: 12, height: 24, fontFamily: 'var(--coachli-font-family-body)' }}>
       Edit <Divider orientation="vertical" /> Share <Divider orientation="vertical" /> Delete
     </div>
   ),

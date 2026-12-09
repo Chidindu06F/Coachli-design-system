@@ -34,7 +34,7 @@ export interface PieChartProps extends Omit<HTMLAttributes<HTMLDivElement>, 'chi
   formatValue?: (n: number) => string;
 }
 
-const color = (s: PieSlice, i: number) => `var(--halo-chart-series-${s.color ?? ((i % 6) + 1)})`;
+const color = (s: PieSlice, i: number) => `var(--coachli-chart-series-${s.color ?? ((i % 6) + 1)})`;
 
 function arc(cx: number, cy: number, r: number, ir: number, a0: number, a1: number) {
   const large = a1 - a0 > Math.PI ? 1 : 0;

@@ -14,7 +14,7 @@ export interface ChartSeries {
 
 export type ChartDatum = Record<string, unknown>;
 
-export const seriesColor = (s: ChartSeries, i: number) => `var(--halo-chart-series-${s.color ?? ((i % 6) + 1)})`;
+export const seriesColor = (s: ChartSeries, i: number) => `var(--coachli-chart-series-${s.color ?? ((i % 6) + 1)})`;
 
 export const defaultFormat = (n: number) => new Intl.NumberFormat(undefined, { maximumFractionDigits: 1, notation: Math.abs(n) >= 10000 ? 'compact' : 'standard' }).format(n);
 

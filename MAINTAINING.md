@@ -5,7 +5,7 @@ How Figma and code are kept in step, and how to release. Figma is the source of 
 ## Ground rules
 
 - **Never change Halo from here.** The original Halo code and Halo Figma file are off limits; pushing to the `halo` remotes is disabled on purpose. If a fix belongs in Halo too, make it there separately.
-- **Tokens, not values.** Components use semantic tokens (`--halo-surface-primary`, `--halo-text-secondary`), never hex codes or primitive colours. This is what makes dark mode work.
+- **Tokens, not values.** Components use semantic tokens (`--coachli-surface-primary`, `--coachli-text-secondary`), never hex codes or primitive colours. This is what makes dark mode work.
 - **Text on a fill uses the matching "on" token:**
   - `text/on-brand`, `icon/on-brand`: only on brand fills (selected date, checkbox tick). White in light mode.
   - `button/primary-label`: the label, icons and spinner on Primary buttons (`button/primary` is teal).
@@ -13,7 +13,7 @@ How Figma and code are kept in step, and how to release. Figma is the source of 
   - `text/on-status`, `icon/on-status`: on solid status fills (information, success, warning, error badges).
   - `icon/on-contrast`: the Switch knob.
 - **Figma is the source of truth for tokens.** Don't hand-edit `packages/tokens/figma/*.json` or anything in `dist/`.
-- **Accessible by default.** WCAG AA contrast, keyboard use, a visible focus ring (`--halo-border-focus`), and no violations in Storybook's Accessibility panel.
+- **Accessible by default.** WCAG AA contrast, keyboard use, a visible focus ring (`--coachli-border-focus`), and no violations in Storybook's Accessibility panel.
 - **Both themes.** Check every change in light and dark mode with the Storybook toolbar.
 
 ## The routine for every change
@@ -40,7 +40,7 @@ Then export it from `packages/react/src/index.ts`.
 
 ## Figma Dev Mode and Code Connect
 
-The mappings in `packages/react/figma/*.figma.tsx` link each component to the **COACHLI DESIGN SYSTEM** Figma library (`fNq8x9qbF4yYA6ixgwdGVR`). Form, Resizable, Result, Statistic, Tree and the Table expanded row are Halo components the COACHLI library doesn't have yet, so `figma.config.json` excludes them. Add them back once they exist in the library, and point their URLs at its node ids.
+The mappings in `packages/react/figma/*.figma.tsx` link each component to the **COACHLI DESIGN SYSTEM** Figma library (`fNq8x9qbF4yYA6ixgwdGVR`). Form, Resizable, Result, Statistic, Tree and the Table expanded row are components the COACHLI library doesn't have yet, so `figma.config.json` excludes them. Add them back once they exist in the library, and point their URLs at its node ids.
 
 Publishing needs a Dev or Full seat on a Figma Organization or Enterprise plan. From `packages/react`:
 

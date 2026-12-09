@@ -3,17 +3,17 @@
 .skeleton {
   display: block;
   flex-shrink: 0;
-  background: var(--halo-surface-minimal);
+  background: var(--coachli-surface-minimal);
 }
-.text { border-radius: var(--halo-radius-2); }
-.circle { border-radius: var(--halo-radius-10); }
-.rectangle { border-radius: var(--halo-radius-4); }
+.text { border-radius: var(--coachli-radius-2); }
+.circle { border-radius: var(--coachli-radius-10); }
+.rectangle { border-radius: var(--coachli-radius-4); }
 
 .shimmer {
-  background-image: linear-gradient(90deg, transparent 0, var(--halo-surface-primary) 50%, transparent 100%);
+  background-image: linear-gradient(90deg, transparent 0, var(--coachli-surface-primary) 50%, transparent 100%);
   background-size: 200% 100%;
   background-repeat: no-repeat;
-  background-color: var(--halo-surface-minimal);
+  background-color: var(--coachli-surface-minimal);
   animation: shimmer 1.5s linear infinite;
 }
 
