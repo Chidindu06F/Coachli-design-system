@@ -4,6 +4,8 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+## 0.4.0
+
 ### Changes
 - **Design system only.** `DEVELOPERS.md` is removed (its Confetti notes moved to the README). The changelog, guidelines, skills and the Figma *Getting started* page now cover the components, tokens and how to use them; dashboard product decisions (create flows, offering rules, how the Coachli file is laid out) are gone. The *Designing screens* guideline is removed.
 - Figma: **Google app logos scale.** The redrawn Meet and Calendar shapes were pinned to the top left, so in a 36px card they stayed 24px-sized (Meet looked small, Calendar showed a cut-off "3"). Every layer in Logos/Google apps (Meet, Calendar, Drive, Gmail) now scales with the logo, so any size works with a plain resize (Drive no longer needs rescale).
