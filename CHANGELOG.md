@@ -4,6 +4,11 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+## 0.5.2
+
+### Changes
+- **Button press is calmer and matches the original design.** CompactButton no longer shrinks as a whole, which looked like shaking at 20–24px: the box stays still and only the icon dips to 84% and comes back. Button (including icon-only and ButtonGroup) and SocialButton shrink to 97% instead of 90–95% and return with a very small bounce. The press follows the pointer again (no script), and reduced motion turns it off.
+
 ## 0.5.1
 
 ### Fixes

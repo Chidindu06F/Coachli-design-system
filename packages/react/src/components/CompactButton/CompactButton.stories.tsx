@@ -60,7 +60,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'A small icon button for actions that sit beside other content: close, copy, edit, more. Use it where a full Button would be too heavy, like toolbars and table rows. It always needs an `aria-label`, since there is no visible text. For main actions or touch screens, use the Button (icon only) instead.\n\nWhen pressed, it shrinks very slightly and springs back with a subtle bounce, like the Button.',
+          'A small icon button for actions that sit beside other content: close, copy, edit, more. Use it where a full Button would be too heavy, like toolbars and table rows. It always needs an `aria-label`, since there is no visible text. For main actions or touch screens, use the Button (icon only) instead.\n\nWhen pressed, the button stays still and its icon dips and comes back. A box this small would only shimmer if it shrank.',
       },
     },
   },

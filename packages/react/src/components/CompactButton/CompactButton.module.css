@@ -21,18 +21,16 @@
   box-shadow: 0 0 0 1px var(--outline);
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
-  /* Same motion as Button. Small, so it shrinks a little more: 88% */
-  /* Release springs back: it grows a touch past full size, then settles */
   transition:
     background-color 120ms ease,
-    box-shadow 180ms ease,
-    scale 420ms cubic-bezier(0.34, 1.8, 0.64, 1);
+    box-shadow 180ms ease;
 }
 
 .icon {
   display: inline-flex;
   width: var(--icon-size);
   height: var(--icon-size);
+  transition: transform 140ms ease;
 }
 
 .icon > svg {
@@ -60,15 +58,10 @@
   background: var(--bg-hover);
 }
 
-/* Press: pointer presses are animated in JS (internal/press.ts) so even a quick tap shrinks and springs back.
-   This rule covers Space and Enter. `scale` (not `transform`) so a button positioned with a transform, like the
-   Carousel arrows, stays in place. Nothing moves on hover: hover only changes colour. */
-.button:active:focus-visible:not(:disabled) {
-  scale: 0.9;
-  transition:
-    background-color 120ms ease,
-    box-shadow 180ms ease,
-    scale 120ms cubic-bezier(0.3, 0, 0.5, 1);
+/* A button this small shrinks by less than a pixel, which reads as a shimmer. The box stays still and the icon dips. */
+.button:active:not(:disabled) .icon {
+  transform: scale(0.84);
+  transition-duration: 70ms;
 }
 
 .button:focus-visible {
@@ -102,10 +95,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .button,
-  .button:active:not(:disabled) {
-    scale: none;
-    transition: background-color 120ms ease, box-shadow 120ms ease;
+  .icon,
+  .button:active:not(:disabled) .icon {
+    transform: none;
+    transition: none;
   }
 }
 
