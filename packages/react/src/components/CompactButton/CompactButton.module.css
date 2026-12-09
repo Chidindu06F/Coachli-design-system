@@ -62,10 +62,7 @@
 
 /* Press: pointer presses are animated in JS (internal/press.ts) so even a quick tap shrinks and springs back.
    This rule covers Space and Enter. `scale` (not `transform`) so a button positioned with a transform, like the
-   Carousel arrows, stays in place. Hover prepares a layer so the icon scales smoothly. */
-.button:hover:not(:disabled) {
-  will-change: scale;
-}
+   Carousel arrows, stays in place. Nothing moves on hover: hover only changes colour. */
 .button:active:focus-visible:not(:disabled) {
   scale: 0.9;
   transition:

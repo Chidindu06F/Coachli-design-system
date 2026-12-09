@@ -4,6 +4,11 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+## 0.5.1
+
+### Fixes
+- **Button content no longer shifts on hover.** Button, CompactButton and SocialButton moved onto their own graphics layer when hovered (added in 0.5.0 for the press), which made the label and icon jump by a fraction of a pixel. Hover now only changes colour; the press is unchanged.
+
 ## 0.5.0
 
 ### Changes
