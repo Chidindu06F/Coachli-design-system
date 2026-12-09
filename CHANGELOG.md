@@ -4,6 +4,8 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+## 0.5.0
+
 ### Changes
 - **Every button presses the same way.** Button, icon-only Button, CompactButton, SocialButton and ButtonGroup shrink (to 95%, or 90% for icon-only and compact buttons), then grow a little past full size and settle, in about half a second. The press now plays in full on a quick tap, so small buttons no longer look like their icon is twitching. Space and Enter press too; reduced motion turns it off.
 - **Breaking: tokens and attributes use the Coachli name.** Every CSS variable is now `--coachli-…` instead of `--halo-…` (for example `var(--coachli-surface-primary)`), and every component's outer element has `data-coachli` instead of `data-halo`. Replace `--halo-` with `--coachli-` and `data-halo` with `data-coachli` in your own CSS. The token tables in the Figma docs show the new names. The package descriptions no longer mention Halo.
