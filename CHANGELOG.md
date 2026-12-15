@@ -4,6 +4,9 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ## Unreleased
 
+### Changes
+- **Verification code shows its own message.** `VerificationCode` takes `hint` and `error`. The text goes on a line under the circles, the same as the hint row of the other fields. An error shows in red with no icon, marks every digit invalid and is linked to the group for screen readers. Use it instead of an Alert, including inside modals. In Figma, Verification code has a new `Hint` boolean that is off by default, so existing instances don't change. Turn it on and edit the text on the exposed Hint.
+
 ## 0.5.3
 
 ### Changes

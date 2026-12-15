@@ -85,6 +85,16 @@ export const Code: Story = {
   render: () => <VerificationCode length={6} defaultValue="482" />,
 };
 
+/** A hint under the circles, and the error message for a wrong code. Use `error` instead of an Alert, also inside a modal. */
+export const CodeWithMessage: Story = {
+  render: () => (
+    <div style={{ display: 'grid', gap: 24 }}>
+      <VerificationCode length={6} defaultValue="482" hint="Enter the 6-digit code from your authenticator app." />
+      <VerificationCode length={6} defaultValue="827366" error="That code didn’t work. Check it and try again." />
+    </div>
+  ),
+};
+
 // Simple flags for the story only. In the product use the flag set from the design system.
 const flag = (body: React.ReactNode) => <svg viewBox="0 0 20 15" width="20" height="15">{body}</svg>;
 const FLAGS = {

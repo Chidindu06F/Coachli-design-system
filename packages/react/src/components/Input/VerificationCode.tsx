@@ -1,12 +1,12 @@
-import { useRef } from 'react';
-import type { ClipboardEvent, KeyboardEvent } from 'react';
+import { useId, useRef } from 'react';
+import type { ClipboardEvent, KeyboardEvent, ReactNode } from 'react';
 import { useControllable } from '../../internal/useControllable';
 import { parts } from '../../internal/parts';
 import type { PartsProps } from '../../internal/parts';
 import styles from './VerificationCode.module.css';
 
 /** Parts you can style with `classNames` and `styles`. */
-export type VerificationCodePart = 'root' | 'digit';
+export type VerificationCodePart = 'root' | 'digit' | 'hint';
 
 export interface VerificationCodeProps extends PartsProps<VerificationCodePart> {
   /** Number of digits. */
@@ -19,6 +19,10 @@ export interface VerificationCodeProps extends PartsProps<VerificationCodePart> 
   /** 40 or 48px circles. Figma: Size. */
   size?: 'sm' | 'md';
   invalid?: boolean;
+  /** Help text under the circles. Figma: Hint. */
+  hint?: ReactNode;
+  /** An error message under the circles, in red with no icon. Replaces the hint and marks the code invalid. Use it instead of an Alert. Figma: State=Error with Hint on. */
+  error?: ReactNode;
   disabled?: boolean;
   /** Names the group for screen readers, like "Verification code". */
   'aria-label'?: string;
@@ -34,6 +38,8 @@ export function VerificationCode({
   onComplete,
   size = 'md',
   invalid,
+  hint,
+  error,
   disabled,
   className,
   classNames,
@@ -43,6 +49,9 @@ export function VerificationCode({
   const part = parts<VerificationCodePart>('verification-code', { classNames, styles: partStyles });
   const [code, setCode] = useControllable(value, defaultValue, onValueChange);
   const refs = useRef<(HTMLInputElement | null)[]>([]);
+  const hintId = useId();
+  const message = error ?? hint;
+  const isInvalid = invalid || error != null;
 
   const update = (next: string) => {
     const clean = next.replace(/\D/g, '').slice(0, length);
@@ -64,8 +73,13 @@ export function VerificationCode({
     update(e.clipboardData.getData('text'));
   };
 
-  return (
-    <div role="group" aria-label={ariaLabel} {...part('root', [styles.code, styles[size], className])}>
+  const digits = (
+    <div
+      role="group"
+      aria-label={ariaLabel}
+      aria-describedby={message ? hintId : undefined}
+      {...part('root', [styles.code, styles[size], !message && className])}
+    >
       {Array.from({ length }, (_, i) => (
         <input
           key={i}
@@ -77,7 +91,7 @@ export function VerificationCode({
           autoComplete={i === 0 ? 'one-time-code' : 'off'}
           maxLength={1}
           aria-label={`Digit ${i + 1}`}
-          aria-invalid={invalid || undefined}
+          aria-invalid={isInvalid || undefined}
           disabled={disabled}
           value={code[i] ?? ''}
           onChange={(e) => {
@@ -90,6 +104,16 @@ export function VerificationCode({
           onFocus={(e) => e.target.select()}
         />
       ))}
+    </div>
+  );
+
+  if (!message) return digits;
+  return (
+    <div className={[styles.withHint, className].filter(Boolean).join(' ')}>
+      {digits}
+      <span id={hintId} {...part('hint', [styles.hint, error != null && styles.error])}>
+        {message}
+      </span>
     </div>
   );
 }
