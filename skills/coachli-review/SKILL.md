@@ -12,6 +12,7 @@ Go through every item. Fix what you can; list anything you couldn't.
 - [ ] Every control is a design system component. No raw `<button>`, `<input>`, `<select>` or `<dialog>` where a component exists; in Figma, no detached instances or look-alike frames.
 - [ ] Each component is the best fit (`guidelines/choosing-components.md`), not just one that works.
 - [ ] No other UI library was added.
+- [ ] Links between pages pass the router's link as `render`; Menu items that go somewhere use `href`, not `window.open`.
 
 ## Tokens
 

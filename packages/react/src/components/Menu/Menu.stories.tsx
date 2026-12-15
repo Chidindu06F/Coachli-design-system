@@ -40,6 +40,20 @@ type Story = StoryObj<typeof meta>;
 
 export const Playground: Story = {};
 
+/** Items with `href` are real links, so middle-click, Ctrl-click and "Copy link address" work. With a router, pass its link as `render`. */
+export const Links: Story = {
+  args: {
+    'aria-label': 'Offering links',
+    items: [
+      { label: 'View offering', href: '#offering' },
+      { label: 'Edit', icon: <PencilSimple />, href: '#edit' },
+      { label: 'Open public page', icon: <ShareNetwork />, href: 'https://example.com', target: '_blank' },
+      { type: 'separator' },
+      { label: 'Delete', icon: <Trash />, destructive: true },
+    ],
+  },
+};
+
 /** A chosen option shows a check mark, like a sort order. */
 export const WithSelection: Story = {
   args: {

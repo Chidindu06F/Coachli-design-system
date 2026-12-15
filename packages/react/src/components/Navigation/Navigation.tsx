@@ -7,6 +7,8 @@ import { CompactButton } from '../CompactButton';
 import { Tooltip } from '../Tooltip';
 import { parts } from '../../internal/parts';
 import type { PartsProps } from '../../internal/parts';
+import { renderLink } from '../../internal/renderLink';
+import type { RenderLink } from '../../internal/renderLink';
 import styles from './Navigation.module.css';
 
 type NavType = 'sidebar' | 'collapsed' | 'top';
@@ -29,11 +31,16 @@ export interface NavItemProps extends Omit<AnchorHTMLAttributes<HTMLAnchorElemen
   disabled?: boolean;
   /** Renders a button instead of a link when there is no href. */
   onClick?: MouseEventHandler<HTMLElement>;
+  /**
+   * Your router's link, in place of the plain `<a>`: `render={<Link href="/settings" />}`.
+   * It gets the item's classes, aria-current, content and ref. Ignored while disabled.
+   */
+  render?: RenderLink;
 }
 
 /** A link in a Sidebar or TopBar. In a collapsed Sidebar it shows only the icon, with the label as a tooltip. */
 export const NavItem = forwardRef<HTMLElement, NavItemProps>(function NavItem(
-  { children, icon, badge, expanded, selected, disabled, href, onClick, className, classNames, styles: partStyles, ...rest },
+  { children, icon, badge, expanded, selected, disabled, href, onClick, render, className, classNames, styles: partStyles, ...rest },
   ref,
 ) {
   const part = parts<NavItemPart>('nav-item', { classNames, styles: partStyles });
@@ -53,7 +60,9 @@ export const NavItem = forwardRef<HTMLElement, NavItemProps>(function NavItem(
     'aria-expanded': expanded,
   };
   const el =
-    href && !disabled ? (
+    render && !disabled ? (
+      renderLink(render, { ...(href !== undefined && { href }), onClick, ...rest, ...common, ref: ref as Ref<HTMLAnchorElement>, children: body })
+    ) : href && !disabled ? (
       <a ref={ref as Ref<HTMLAnchorElement>} href={href} onClick={onClick} {...rest} {...common}>
         {body}
       </a>

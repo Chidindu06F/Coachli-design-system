@@ -37,6 +37,11 @@ If that path doesn't exist (the skill was copied by hand), read the same files o
 2. Read its props from the type definitions. Don't guess prop names.
 3. If you have a Figma link, read it with the Figma MCP. Layer names are component names (`Button`, `Input field`, `Modal`, `List item`), and Figma properties (Type, Size, State) map to props.
 
+## Links
+
+- With a router (Next.js, React Router, Remix), pass its link as `render` to `NavItem`, `LinkButton`, `Card`, `BreadcrumbItem`, `ListItem` and `Menu` items: `render={<Link href="/settings" />}`. Don't write a wrapper that intercepts clicks.
+- `Menu` items that go somewhere take `href` (and `target: '_blank'` for other sites), never `window.open` in `onSelect`, so middle-click and "Copy link address" work.
+
 ## Setup (once per app)
 
 ```tsx

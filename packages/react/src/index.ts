@@ -138,6 +138,7 @@ export type Theme = 'light' | 'dark' | 'system';
 
 // Parts you can style with `classNames` and `styles`.
 export type { PartsProps } from './internal/parts';
+export type { RenderLink, RenderLinkProps } from './internal/renderLink';
 export type { AccordionPart } from './components/Accordion';
 export type { AlertPart } from './components/Alert';
 export type { AnnouncementBarPart } from './components/AnnouncementBar';

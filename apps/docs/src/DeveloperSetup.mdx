@@ -38,6 +38,30 @@ import '@fontsource/inter/700.css';
 
 To update, `npm install @chidindu06f/coachli-react@latest @chidindu06f/coachli-tokens@latest` and read the [changelog](https://github.com/Chidindu06F/Coachli-design-system/blob/main/CHANGELOG.md) for breaking changes.
 
+### Links and your router
+
+Components that link somewhere take `href` for a plain link. With a router (Next.js, React Router, Remix), pass the router's link as `render` instead, so pages change without a full reload. It works on `NavItem`, `LinkButton`, `Card`, `BreadcrumbItem`, `ListItem` and `Menu` items.
+
+```tsx
+import Link from 'next/link';
+
+<NavItem icon={<House />} selected render={<Link href="/home" />}>Home</NavItem>
+
+// Or a function, for full control
+<LinkButton render={(props) => <Link {...props} href="/settings" />}>Settings</LinkButton>
+
+// Menu items that go somewhere are real links
+<Menu
+  trigger={<CompactButton aria-label="More actions"><DotsThree /></CompactButton>}
+  items={[
+    { label: 'Edit', render: <Link href="/offerings/1/edit" /> },
+    { label: 'Open in a new tab', href: '/offerings/1', target: '_blank' },
+  ]}
+/>
+```
+
+The link keeps the component's classes, `aria-current`, content and ref, and a collapsed Sidebar still shows its tooltip. Disabled items are never links, and the current breadcrumb stays plain text.
+
 ## 2. Get Figma access
 
 | File | What's in it |

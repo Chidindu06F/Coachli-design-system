@@ -6,6 +6,9 @@ Changes to `@chidindu06f/coachli-react` and `@chidindu06f/coachli-tokens`. Both 
 
 ### Changes
 - **Verification code shows its own message.** `VerificationCode` takes `hint` and `error`. The text goes on a line under the circles, the same as the hint row of the other fields. An error shows in red with no icon, marks every digit invalid and is linked to the group for screen readers. Use it instead of an Alert, including inside modals. In Figma, Verification code has a new `Hint` boolean that is off by default, so existing instances don't change. Turn it on and edit the text on the exposed Hint.
+- **Router links.** `NavItem`, `LinkButton`, `Card`, `BreadcrumbItem` and `ListItem` take your router's link as `render`, so apps on Next.js, React Router or Remix change pages without a full reload: `render={<Link href="/settings" />}`. The link keeps the component's classes, `aria-current`, content, ref and handlers, and a collapsed Sidebar still shows its tooltip. A function, `render={(props) => <Link {...props} />}`, gives full control. Disabled items stay non-links and the current breadcrumb stays plain text. The `RenderLink` and `RenderLinkProps` types are exported. Code only; Figma is unchanged.
+- **Menu items can be links.** Items take `href`, `target`, `rel` and `render`, and render as real links, so middle-click, Ctrl-click and "Copy link address" work. `target: '_blank'` adds `rel="noopener noreferrer"`. Enter follows the link and Space clicks it, `onSelect` still runs, and the menu closes and puts focus back on its button. Disabled items and items without a link work as before. Code only; Figma is unchanged.
+- **AI rules and docs.** The `coachli-ui` and `coachli-review` skills, `AGENTS.app.md`, `AGENTS.md` and Developer setup say to pass the router's link as `render` and to give Menu items `href` instead of using `window.open`.
 
 ## 0.5.3
 
