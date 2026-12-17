@@ -88,7 +88,9 @@ export type SidebarPart = 'root' | 'header' | 'brand' | 'collapse' | 'items' | '
 export interface SidebarProps extends HTMLAttributes<HTMLElement>, PartsProps<SidebarPart> {
   /** Logo or workspace name at the top. */
   header?: ReactNode;
-  /** Content between the main items and the footer, like a role switch. Hidden when collapsed. Figma: Show footer (Footer slot). */
+  /** The logo icon shown at the top when collapsed, in place of `header`. Figma: Layout=Collapsed, Logo icon. */
+  collapsedHeader?: ReactNode;
+  /** Content between the main items and the footer, like a role switch. Not shown when collapsed. Figma: Show footer (Footer slot, Expanded only). */
   beforeFooter?: ReactNode;
   /** NavItems below the main ones, like Settings, Help, Report a bug and Log out. */
   footer?: ReactNode;
@@ -106,6 +108,7 @@ export interface SidebarProps extends HTMLAttributes<HTMLElement>, PartsProps<Si
 /** The main app navigation down the left side. Children are NavItems. */
 export function Sidebar({
   header,
+  collapsedHeader,
   beforeFooter,
   footer,
   user,
@@ -125,9 +128,10 @@ export function Sidebar({
   return (
     <NavCtx.Provider value={isCollapsed ? 'collapsed' : 'sidebar'}>
       <nav aria-label={label} {...rest} {...part('root', [styles.sidebar, isCollapsed && styles.isCollapsed, className], rest.style)}>
-        {(header || toggle) && (
+        {(header || collapsedHeader || toggle) && (
           <div {...part('header', styles.sidebarHeader)}>
             {!isCollapsed && header && <div {...part('brand', styles.brand)}>{header}</div>}
+            {isCollapsed && collapsedHeader && <div {...part('brand', styles.brand)}>{collapsedHeader}</div>}
             {toggle && (
               <CompactButton {...part('collapse')} variant="ghost" aria-label={isCollapsed ? 'Expand sidebar' : 'Collapse sidebar'} aria-expanded={!isCollapsed} onClick={() => setCollapsed(!isCollapsed)}>
                 <Icon name="SidebarSimple" />

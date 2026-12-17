@@ -52,6 +52,7 @@ export const SidebarStory: Story = {
               <Text weight="semibold" as="span">Studio</Text>
             </>
           }
+          collapsedHeader={<Avatar size="sm" initials="ST" color="purple" />}
           footer={
             <>
               <NavItem icon={<Gear />} onClick={() => setPage('settings')} selected={page === 'settings'}>Settings</NavItem>

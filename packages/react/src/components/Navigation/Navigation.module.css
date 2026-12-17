@@ -70,7 +70,8 @@
 .isCollapsed { width: 72px; align-items: center; }
 
 .sidebarHeader { display: flex; align-items: center; gap: var(--coachli-spacing-4); min-height: 32px; width: 100%; }
-.isCollapsed .sidebarHeader { justify-content: center; }
+.isCollapsed .sidebarHeader { flex-direction: column; justify-content: center; }
+.isCollapsed .brand { flex: none; justify-content: center; }
 .brand { display: flex; flex: 1; align-items: center; gap: var(--coachli-spacing-4); min-width: 0; }
 
 .items { display: flex; flex-direction: column; gap: var(--coachli-spacing-1); width: 100%; }
